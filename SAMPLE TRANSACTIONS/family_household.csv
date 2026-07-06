@@ -1,0 +1,3001 @@
+date,category,merchant,amount
+2025-01-01,Utilities,Water Dept,1613.02
+2025-01-01,Medical,1mg,536.43
+2025-01-01,Rent,Landlord Transfer,16829.68
+2025-01-01,Dining,Zomato,561.01
+2025-01-01,Groceries,DMart,866.87
+2025-01-01,Dining,Zomato,410.47
+2025-01-01,Medical,Family Clinic,716.66
+2025-01-01,Childcare,Little Stars Daycare,16988.96959298663
+2025-01-01,Transport,Uber,276.88
+2025-01-01,Transport,Uber,230.85
+2025-01-01,School Fees,Delhi Public School,2529.24
+2025-01-01,Transport,Petrol Pump,157.45
+2025-01-01,Groceries,Reliance Fresh,1121.09
+2025-01-01,Utilities,Water Dept,1520.15
+2025-01-02,Dining,Swiggy,578.8
+2025-01-02,Rent,Landlord Transfer,16697.81
+2025-01-02,Rent,Landlord Transfer,14138.96
+2025-01-02,Transport,Petrol Pump,336.3
+2025-01-02,School Fees,Kids Academy,6158.12
+2025-01-02,School Fees,Kids Academy,2389.92
+2025-01-02,School Fees,Delhi Public School,5858.82
+2025-01-02,Utilities,Electricity Board,2054.98
+2025-01-02,Dining,Swiggy,600.79
+2025-01-02,Medical,Apollo Pharmacy,700.41
+2025-01-03,Utilities,Electricity Board,2998.67
+2025-01-03,Groceries,Reliance Fresh,956.15
+2025-01-03,Groceries,DMart,1050.25
+2025-01-03,School Fees,Delhi Public School,4245.47
+2025-01-03,Medical,Apollo Pharmacy,664.66
+2025-01-03,Medical,Family Clinic,212.37
+2025-01-04,Transport,Uber,309.76
+2025-01-04,Dining,Pizza Hut,178.61
+2025-01-04,Groceries,DMart,1011.16
+2025-01-04,School Fees,Delhi Public School,5642.37
+2025-01-04,Transport,Uber,265.39
+2025-01-04,Childcare,Nanny Payment,3317.58
+2025-01-04,Rent,Landlord Transfer,14724.76
+2025-01-04,Utilities,Electricity Board,2144.76
+2025-01-04,School Fees,Delhi Public School,6702.42
+2025-01-04,Childcare,Little Stars Daycare,3752.45
+2025-01-04,Dining,Zomato,491.55
+2025-01-04,Groceries,BigBasket,811.27
+2025-01-05,Medical,Apollo Pharmacy,656.47
+2025-01-05,Transport,Uber,240.9
+2025-01-05,Utilities,Electricity Board,1695.92
+2025-01-05,Dining,Zomato,474.61
+2025-01-05,Medical,Apollo Pharmacy,454.41
+2025-01-05,School Fees,Kids Academy,2818.23
+2025-01-06,Childcare,Little Stars Daycare,2557.58
+2025-01-06,Rent,Landlord Transfer,13898.24
+2025-01-06,Utilities,Electricity Board,1508.24
+2025-01-06,Groceries,BigBasket,1134.34
+2025-01-06,Transport,Ola,233.26
+2025-01-06,Transport,Petrol Pump,163.93
+2025-01-06,Rent,Landlord Transfer,18158.83
+2025-01-07,School Fees,Kids Academy,6460.72
+2025-01-07,Medical,Family Clinic,1144.53
+2025-01-07,Medical,Family Clinic,4486.425831388668
+2025-01-07,Rent,Landlord Transfer,11290.7
+2025-01-07,Childcare,Nanny Payment,2996.5
+2025-01-07,School Fees,Delhi Public School,6820.84
+2025-01-07,Dining,Swiggy,524.41
+2025-01-07,Dining,Zomato,551.27
+2025-01-07,Utilities,Electricity Board,1880.44
+2025-01-07,Dining,Pizza Hut,300.57
+2025-01-08,Medical,Apollo Pharmacy,850.53
+2025-01-08,Dining,Swiggy,534.99
+2025-01-08,School Fees,Kids Academy,4101.03
+2025-01-08,Medical,Family Clinic,769.27
+2025-01-08,Utilities,Water Dept,2190.16
+2025-01-08,Transport,Uber,298.89
+2025-01-09,School Fees,Delhi Public School,6150.18
+2025-01-09,Transport,Uber,332.42
+2025-01-09,Rent,Landlord Transfer,15376.44
+2025-01-09,Medical,1mg,656.84
+2025-01-09,Groceries,BigBasket,1235.81
+2025-01-10,Dining,Pizza Hut,780.84
+2025-01-10,Childcare,Little Stars Daycare,2114.06
+2025-01-10,Transport,Petrol Pump,184.18
+2025-01-10,Dining,Zomato,597.02
+2025-01-10,School Fees,Kids Academy,2740.47
+2025-01-10,Groceries,Reliance Fresh,757.56
+2025-01-11,Dining,Pizza Hut,264.96
+2025-01-11,Groceries,DMart,1023.52
+2025-01-11,Groceries,DMart,703.37
+2025-01-11,Dining,Swiggy,504.35
+2025-01-11,Childcare,Nanny Payment,3320.37
+2025-01-11,Utilities,Water Dept,2758.81
+2025-01-11,School Fees,Kids Academy,7724.14
+2025-01-11,Rent,Landlord Transfer,15380.58
+2025-01-11,Dining,Zomato,298.97
+2025-01-11,Dining,Zomato,522.62
+2025-01-12,Utilities,Airtel Broadband,664.6
+2025-01-12,Transport,Ola,201.54
+2025-01-12,Groceries,BigBasket,991.66
+2025-01-12,Utilities,Electricity Board,1870.38
+2025-01-12,Rent,Landlord Transfer,20514.89
+2025-01-12,Groceries,BigBasket,1038.91
+2025-01-12,Medical,1mg,892.39
+2025-01-12,Dining,Pizza Hut,473.45
+2025-01-12,Medical,Apollo Pharmacy,973.78
+2025-01-12,Utilities,Electricity Board,2048.31
+2025-01-12,Medical,1mg,478.61
+2025-01-12,Childcare,Nanny Payment,1339.62
+2025-01-13,Dining,Swiggy,602.65
+2025-01-13,Childcare,Nanny Payment,2233.77
+2025-01-13,Groceries,DMart,779.72
+2025-01-13,Transport,Uber,223.31
+2025-01-13,Childcare,Nanny Payment,4064.53
+2025-01-13,Dining,Pizza Hut,346.1
+2025-01-13,School Fees,Delhi Public School,6816.25
+2025-01-13,School Fees,Kids Academy,4288.94
+2025-01-13,School Fees,Delhi Public School,7598.92
+2025-01-13,Childcare,Nanny Payment,2037.49
+2025-01-13,Medical,Apollo Pharmacy,309.77
+2025-01-13,Childcare,Nanny Payment,3715.87
+2025-01-13,Dining,Swiggy,520.66
+2025-01-13,School Fees,Delhi Public School,6173.19
+2025-01-13,Dining,Zomato,382.99
+2025-01-14,Utilities,Electricity Board,2398.13
+2025-01-14,Utilities,Water Dept,2473.31
+2025-01-14,Groceries,DMart,526.21
+2025-01-14,Rent,Landlord Transfer,20033.32
+2025-01-14,Childcare,Little Stars Daycare,2136.9
+2025-01-14,Groceries,BigBasket,1666.33
+2025-01-15,Medical,Apollo Pharmacy,585.32
+2025-01-15,Utilities,Airtel Broadband,2095.29
+2025-01-15,School Fees,Kids Academy,6295.45
+2025-01-15,School Fees,Delhi Public School,6484.53
+2025-01-15,Groceries,BigBasket,1137.7
+2025-01-15,Transport,Petrol Pump,232.75
+2025-01-15,Medical,1mg,742.73
+2025-01-16,Medical,1mg,846.49
+2025-01-16,Dining,Zomato,422.46
+2025-01-16,Transport,Uber,347.6
+2025-01-16,Groceries,DMart,1146.71
+2025-01-16,Medical,Apollo Pharmacy,645.79
+2025-01-16,Utilities,Water Dept,1887.18
+2025-01-16,School Fees,Kids Academy,7261.58
+2025-01-16,Transport,Uber,240.3
+2025-01-17,Medical,Family Clinic,797.99
+2025-01-17,Utilities,Water Dept,1314.15
+2025-01-17,Transport,Uber,97.03
+2025-01-17,Medical,1mg,657.91
+2025-01-17,Childcare,Nanny Payment,3689.03
+2025-01-17,Medical,Family Clinic,692.12
+2025-01-18,Groceries,Reliance Fresh,1219.02
+2025-01-19,Utilities,Water Dept,1508.54
+2025-01-19,Dining,Zomato,572.75
+2025-01-19,School Fees,Kids Academy,5064.2
+2025-01-19,Utilities,Airtel Broadband,1454.69
+2025-01-19,Childcare,Nanny Payment,4386.61
+2025-01-19,School Fees,Delhi Public School,4454.49
+2025-01-19,Groceries,BigBasket,792.98
+2025-01-19,Utilities,Water Dept,2048.18
+2025-01-19,School Fees,Kids Academy,2029.45
+2025-01-19,Transport,Ola,127.86
+2025-01-20,Groceries,Reliance Fresh,742.44
+2025-01-20,Groceries,Reliance Fresh,99.57
+2025-01-20,Utilities,Water Dept,2405.65
+2025-01-20,Dining,Swiggy,456.45
+2025-01-20,Dining,Zomato,670.69
+2025-01-21,Utilities,Electricity Board,1995.46
+2025-01-21,Groceries,Reliance Fresh,1039.42
+2025-01-21,School Fees,Delhi Public School,3821.14
+2025-01-21,Dining,Pizza Hut,315.08
+2025-01-21,Rent,Landlord Transfer,18886.63
+2025-01-21,Groceries,BigBasket,721.81
+2025-01-21,Groceries,BigBasket,779.35
+2025-01-21,Dining,Swiggy,341.67
+2025-01-21,Medical,1mg,646.06
+2025-01-21,Rent,Landlord Transfer,24189.16
+2025-01-21,Transport,Petrol Pump,273.18
+2025-01-22,Utilities,Airtel Broadband,1357.1
+2025-01-22,Rent,Landlord Transfer,15306.65
+2025-01-22,Dining,Swiggy,474.38
+2025-01-22,Groceries,DMart,731.14
+2025-01-22,Groceries,Reliance Fresh,761.91
+2025-01-22,Childcare,Little Stars Daycare,1904.16
+2025-01-22,Childcare,Little Stars Daycare,3592.68
+2025-01-22,School Fees,Delhi Public School,6438.03
+2025-01-22,Transport,Uber,253.4
+2025-01-22,Dining,Zomato,331.33
+2025-01-22,Rent,Landlord Transfer,17441.21
+2025-01-22,Transport,Ola,211.73
+2025-01-22,Dining,Swiggy,550.44
+2025-01-22,Medical,Apollo Pharmacy,997.83
+2025-01-23,Childcare,Nanny Payment,1792.3
+2025-01-23,Medical,1mg,784.39
+2025-01-23,Transport,Petrol Pump,275.95
+2025-01-23,Groceries,DMart,368.86
+2025-01-23,School Fees,Delhi Public School,5789.56
+2025-01-23,Dining,Swiggy,604.28
+2025-01-23,Groceries,DMart,784.02
+2025-01-24,School Fees,Delhi Public School,4359.07
+2025-01-24,Medical,Apollo Pharmacy,742.83
+2025-01-24,Transport,Uber,372.79
+2025-01-24,Dining,Pizza Hut,450.9
+2025-01-24,Medical,Apollo Pharmacy,996.59
+2025-01-24,Dining,Pizza Hut,666.62
+2025-01-24,Childcare,Little Stars Daycare,3457.97
+2025-01-25,Childcare,Nanny Payment,3453.08
+2025-01-25,Childcare,Nanny Payment,3642.78
+2025-01-25,Childcare,Nanny Payment,2468.23
+2025-01-25,Dining,Swiggy,652.9
+2025-01-25,Utilities,Airtel Broadband,1839.57
+2025-01-25,Dining,Swiggy,421.49
+2025-01-25,Transport,Ola,209.31
+2025-01-25,Medical,1mg,581.57
+2025-01-25,Transport,Petrol Pump,239.05
+2025-01-25,Dining,Zomato,499.89
+2025-01-26,Transport,Ola,262.17
+2025-01-26,Rent,Landlord Transfer,20193.04
+2025-01-26,Medical,1mg,530.98
+2025-01-26,Utilities,Water Dept,1406.38
+2025-01-26,Dining,Swiggy,461.04
+2025-01-26,School Fees,Delhi Public School,6151.45
+2025-01-27,Transport,Petrol Pump,331.74
+2025-01-27,Rent,Landlord Transfer,14162.96
+2025-01-27,Dining,Pizza Hut,749.76
+2025-01-27,Utilities,Airtel Broadband,1668.08
+2025-01-27,Dining,Pizza Hut,673.78
+2025-01-27,Groceries,Reliance Fresh,778.77
+2025-01-28,Medical,Family Clinic,718.35
+2025-01-28,Medical,Apollo Pharmacy,721.29
+2025-01-28,Transport,Petrol Pump,291.55
+2025-01-28,Dining,Pizza Hut,384.41
+2025-01-28,Groceries,Reliance Fresh,1156.97
+2025-01-28,Utilities,Airtel Broadband,1678.53
+2025-01-28,Groceries,BigBasket,1043.86
+2025-01-28,Groceries,BigBasket,1347.34
+2025-01-28,Dining,Zomato,384.98
+2025-01-28,Rent,Landlord Transfer,16055.81
+2025-01-29,Rent,Landlord Transfer,18675.35
+2025-01-29,Medical,1mg,273.26
+2025-01-29,Groceries,DMart,1103.63
+2025-01-29,Medical,1mg,764.18
+2025-01-29,Rent,Landlord Transfer,18208.55
+2025-01-29,Groceries,DMart,587.16
+2025-01-29,Medical,Apollo Pharmacy,698.14
+2025-01-29,Dining,Swiggy,426.59
+2025-01-29,Medical,1mg,570.52
+2025-01-29,Childcare,Nanny Payment,3361.4
+2025-01-29,Childcare,Little Stars Daycare,3770.0
+2025-01-30,Dining,Pizza Hut,340.87
+2025-01-30,School Fees,Kids Academy,5759.62
+2025-01-30,Groceries,BigBasket,780.58
+2025-01-30,Medical,Family Clinic,690.86
+2025-01-30,Childcare,Nanny Payment,3014.75
+2025-01-30,Medical,1mg,702.05
+2025-01-30,Dining,Zomato,579.5
+2025-01-31,Medical,Apollo Pharmacy,651.57
+2025-01-31,Utilities,Airtel Broadband,1803.26
+2025-01-31,School Fees,Kids Academy,6948.48
+2025-01-31,Dining,Zomato,386.39
+2025-01-31,Groceries,DMart,946.02
+2025-01-31,Transport,Ola,311.28
+2025-02-01,Utilities,Electricity Board,1778.09
+2025-02-01,Medical,Apollo Pharmacy,696.03
+2025-02-01,School Fees,Kids Academy,6229.27
+2025-02-01,Utilities,Electricity Board,991.85
+2025-02-01,Rent,Landlord Transfer,19806.0
+2025-02-02,School Fees,Kids Academy,2966.84
+2025-02-02,Transport,Petrol Pump,127.68
+2025-02-02,Groceries,DMart,723.83
+2025-02-02,School Fees,Kids Academy,4843.54
+2025-02-02,Rent,Landlord Transfer,15982.3
+2025-02-02,Utilities,Airtel Broadband,981.46
+2025-02-02,Medical,1mg,545.94
+2025-02-02,Medical,1mg,686.4
+2025-02-03,Medical,Apollo Pharmacy,479.47
+2025-02-03,Medical,Apollo Pharmacy,607.43
+2025-02-03,Utilities,Electricity Board,1415.09
+2025-02-03,Childcare,Nanny Payment,2343.59
+2025-02-03,Medical,1mg,638.66
+2025-02-03,Medical,1mg,824.43
+2025-02-03,Medical,Family Clinic,809.96
+2025-02-03,Childcare,Nanny Payment,3619.02
+2025-02-03,Transport,Uber,279.03
+2025-02-04,Utilities,Airtel Broadband,2563.8
+2025-02-04,Utilities,Electricity Board,2412.12
+2025-02-04,Rent,Landlord Transfer,23835.29
+2025-02-04,Transport,Uber,321.01
+2025-02-04,Medical,Family Clinic,314.15
+2025-02-04,Transport,Uber,223.19
+2025-02-04,Dining,Pizza Hut,484.34
+2025-02-04,Childcare,Little Stars Daycare,3444.44
+2025-02-04,Medical,Family Clinic,671.9
+2025-02-04,Transport,Uber,378.76
+2025-02-04,Groceries,Reliance Fresh,584.64
+2025-02-05,Transport,Petrol Pump,301.35
+2025-02-05,Medical,Apollo Pharmacy,736.49
+2025-02-05,Utilities,Water Dept,2016.25
+2025-02-05,Dining,Swiggy,417.86
+2025-02-05,Dining,Pizza Hut,404.57
+2025-02-06,Childcare,Nanny Payment,2265.15
+2025-02-06,Childcare,Nanny Payment,3732.3
+2025-02-06,Dining,Swiggy,482.86
+2025-02-06,School Fees,Kids Academy,6084.78
+2025-02-06,Dining,Pizza Hut,356.88
+2025-02-06,Groceries,BigBasket,1292.35
+2025-02-07,Groceries,BigBasket,569.23
+2025-02-07,Childcare,Nanny Payment,3211.61
+2025-02-07,Transport,Uber,352.44
+2025-02-07,Transport,Petrol Pump,243.13
+2025-02-07,Medical,Apollo Pharmacy,635.86
+2025-02-07,Medical,Family Clinic,831.68
+2025-02-07,Dining,Pizza Hut,293.06
+2025-02-07,Rent,Landlord Transfer,15747.42
+2025-02-08,Utilities,Water Dept,1505.36
+2025-02-08,Rent,Landlord Transfer,28433.66
+2025-02-08,Groceries,DMart,926.36
+2025-02-08,Transport,Uber,382.87
+2025-02-08,Medical,Apollo Pharmacy,716.14
+2025-02-08,School Fees,Delhi Public School,5846.32
+2025-02-08,School Fees,Delhi Public School,4168.95
+2025-02-08,Rent,Landlord Transfer,23631.59
+2025-02-08,Transport,Petrol Pump,204.87
+2025-02-09,Rent,Landlord Transfer,15831.12
+2025-02-09,Rent,Landlord Transfer,14044.09
+2025-02-09,Dining,Zomato,404.82
+2025-02-09,Dining,Swiggy,408.0
+2025-02-09,Dining,Swiggy,574.15
+2025-02-10,Medical,Apollo Pharmacy,733.99
+2025-02-10,Utilities,Airtel Broadband,1655.98
+2025-02-10,Childcare,Little Stars Daycare,3952.16
+2025-02-10,School Fees,Kids Academy,3478.49
+2025-02-10,Utilities,Airtel Broadband,1624.98
+2025-02-10,Childcare,Nanny Payment,4027.47
+2025-02-10,School Fees,Kids Academy,5911.47
+2025-02-10,School Fees,Kids Academy,5885.26
+2025-02-10,Groceries,Reliance Fresh,430.14
+2025-02-10,School Fees,Delhi Public School,6964.9
+2025-02-10,Dining,Zomato,451.51
+2025-02-11,Transport,Ola,102.99
+2025-02-11,Transport,Uber,243.22
+2025-02-11,Dining,Swiggy,581.83
+2025-02-11,Medical,Family Clinic,445.99
+2025-02-11,Medical,Apollo Pharmacy,848.87
+2025-02-11,Rent,Landlord Transfer,17867.14
+2025-02-12,Utilities,Water Dept,2688.81
+2025-02-12,Transport,Ola,280.24
+2025-02-12,Dining,Pizza Hut,465.44
+2025-02-12,Groceries,BigBasket,889.44
+2025-02-12,Transport,Ola,190.95
+2025-02-12,Childcare,Nanny Payment,3266.69
+2025-02-12,Dining,Swiggy,332.26
+2025-02-12,Groceries,DMart,816.56
+2025-02-12,Dining,Swiggy,487.75
+2025-02-12,Rent,Landlord Transfer,10820.16
+2025-02-12,School Fees,Kids Academy,5981.06
+2025-02-12,Rent,Landlord Transfer,10279.63
+2025-02-12,Utilities,Airtel Broadband,1444.58
+2025-02-12,School Fees,Delhi Public School,5652.64
+2025-02-12,Medical,Family Clinic,964.66
+2025-02-13,Dining,Swiggy,395.0
+2025-02-13,Rent,Landlord Transfer,20948.38
+2025-02-13,Medical,1mg,695.16
+2025-02-13,Transport,Uber,141.91
+2025-02-13,Dining,Zomato,559.37
+2025-02-13,Childcare,Little Stars Daycare,3470.01
+2025-02-13,Transport,Ola,256.56
+2025-02-13,Utilities,Electricity Board,839.58
+2025-02-13,Dining,Pizza Hut,570.0
+2025-02-13,Rent,Landlord Transfer,19755.21
+2025-02-14,Transport,Petrol Pump,343.29
+2025-02-14,Groceries,DMart,911.07
+2025-02-14,Childcare,Little Stars Daycare,2702.94
+2025-02-14,Childcare,Little Stars Daycare,2990.64
+2025-02-14,Transport,Uber,98.5
+2025-02-14,Transport,Ola,189.59
+2025-02-14,Dining,Swiggy,478.39
+2025-02-15,Transport,Uber,396.81
+2025-02-15,Dining,Swiggy,468.61
+2025-02-15,Rent,Landlord Transfer,18533.0
+2025-02-15,Dining,Zomato,562.68
+2025-02-15,Dining,Swiggy,585.95
+2025-02-15,Utilities,Water Dept,2125.58
+2025-02-16,Transport,Ola,132.71
+2025-02-16,School Fees,Delhi Public School,3709.99
+2025-02-16,Utilities,Airtel Broadband,1843.55
+2025-02-16,Rent,Landlord Transfer,13314.7
+2025-02-16,Transport,Petrol Pump,259.86
+2025-02-16,Dining,Swiggy,585.26
+2025-02-16,Groceries,Reliance Fresh,868.99
+2025-02-16,Transport,Uber,155.86
+2025-02-16,Transport,Ola,194.52
+2025-02-17,Dining,Zomato,329.64
+2025-02-17,Utilities,Water Dept,2152.78
+2025-02-17,Childcare,Little Stars Daycare,2728.49
+2025-02-17,School Fees,Delhi Public School,6115.93
+2025-02-17,School Fees,Delhi Public School,5406.88
+2025-02-17,School Fees,Delhi Public School,6392.5
+2025-02-17,Rent,Landlord Transfer,6063.07
+2025-02-17,Dining,Zomato,551.05
+2025-02-17,Childcare,Nanny Payment,2188.2
+2025-02-17,Childcare,Little Stars Daycare,2756.15
+2025-02-17,Transport,Uber,273.03
+2025-02-18,Medical,1mg,781.3
+2025-02-18,Medical,Family Clinic,694.07
+2025-02-18,School Fees,Delhi Public School,5220.01
+2025-02-18,Rent,Landlord Transfer,23957.79
+2025-02-18,Transport,Ola,391.76
+2025-02-18,Medical,Family Clinic,752.28
+2025-02-18,Utilities,Electricity Board,1198.09
+2025-02-18,Childcare,Nanny Payment,3599.64
+2025-02-18,Groceries,DMart,1029.54
+2025-02-18,School Fees,Delhi Public School,4886.21
+2025-02-18,Childcare,Little Stars Daycare,3327.48
+2025-02-18,Rent,Landlord Transfer,21857.32
+2025-02-18,Childcare,Little Stars Daycare,2021.61
+2025-02-19,Rent,Landlord Transfer,18754.61
+2025-02-19,School Fees,Kids Academy,6264.52
+2025-02-19,Rent,Landlord Transfer,13504.7
+2025-02-19,Transport,Petrol Pump,156.9
+2025-02-19,Medical,1mg,870.84
+2025-02-19,Childcare,Nanny Payment,2638.7
+2025-02-19,Childcare,Little Stars Daycare,3796.1
+2025-02-19,School Fees,Delhi Public School,6060.45
+2025-02-20,Groceries,DMart,954.38
+2025-02-20,Rent,Landlord Transfer,11586.88
+2025-02-20,Medical,Family Clinic,932.18
+2025-02-20,Groceries,Reliance Fresh,783.51
+2025-02-20,Transport,Petrol Pump,287.34
+2025-02-20,Medical,Apollo Pharmacy,647.68
+2025-02-20,School Fees,Kids Academy,4450.3
+2025-02-20,Childcare,Little Stars Daycare,2878.59
+2025-02-20,Transport,Uber,245.8
+2025-02-21,Rent,Landlord Transfer,9451.77
+2025-02-21,Rent,Landlord Transfer,10282.28
+2025-02-21,Medical,Apollo Pharmacy,442.97
+2025-02-21,Transport,Ola,330.7
+2025-02-21,Groceries,BigBasket,922.37
+2025-02-21,Groceries,Reliance Fresh,635.36
+2025-02-21,Rent,Landlord Transfer,20356.28
+2025-02-21,Childcare,Little Stars Daycare,2809.03
+2025-02-22,Rent,Landlord Transfer,17761.14
+2025-02-22,Rent,Landlord Transfer,15121.35
+2025-02-22,Rent,Landlord Transfer,21170.04
+2025-02-22,Transport,Petrol Pump,210.0
+2025-02-22,Groceries,BigBasket,265.69
+2025-02-22,Utilities,Electricity Board,1455.53
+2025-02-22,Childcare,Little Stars Daycare,2228.82
+2025-02-22,Rent,Landlord Transfer,14517.2
+2025-02-23,Groceries,DMart,599.24
+2025-02-23,Transport,Uber,253.6
+2025-02-23,School Fees,Kids Academy,5334.97
+2025-02-23,Childcare,Nanny Payment,2934.47
+2025-02-23,Dining,Swiggy,404.04
+2025-02-23,Transport,Uber,321.58
+2025-02-23,Rent,Landlord Transfer,20509.99
+2025-02-23,Rent,Landlord Transfer,15733.76
+2025-02-23,Utilities,Electricity Board,1757.28
+2025-02-23,Groceries,Reliance Fresh,1175.37
+2025-02-23,Childcare,Nanny Payment,3377.81
+2025-02-23,Childcare,Little Stars Daycare,2364.63
+2025-02-23,Childcare,Nanny Payment,2694.07
+2025-02-23,Medical,Apollo Pharmacy,907.17
+2025-02-23,School Fees,Kids Academy,5259.99
+2025-02-24,Groceries,Reliance Fresh,1267.44
+2025-02-24,Childcare,Little Stars Daycare,4267.94
+2025-02-24,Rent,Landlord Transfer,21525.29
+2025-02-24,Medical,Apollo Pharmacy,649.19
+2025-02-25,Utilities,Water Dept,1793.32
+2025-02-25,Medical,Family Clinic,528.96
+2025-02-25,Rent,Landlord Transfer,15886.06
+2025-02-25,Groceries,Reliance Fresh,857.35
+2025-02-25,Utilities,Airtel Broadband,1533.73
+2025-02-25,Dining,Pizza Hut,432.63
+2025-02-25,Dining,Pizza Hut,2234.9688942547987
+2025-02-25,Groceries,BigBasket,836.56
+2025-02-25,Rent,Landlord Transfer,18383.02
+2025-02-25,Utilities,Water Dept,1769.01
+2025-02-25,Dining,Pizza Hut,288.6
+2025-02-25,Transport,Ola,193.93
+2025-02-26,Utilities,Airtel Broadband,1943.23
+2025-02-26,Childcare,Nanny Payment,2802.4
+2025-02-26,Dining,Pizza Hut,324.16
+2025-02-26,Utilities,Electricity Board,1937.02
+2025-02-26,Dining,Swiggy,486.89
+2025-02-27,Medical,Family Clinic,636.9
+2025-02-27,Medical,Apollo Pharmacy,975.12
+2025-02-27,Dining,Zomato,622.06
+2025-02-27,School Fees,Delhi Public School,6326.23
+2025-02-27,Dining,Pizza Hut,518.75
+2025-02-27,Childcare,Nanny Payment,3530.84
+2025-02-27,Dining,Zomato,692.92
+2025-02-27,Groceries,BigBasket,1327.73
+2025-02-27,Childcare,Little Stars Daycare,2756.5
+2025-02-27,Utilities,Airtel Broadband,2409.74
+2025-02-27,Utilities,Electricity Board,1383.15
+2025-02-27,Dining,Zomato,435.49
+2025-02-27,Rent,Landlord Transfer,21338.96
+2025-02-28,Utilities,Electricity Board,2077.53
+2025-02-28,Medical,Apollo Pharmacy,913.16
+2025-02-28,Rent,Landlord Transfer,5064.99
+2025-02-28,Transport,Petrol Pump,107.18
+2025-02-28,Transport,Petrol Pump,190.71
+2025-02-28,Transport,Ola,252.99
+2025-02-28,Medical,Apollo Pharmacy,191.88
+2025-02-28,School Fees,Kids Academy,4013.44
+2025-02-28,Childcare,Little Stars Daycare,4140.69
+2025-02-28,Transport,Ola,278.58
+2025-02-28,Groceries,DMart,787.34
+2025-02-28,Medical,1mg,631.57
+2025-02-28,Groceries,DMart,714.18
+2025-03-01,Groceries,BigBasket,977.09
+2025-03-01,Utilities,Airtel Broadband,1961.03
+2025-03-01,Utilities,Airtel Broadband,1579.84
+2025-03-01,Transport,Uber,288.48
+2025-03-01,Groceries,DMart,988.54
+2025-03-01,Groceries,BigBasket,917.07
+2025-03-01,Medical,Family Clinic,421.13
+2025-03-01,Medical,Apollo Pharmacy,592.56
+2025-03-02,School Fees,Delhi Public School,3977.48
+2025-03-02,Rent,Landlord Transfer,16479.86
+2025-03-02,Groceries,BigBasket,1147.63
+2025-03-02,Utilities,Airtel Broadband,1725.02
+2025-03-02,Childcare,Nanny Payment,2135.66
+2025-03-02,Medical,1mg,5249.581814972
+2025-03-02,Transport,Petrol Pump,278.46
+2025-03-02,Groceries,Reliance Fresh,681.27
+2025-03-03,Groceries,BigBasket,843.76
+2025-03-03,Dining,Swiggy,535.78
+2025-03-03,Childcare,Little Stars Daycare,1666.25
+2025-03-03,Groceries,BigBasket,1203.85
+2025-03-03,Dining,Pizza Hut,359.32
+2025-03-03,Transport,Petrol Pump,263.68
+2025-03-03,Childcare,Little Stars Daycare,3833.01
+2025-03-03,Dining,Pizza Hut,617.33
+2025-03-03,Medical,Apollo Pharmacy,806.94
+2025-03-03,Childcare,Nanny Payment,3227.67
+2025-03-03,Childcare,Nanny Payment,1289.44
+2025-03-03,School Fees,Delhi Public School,4147.22
+2025-03-03,Rent,Landlord Transfer,25415.5
+2025-03-03,Transport,Petrol Pump,376.0
+2025-03-04,Transport,Ola,369.43
+2025-03-04,Dining,Zomato,468.6
+2025-03-04,Dining,Zomato,494.93
+2025-03-04,Medical,1mg,635.9
+2025-03-04,Utilities,Electricity Board,2054.59
+2025-03-04,Medical,Family Clinic,688.04
+2025-03-04,Childcare,Little Stars Daycare,1945.91
+2025-03-04,Childcare,Little Stars Daycare,3137.4
+2025-03-04,Rent,Landlord Transfer,16064.58
+2025-03-04,Utilities,Water Dept,1698.09
+2025-03-04,Transport,Ola,251.4
+2025-03-05,Utilities,Airtel Broadband,1510.86
+2025-03-05,Rent,Landlord Transfer,14730.87
+2025-03-05,Medical,Family Clinic,670.96
+2025-03-05,School Fees,Kids Academy,4888.84
+2025-03-05,Groceries,BigBasket,563.81
+2025-03-05,Groceries,Reliance Fresh,686.6
+2025-03-05,Groceries,Reliance Fresh,585.5
+2025-03-05,School Fees,Delhi Public School,3334.52
+2025-03-05,Medical,Apollo Pharmacy,564.47
+2025-03-06,Medical,1mg,796.36
+2025-03-06,Utilities,Airtel Broadband,1195.87
+2025-03-06,Medical,1mg,848.75
+2025-03-06,Rent,Landlord Transfer,9600.27
+2025-03-06,Groceries,BigBasket,862.61
+2025-03-06,Dining,Swiggy,634.9
+2025-03-06,School Fees,Kids Academy,4922.09
+2025-03-07,Groceries,DMart,633.83
+2025-03-07,Transport,Uber,312.56
+2025-03-07,Groceries,BigBasket,614.88
+2025-03-07,School Fees,Delhi Public School,2925.77
+2025-03-07,Groceries,DMart,828.17
+2025-03-07,Dining,Swiggy,351.24
+2025-03-07,Utilities,Airtel Broadband,1441.39
+2025-03-07,Groceries,BigBasket,708.56
+2025-03-08,Medical,Apollo Pharmacy,526.75
+2025-03-08,School Fees,Delhi Public School,2907.85
+2025-03-08,Medical,1mg,723.44
+2025-03-08,School Fees,Delhi Public School,5057.78
+2025-03-08,School Fees,Delhi Public School,4468.55
+2025-03-08,School Fees,Kids Academy,3437.4
+2025-03-08,Rent,Landlord Transfer,11770.64
+2025-03-08,Utilities,Electricity Board,1448.31
+2025-03-08,Utilities,Electricity Board,2025.71
+2025-03-08,Dining,Zomato,534.54
+2025-03-08,School Fees,Delhi Public School,7162.19
+2025-03-08,School Fees,Delhi Public School,4892.0
+2025-03-08,Groceries,BigBasket,1123.09
+2025-03-08,Transport,Petrol Pump,277.82
+2025-03-09,Utilities,Electricity Board,816.73
+2025-03-09,School Fees,Delhi Public School,4789.25
+2025-03-09,Rent,Landlord Transfer,19610.42
+2025-03-09,School Fees,Kids Academy,7578.72
+2025-03-09,Rent,Landlord Transfer,18173.74
+2025-03-09,Groceries,BigBasket,713.25
+2025-03-10,School Fees,Delhi Public School,4512.73
+2025-03-10,Medical,1mg,759.78
+2025-03-10,Transport,Petrol Pump,199.32
+2025-03-10,Transport,Uber,236.04
+2025-03-10,Medical,Apollo Pharmacy,1026.75
+2025-03-10,Childcare,Little Stars Daycare,3662.35
+2025-03-10,Transport,Uber,239.58
+2025-03-10,Groceries,DMart,684.61
+2025-03-11,Utilities,Electricity Board,1811.91
+2025-03-11,Groceries,BigBasket,619.47
+2025-03-11,Childcare,Little Stars Daycare,3287.13
+2025-03-11,Transport,Uber,265.41
+2025-03-11,Groceries,Reliance Fresh,1479.3
+2025-03-12,Rent,Landlord Transfer,13739.71
+2025-03-12,Childcare,Nanny Payment,3375.68
+2025-03-12,Transport,Petrol Pump,270.36
+2025-03-12,Childcare,Nanny Payment,4165.41
+2025-03-12,Dining,Swiggy,521.03
+2025-03-12,Transport,Petrol Pump,231.78
+2025-03-12,Dining,Pizza Hut,453.54
+2025-03-12,Dining,Pizza Hut,554.19
+2025-03-13,Utilities,Electricity Board,790.21
+2025-03-13,Transport,Petrol Pump,265.75
+2025-03-13,Medical,Family Clinic,583.86
+2025-03-13,Dining,Swiggy,551.09
+2025-03-13,Medical,Apollo Pharmacy,695.83
+2025-03-13,Utilities,Water Dept,1927.7
+2025-03-13,Medical,Apollo Pharmacy,694.94
+2025-03-13,Transport,Petrol Pump,196.32
+2025-03-13,Rent,Landlord Transfer,17279.29
+2025-03-13,Dining,Zomato,554.7
+2025-03-14,Transport,Ola,211.41
+2025-03-14,Childcare,Nanny Payment,3873.76
+2025-03-14,Groceries,BigBasket,1002.98
+2025-03-14,Utilities,Electricity Board,1559.74
+2025-03-14,Medical,1mg,609.57
+2025-03-15,Rent,Landlord Transfer,8792.57
+2025-03-15,Medical,Apollo Pharmacy,864.69
+2025-03-15,Rent,Landlord Transfer,17470.25
+2025-03-15,Utilities,Water Dept,1298.77
+2025-03-15,Utilities,Water Dept,1367.6
+2025-03-15,Rent,Landlord Transfer,22920.8
+2025-03-15,Rent,Landlord Transfer,22067.36
+2025-03-16,Transport,Petrol Pump,272.97
+2025-03-16,Utilities,Airtel Broadband,2000.92
+2025-03-16,Utilities,Electricity Board,1602.66
+2025-03-16,Groceries,BigBasket,833.76
+2025-03-16,Rent,Landlord Transfer,12833.14
+2025-03-16,School Fees,Delhi Public School,2815.97
+2025-03-16,Childcare,Nanny Payment,3994.79
+2025-03-16,Dining,Swiggy,345.05
+2025-03-16,Groceries,Reliance Fresh,1190.68
+2025-03-16,Transport,Uber,414.21
+2025-03-16,Groceries,Reliance Fresh,980.34
+2025-03-17,Transport,Petrol Pump,238.79
+2025-03-17,Groceries,Reliance Fresh,685.05
+2025-03-18,Medical,Apollo Pharmacy,630.39
+2025-03-18,Medical,1mg,665.94
+2025-03-18,Utilities,Airtel Broadband,1379.05
+2025-03-18,Rent,Landlord Transfer,17343.1
+2025-03-18,Medical,Family Clinic,689.81
+2025-03-18,Transport,Uber,248.65
+2025-03-18,Rent,Landlord Transfer,23507.22
+2025-03-18,Medical,1mg,580.77
+2025-03-18,Transport,Petrol Pump,396.35
+2025-03-18,Rent,Landlord Transfer,19884.44
+2025-03-19,School Fees,Delhi Public School,5696.03
+2025-03-19,Dining,Pizza Hut,442.54
+2025-03-19,Dining,Swiggy,669.35
+2025-03-19,School Fees,Kids Academy,6924.34
+2025-03-19,Rent,Landlord Transfer,24406.02
+2025-03-20,Transport,Ola,179.6
+2025-03-20,Rent,Landlord Transfer,18765.64
+2025-03-20,Utilities,Airtel Broadband,1751.46
+2025-03-20,Medical,Apollo Pharmacy,1047.9
+2025-03-20,Utilities,Water Dept,1636.69
+2025-03-20,Rent,Landlord Transfer,19441.78
+2025-03-20,Transport,Petrol Pump,260.13
+2025-03-20,Groceries,BigBasket,978.41
+2025-03-20,Utilities,Airtel Broadband,1663.78
+2025-03-20,School Fees,Kids Academy,4128.6
+2025-03-20,Groceries,BigBasket,847.14
+2025-03-20,Transport,Ola,204.67
+2025-03-21,Utilities,Water Dept,2524.44
+2025-03-21,Utilities,Water Dept,1178.21
+2025-03-21,Transport,Petrol Pump,216.01
+2025-03-21,Dining,Pizza Hut,539.36
+2025-03-21,Rent,Landlord Transfer,11986.9
+2025-03-21,Groceries,BigBasket,987.02
+2025-03-21,Utilities,Water Dept,2705.32
+2025-03-21,Groceries,DMart,1010.81
+2025-03-21,Childcare,Little Stars Daycare,1812.48
+2025-03-21,Childcare,Little Stars Daycare,4305.34
+2025-03-21,Medical,1mg,310.18
+2025-03-22,Medical,1mg,859.84
+2025-03-22,Childcare,Little Stars Daycare,2680.17
+2025-03-22,Medical,1mg,740.33
+2025-03-22,School Fees,Delhi Public School,5191.91
+2025-03-22,Childcare,Nanny Payment,1904.61
+2025-03-22,Transport,Petrol Pump,203.9
+2025-03-22,Rent,Landlord Transfer,15856.81
+2025-03-22,Rent,Landlord Transfer,23137.28
+2025-03-22,Rent,Landlord Transfer,14947.87
+2025-03-22,School Fees,Delhi Public School,3816.81
+2025-03-22,Dining,Swiggy,516.33
+2025-03-23,Rent,Landlord Transfer,16528.31
+2025-03-23,Utilities,Electricity Board,1360.97
+2025-03-23,Utilities,Airtel Broadband,2700.22
+2025-03-23,Rent,Landlord Transfer,22616.96
+2025-03-23,Childcare,Little Stars Daycare,3817.48
+2025-03-23,Utilities,Airtel Broadband,1982.78
+2025-03-23,Groceries,Reliance Fresh,964.58
+2025-03-23,Medical,Family Clinic,839.27
+2025-03-23,Groceries,BigBasket,708.96
+2025-03-23,Transport,Petrol Pump,341.01
+2025-03-23,Utilities,Airtel Broadband,14553.061990331205
+2025-03-24,Medical,1mg,500.17
+2025-03-24,Transport,Ola,128.65
+2025-03-24,Childcare,Nanny Payment,2946.7
+2025-03-24,Childcare,Nanny Payment,2375.07
+2025-03-24,Childcare,Nanny Payment,3577.85
+2025-03-24,School Fees,Kids Academy,4789.27
+2025-03-24,Rent,Landlord Transfer,21977.58
+2025-03-24,Dining,Swiggy,376.8
+2025-03-24,Transport,Ola,319.92
+2025-03-24,Utilities,Electricity Board,1432.17
+2025-03-25,Rent,Landlord Transfer,23361.99
+2025-03-25,Groceries,Reliance Fresh,1252.84
+2025-03-25,Childcare,Nanny Payment,4484.25
+2025-03-25,Medical,1mg,835.32
+2025-03-25,School Fees,Delhi Public School,6170.23
+2025-03-25,Rent,Landlord Transfer,21345.92
+2025-03-25,Transport,Uber,177.3
+2025-03-25,Medical,Apollo Pharmacy,757.27
+2025-03-25,School Fees,Kids Academy,5258.7
+2025-03-25,Childcare,Little Stars Daycare,2185.23
+2025-03-25,Groceries,BigBasket,481.36
+2025-03-25,Childcare,Little Stars Daycare,2724.12
+2025-03-26,Transport,Ola,307.82
+2025-03-26,School Fees,Kids Academy,7056.89
+2025-03-26,School Fees,Kids Academy,3987.08
+2025-03-26,School Fees,Delhi Public School,6175.59
+2025-03-26,Rent,Landlord Transfer,20463.1
+2025-03-26,Dining,Zomato,401.33
+2025-03-26,Medical,Apollo Pharmacy,701.35
+2025-03-27,Groceries,Reliance Fresh,592.9
+2025-03-27,Transport,Petrol Pump,307.48
+2025-03-27,Dining,Swiggy,466.86
+2025-03-27,Rent,Landlord Transfer,5734.46
+2025-03-27,Childcare,Little Stars Daycare,3665.96
+2025-03-27,Medical,Family Clinic,436.9
+2025-03-27,Childcare,Nanny Payment,3791.56
+2025-03-28,Utilities,Water Dept,1492.18
+2025-03-28,Groceries,Reliance Fresh,592.79
+2025-03-28,Transport,Petrol Pump,241.22
+2025-03-28,Childcare,Nanny Payment,4575.13
+2025-03-28,Dining,Swiggy,541.12
+2025-03-28,Rent,Landlord Transfer,18592.61
+2025-03-28,Medical,Apollo Pharmacy,705.42
+2025-03-28,Childcare,Little Stars Daycare,4234.38
+2025-03-28,Groceries,BigBasket,1178.99
+2025-03-28,Transport,Ola,235.92
+2025-03-29,Dining,Pizza Hut,646.48
+2025-03-29,Rent,Landlord Transfer,7264.36
+2025-03-29,Medical,Apollo Pharmacy,626.57
+2025-03-29,Transport,Uber,215.99
+2025-03-29,Dining,Zomato,400.37
+2025-03-29,School Fees,Kids Academy,4003.66
+2025-03-29,Utilities,Water Dept,1723.7
+2025-03-29,Dining,Swiggy,508.62
+2025-03-29,Groceries,Reliance Fresh,1124.08
+2025-03-30,Rent,Landlord Transfer,9563.03
+2025-03-30,Transport,Ola,226.09
+2025-03-30,Rent,Landlord Transfer,18485.87
+2025-03-30,Dining,Swiggy,691.8
+2025-03-31,Utilities,Airtel Broadband,1708.32
+2025-03-31,Rent,Landlord Transfer,20190.01
+2025-03-31,Medical,Family Clinic,659.22
+2025-03-31,Medical,Family Clinic,871.07
+2025-03-31,Transport,Petrol Pump,358.64
+2025-03-31,School Fees,Kids Academy,5003.12
+2025-03-31,Utilities,Airtel Broadband,1563.29
+2025-03-31,Dining,Pizza Hut,585.98
+2025-03-31,Transport,Petrol Pump,214.79
+2025-03-31,Groceries,DMart,4497.440907533055
+2025-04-01,Groceries,DMart,638.68
+2025-04-01,Dining,Zomato,327.8
+2025-04-01,School Fees,Kids Academy,5754.78
+2025-04-01,Groceries,BigBasket,673.69
+2025-04-01,Transport,Uber,282.85
+2025-04-01,School Fees,Kids Academy,3247.6
+2025-04-01,Childcare,Nanny Payment,3607.91
+2025-04-01,School Fees,Kids Academy,3379.8
+2025-04-01,Rent,Landlord Transfer,15595.0
+2025-04-02,Dining,Pizza Hut,554.8
+2025-04-02,Transport,Petrol Pump,246.5
+2025-04-02,Utilities,Water Dept,1865.12
+2025-04-02,Medical,Apollo Pharmacy,684.33
+2025-04-02,Groceries,Reliance Fresh,626.67
+2025-04-02,School Fees,Delhi Public School,4474.13
+2025-04-02,Transport,Ola,232.98
+2025-04-02,Childcare,Little Stars Daycare,3356.93
+2025-04-02,Transport,Ola,244.13
+2025-04-02,Medical,Apollo Pharmacy,672.92
+2025-04-03,Transport,Uber,284.9
+2025-04-03,Rent,Landlord Transfer,14299.42
+2025-04-03,Dining,Zomato,580.82
+2025-04-03,Dining,Zomato,478.02
+2025-04-03,Groceries,Reliance Fresh,829.72
+2025-04-03,Dining,Pizza Hut,496.58
+2025-04-03,Rent,Landlord Transfer,22149.23
+2025-04-03,Transport,Uber,366.81
+2025-04-03,Rent,Landlord Transfer,23610.39
+2025-04-03,Childcare,Little Stars Daycare,2618.5
+2025-04-04,Dining,Swiggy,514.96
+2025-04-04,Medical,Family Clinic,746.0
+2025-04-05,Dining,Zomato,412.54
+2025-04-05,Rent,Landlord Transfer,13189.16
+2025-04-05,Groceries,DMart,885.81
+2025-04-05,Medical,Family Clinic,732.65
+2025-04-05,Medical,Family Clinic,301.4
+2025-04-06,Transport,Petrol Pump,347.34
+2025-04-06,Transport,Petrol Pump,209.25
+2025-04-06,School Fees,Kids Academy,6954.23
+2025-04-06,Rent,Landlord Transfer,20045.63
+2025-04-06,Medical,Apollo Pharmacy,783.25
+2025-04-07,Dining,Pizza Hut,545.42
+2025-04-07,Utilities,Electricity Board,1630.91
+2025-04-07,School Fees,Delhi Public School,6005.48
+2025-04-07,School Fees,Kids Academy,6434.77
+2025-04-07,Transport,Uber,248.41
+2025-04-07,Childcare,Little Stars Daycare,2512.8
+2025-04-07,Rent,Landlord Transfer,10666.01
+2025-04-08,Dining,Pizza Hut,578.65
+2025-04-08,Rent,Landlord Transfer,22808.6
+2025-04-08,School Fees,Delhi Public School,5856.19
+2025-04-08,Transport,Petrol Pump,309.41
+2025-04-08,Childcare,Nanny Payment,3225.95
+2025-04-08,Childcare,Little Stars Daycare,4097.31
+2025-04-09,Childcare,Little Stars Daycare,2244.73
+2025-04-09,Dining,Pizza Hut,573.95
+2025-04-09,Transport,Ola,167.04
+2025-04-09,Dining,Zomato,479.4
+2025-04-09,Transport,Ola,372.83
+2025-04-09,Childcare,Little Stars Daycare,2533.18
+2025-04-09,Childcare,Little Stars Daycare,3018.1
+2025-04-09,Transport,Ola,289.11
+2025-04-09,Medical,Family Clinic,536.5
+2025-04-09,Transport,Petrol Pump,214.37
+2025-04-09,Transport,Ola,237.61
+2025-04-09,Rent,Landlord Transfer,19886.66
+2025-04-09,Transport,Uber,301.81
+2025-04-10,Medical,Apollo Pharmacy,714.33
+2025-04-10,School Fees,Kids Academy,5792.04
+2025-04-10,Rent,Landlord Transfer,23925.05
+2025-04-10,School Fees,Kids Academy,4848.37
+2025-04-10,Transport,Uber,247.44
+2025-04-10,Dining,Swiggy,258.05
+2025-04-10,School Fees,Kids Academy,3632.19
+2025-04-10,Dining,Pizza Hut,409.6
+2025-04-10,Rent,Landlord Transfer,11847.43
+2025-04-10,Childcare,Little Stars Daycare,1814.8
+2025-04-10,School Fees,Kids Academy,3499.75
+2025-04-11,Groceries,BigBasket,981.26
+2025-04-11,Medical,Family Clinic,612.42
+2025-04-11,Groceries,DMart,586.7
+2025-04-11,Dining,Swiggy,492.82
+2025-04-11,Transport,Uber,321.37
+2025-04-12,Groceries,Reliance Fresh,829.11
+2025-04-12,Rent,Landlord Transfer,18216.58
+2025-04-12,Dining,Zomato,475.17
+2025-04-12,Utilities,Airtel Broadband,1171.46
+2025-04-13,School Fees,Delhi Public School,5166.6
+2025-04-13,Utilities,Airtel Broadband,1901.09
+2025-04-13,Transport,Ola,206.18
+2025-04-13,Medical,Apollo Pharmacy,727.11
+2025-04-13,Utilities,Electricity Board,1617.42
+2025-04-13,School Fees,Kids Academy,4961.73
+2025-04-13,Groceries,Reliance Fresh,627.06
+2025-04-13,Childcare,Little Stars Daycare,2008.97
+2025-04-14,School Fees,Kids Academy,4645.28
+2025-04-14,Dining,Zomato,423.7
+2025-04-14,Utilities,Water Dept,1111.86
+2025-04-14,Transport,Ola,159.96
+2025-04-14,Groceries,DMart,857.84
+2025-04-14,Dining,Pizza Hut,504.74
+2025-04-14,Medical,Family Clinic,681.85
+2025-04-15,Transport,Ola,216.97
+2025-04-15,Rent,Landlord Transfer,17694.12
+2025-04-15,Transport,Ola,229.49
+2025-04-15,Dining,Swiggy,682.26
+2025-04-15,Childcare,Little Stars Daycare,2618.37
+2025-04-15,Rent,Landlord Transfer,16565.12
+2025-04-15,School Fees,Delhi Public School,4597.11
+2025-04-15,School Fees,Delhi Public School,5760.78
+2025-04-16,School Fees,Delhi Public School,4630.12
+2025-04-16,Childcare,Nanny Payment,2164.41
+2025-04-16,Childcare,Little Stars Daycare,3292.67
+2025-04-16,School Fees,Delhi Public School,6938.36
+2025-04-16,Groceries,BigBasket,887.41
+2025-04-16,Groceries,Reliance Fresh,1039.96
+2025-04-16,Childcare,Little Stars Daycare,2246.87
+2025-04-17,Childcare,Nanny Payment,2993.87
+2025-04-17,Groceries,DMart,1257.51
+2025-04-17,Medical,Family Clinic,788.68
+2025-04-17,Dining,Zomato,557.5
+2025-04-17,Dining,Zomato,539.59
+2025-04-17,Childcare,Little Stars Daycare,3330.81
+2025-04-17,Childcare,Nanny Payment,4247.67
+2025-04-17,School Fees,Kids Academy,3912.89
+2025-04-17,School Fees,Kids Academy,4859.92
+2025-04-18,Childcare,Little Stars Daycare,3229.28
+2025-04-18,Medical,1mg,786.96
+2025-04-18,Rent,Landlord Transfer,18763.35
+2025-04-18,Childcare,Nanny Payment,3483.21
+2025-04-19,Utilities,Water Dept,1782.41
+2025-04-19,Dining,Zomato,346.2
+2025-04-19,Dining,Swiggy,525.64
+2025-04-19,Rent,Landlord Transfer,22008.0
+2025-04-19,Rent,Landlord Transfer,15713.99
+2025-04-19,Utilities,Water Dept,1837.06
+2025-04-19,Groceries,DMart,631.17
+2025-04-19,Utilities,Electricity Board,1741.05
+2025-04-19,Transport,Petrol Pump,477.42
+2025-04-19,Rent,Landlord Transfer,19257.38
+2025-04-19,Groceries,DMart,895.97
+2025-04-20,Medical,Family Clinic,574.75
+2025-04-20,Dining,Pizza Hut,391.21
+2025-04-20,Dining,Zomato,476.71
+2025-04-20,Transport,Petrol Pump,291.62
+2025-04-20,Groceries,Reliance Fresh,825.38
+2025-04-20,Dining,Zomato,480.61
+2025-04-20,Dining,Swiggy,702.05
+2025-04-20,Utilities,Airtel Broadband,2744.69
+2025-04-20,Childcare,Little Stars Daycare,4183.99
+2025-04-21,Utilities,Water Dept,1482.09
+2025-04-21,School Fees,Kids Academy,4872.89
+2025-04-21,Childcare,Nanny Payment,3034.27
+2025-04-21,Utilities,Water Dept,1899.22
+2025-04-21,Groceries,Reliance Fresh,1378.01
+2025-04-21,Medical,Apollo Pharmacy,673.15
+2025-04-21,School Fees,Kids Academy,3536.17
+2025-04-21,Utilities,Water Dept,619.34
+2025-04-21,School Fees,Kids Academy,4154.7
+2025-04-21,Medical,Apollo Pharmacy,550.48
+2025-04-21,Groceries,Reliance Fresh,1082.79
+2025-04-22,Rent,Landlord Transfer,25504.09
+2025-04-22,Transport,Uber,302.68
+2025-04-22,Childcare,Little Stars Daycare,2768.37
+2025-04-22,Groceries,DMart,883.61
+2025-04-22,Rent,Landlord Transfer,13968.66
+2025-04-22,Childcare,Little Stars Daycare,3614.79
+2025-04-22,Utilities,Electricity Board,2119.15
+2025-04-22,Transport,Petrol Pump,229.09
+2025-04-22,Dining,Pizza Hut,470.96
+2025-04-22,Groceries,DMart,473.22
+2025-04-22,School Fees,Kids Academy,4739.1
+2025-04-22,Medical,Apollo Pharmacy,507.08
+2025-04-22,Childcare,Nanny Payment,4552.99
+2025-04-22,Groceries,DMart,813.81
+2025-04-22,Medical,1mg,974.65
+2025-04-22,Utilities,Electricity Board,2468.96
+2025-04-23,Transport,Petrol Pump,344.96
+2025-04-23,Utilities,Airtel Broadband,2810.15
+2025-04-23,Dining,Swiggy,669.39
+2025-04-23,Groceries,Reliance Fresh,626.53
+2025-04-23,Groceries,BigBasket,901.32
+2025-04-23,Childcare,Nanny Payment,3103.44
+2025-04-23,Childcare,Nanny Payment,1680.76
+2025-04-23,School Fees,Delhi Public School,5908.73
+2025-04-23,Groceries,DMart,671.26
+2025-04-23,Medical,1mg,2148.7511633792465
+2025-04-24,School Fees,Kids Academy,5530.38
+2025-04-24,School Fees,Delhi Public School,6180.04
+2025-04-24,Rent,Landlord Transfer,18178.95
+2025-04-24,School Fees,Kids Academy,6202.13
+2025-04-24,Transport,Petrol Pump,193.47
+2025-04-24,School Fees,Delhi Public School,7540.83
+2025-04-24,Utilities,Airtel Broadband,1519.08
+2025-04-25,Rent,Landlord Transfer,20901.58
+2025-04-25,School Fees,Kids Academy,5389.77
+2025-04-25,Transport,Petrol Pump,218.03
+2025-04-25,Dining,Zomato,583.34
+2025-04-25,Childcare,Nanny Payment,1807.72
+2025-04-25,Groceries,Reliance Fresh,1069.68
+2025-04-25,Groceries,DMart,857.73
+2025-04-26,Utilities,Airtel Broadband,1305.24
+2025-04-26,School Fees,Delhi Public School,4461.83
+2025-04-26,Groceries,BigBasket,891.59
+2025-04-26,Groceries,Reliance Fresh,1488.53
+2025-04-26,Rent,Landlord Transfer,13100.35
+2025-04-26,Utilities,Electricity Board,1019.37
+2025-04-26,Rent,Landlord Transfer,23291.78
+2025-04-27,Medical,Family Clinic,550.43
+2025-04-27,Childcare,Little Stars Daycare,2893.93
+2025-04-27,Medical,Apollo Pharmacy,949.63
+2025-04-27,Rent,Landlord Transfer,24956.14
+2025-04-27,Utilities,Airtel Broadband,1859.15
+2025-04-27,Utilities,Electricity Board,1750.3
+2025-04-27,Utilities,Airtel Broadband,1478.45
+2025-04-27,School Fees,Kids Academy,5419.62
+2025-04-28,School Fees,Delhi Public School,5333.01
+2025-04-28,Transport,Uber,233.05
+2025-04-28,Rent,Landlord Transfer,23341.68
+2025-04-28,Transport,Uber,284.33
+2025-04-28,Medical,1mg,483.35
+2025-04-28,Dining,Zomato,502.99
+2025-04-29,Utilities,Water Dept,1644.69
+2025-04-29,Groceries,BigBasket,1150.93
+2025-04-29,Rent,Landlord Transfer,15903.8
+2025-04-29,Rent,Landlord Transfer,17047.58
+2025-04-29,Childcare,Little Stars Daycare,2924.14
+2025-04-29,School Fees,Delhi Public School,3971.91
+2025-04-29,Transport,Petrol Pump,307.59
+2025-04-29,Rent,Landlord Transfer,15939.41
+2025-04-29,School Fees,Delhi Public School,3178.56
+2025-04-29,Transport,Uber,243.12
+2025-04-30,Dining,Swiggy,424.54
+2025-04-30,Medical,Family Clinic,964.59
+2025-04-30,Groceries,DMart,710.21
+2025-04-30,Childcare,Little Stars Daycare,1616.71
+2025-04-30,Rent,Landlord Transfer,17785.64
+2025-04-30,Transport,Petrol Pump,219.63
+2025-04-30,Medical,Family Clinic,578.25
+2025-04-30,School Fees,Delhi Public School,4143.16
+2025-04-30,Groceries,BigBasket,707.83
+2025-05-01,Medical,Family Clinic,527.97
+2025-05-01,Medical,Apollo Pharmacy,579.33
+2025-05-01,Childcare,Nanny Payment,4269.7
+2025-05-01,Transport,Ola,244.06
+2025-05-01,Rent,Landlord Transfer,15561.16
+2025-05-01,Transport,Ola,172.02
+2025-05-01,Transport,Uber,364.53
+2025-05-01,Groceries,BigBasket,1226.34
+2025-05-01,School Fees,Kids Academy,5437.42
+2025-05-02,Dining,Pizza Hut,499.13
+2025-05-02,Rent,Landlord Transfer,10216.88
+2025-05-02,School Fees,Kids Academy,8340.64
+2025-05-02,Groceries,Reliance Fresh,792.52
+2025-05-02,Dining,Zomato,292.52
+2025-05-02,Rent,Landlord Transfer,16134.0
+2025-05-02,Childcare,Nanny Payment,2247.45
+2025-05-02,School Fees,Delhi Public School,5202.59
+2025-05-02,Utilities,Airtel Broadband,2584.3
+2025-05-02,Transport,Ola,313.2
+2025-05-02,Medical,Apollo Pharmacy,30.0
+2025-05-02,Medical,1mg,558.12
+2025-05-03,Groceries,Reliance Fresh,682.11
+2025-05-03,Medical,1mg,497.74
+2025-05-03,Childcare,Little Stars Daycare,4091.26
+2025-05-03,Utilities,Water Dept,1647.67
+2025-05-03,Transport,Uber,266.91
+2025-05-03,Rent,Landlord Transfer,21930.19
+2025-05-04,Transport,Ola,319.08
+2025-05-04,Rent,Landlord Transfer,15920.8
+2025-05-04,Utilities,Airtel Broadband,2261.38
+2025-05-04,Groceries,BigBasket,1102.57
+2025-05-04,Utilities,Water Dept,1447.4
+2025-05-04,Utilities,Airtel Broadband,1365.86
+2025-05-04,Childcare,Nanny Payment,1708.05
+2025-05-04,Childcare,Nanny Payment,3402.18
+2025-05-04,School Fees,Delhi Public School,3515.46
+2025-05-04,Childcare,Nanny Payment,4163.06
+2025-05-04,Groceries,BigBasket,1114.51
+2025-05-04,Rent,Landlord Transfer,21907.78
+2025-05-05,Transport,Petrol Pump,228.28
+2025-05-05,Rent,Landlord Transfer,21196.65
+2025-05-05,Transport,Uber,196.88
+2025-05-05,Rent,Landlord Transfer,15087.39
+2025-05-05,School Fees,Kids Academy,4549.76
+2025-05-05,Childcare,Little Stars Daycare,2676.36
+2025-05-05,Utilities,Airtel Broadband,2984.6
+2025-05-06,Utilities,Water Dept,1704.56
+2025-05-06,Transport,Ola,254.55
+2025-05-06,Transport,Ola,109.85
+2025-05-06,Dining,Zomato,606.17
+2025-05-06,Childcare,Nanny Payment,4107.43
+2025-05-06,Childcare,Nanny Payment,3900.12
+2025-05-06,Rent,Landlord Transfer,18323.54
+2025-05-07,Transport,Petrol Pump,218.21
+2025-05-07,Childcare,Little Stars Daycare,3323.48
+2025-05-07,Groceries,BigBasket,1241.18
+2025-05-07,Dining,Pizza Hut,266.88
+2025-05-07,School Fees,Delhi Public School,6735.08
+2025-05-07,Dining,Swiggy,459.34
+2025-05-07,School Fees,Kids Academy,3152.56
+2025-05-07,Dining,Zomato,404.98
+2025-05-08,Childcare,Little Stars Daycare,2694.24
+2025-05-08,Transport,Ola,294.82
+2025-05-08,School Fees,Delhi Public School,3617.47
+2025-05-08,Groceries,Reliance Fresh,1118.87
+2025-05-08,Transport,Uber,262.32
+2025-05-08,Childcare,Little Stars Daycare,3345.06
+2025-05-08,School Fees,Delhi Public School,4455.84
+2025-05-09,Medical,Apollo Pharmacy,852.27
+2025-05-09,Utilities,Airtel Broadband,1508.91
+2025-05-09,Childcare,Nanny Payment,2834.88
+2025-05-09,Childcare,Little Stars Daycare,4291.12
+2025-05-09,School Fees,Delhi Public School,6569.93
+2025-05-09,Dining,Zomato,310.4
+2025-05-09,Rent,Landlord Transfer,18807.03
+2025-05-10,Childcare,Little Stars Daycare,3492.89
+2025-05-10,Medical,1mg,564.7
+2025-05-10,Rent,Landlord Transfer,17616.1
+2025-05-10,Transport,Petrol Pump,227.29
+2025-05-10,Transport,Petrol Pump,339.37
+2025-05-10,Transport,Petrol Pump,362.56
+2025-05-10,Childcare,Little Stars Daycare,4106.28
+2025-05-10,School Fees,Kids Academy,4063.89
+2025-05-10,Groceries,BigBasket,877.03
+2025-05-10,Medical,Family Clinic,852.66
+2025-05-11,School Fees,Kids Academy,2388.63
+2025-05-11,Medical,Apollo Pharmacy,438.31
+2025-05-11,Rent,Landlord Transfer,18908.73
+2025-05-11,Utilities,Airtel Broadband,2516.13
+2025-05-11,Groceries,DMart,593.18
+2025-05-11,Medical,1mg,856.45
+2025-05-11,Rent,Landlord Transfer,19103.33
+2025-05-11,Groceries,BigBasket,985.47
+2025-05-11,Childcare,Little Stars Daycare,3123.66
+2025-05-11,Childcare,Little Stars Daycare,3071.07
+2025-05-11,Utilities,Electricity Board,1283.94
+2025-05-11,Dining,Swiggy,402.97
+2025-05-11,Medical,Apollo Pharmacy,782.47
+2025-05-11,Medical,1mg,1034.56
+2025-05-12,Utilities,Airtel Broadband,1601.94
+2025-05-12,School Fees,Delhi Public School,5131.58
+2025-05-12,Medical,1mg,548.02
+2025-05-12,Rent,Landlord Transfer,20681.32
+2025-05-12,Rent,Landlord Transfer,33414.45
+2025-05-12,Childcare,Nanny Payment,3047.42
+2025-05-12,Groceries,Reliance Fresh,1324.81
+2025-05-12,Dining,Pizza Hut,435.31
+2025-05-12,Transport,Ola,285.31
+2025-05-13,Medical,1mg,626.51
+2025-05-13,Dining,Swiggy,530.35
+2025-05-13,Dining,Zomato,2357.952001922106
+2025-05-13,Dining,Zomato,612.98
+2025-05-13,Groceries,Reliance Fresh,1093.67
+2025-05-13,Medical,Family Clinic,822.11
+2025-05-13,Medical,Apollo Pharmacy,745.02
+2025-05-14,Groceries,DMart,817.91
+2025-05-14,Dining,Zomato,515.63
+2025-05-14,Childcare,Nanny Payment,2944.12
+2025-05-14,Rent,Landlord Transfer,25337.37
+2025-05-14,Groceries,Reliance Fresh,930.63
+2025-05-14,School Fees,Delhi Public School,3265.47
+2025-05-14,Utilities,Electricity Board,2371.92
+2025-05-14,Transport,Uber,207.34
+2025-05-14,Rent,Landlord Transfer,18099.99
+2025-05-15,Groceries,BigBasket,935.79
+2025-05-15,Groceries,BigBasket,1298.35
+2025-05-15,School Fees,Kids Academy,4885.83
+2025-05-15,Medical,Family Clinic,610.43
+2025-05-15,Medical,Apollo Pharmacy,300.38
+2025-05-15,Transport,Uber,217.92
+2025-05-15,Transport,Uber,328.87
+2025-05-16,Childcare,Little Stars Daycare,2729.7
+2025-05-16,Medical,1mg,513.59
+2025-05-16,Utilities,Airtel Broadband,1729.97
+2025-05-16,Childcare,Nanny Payment,2496.2
+2025-05-17,Transport,Ola,408.19
+2025-05-17,Rent,Landlord Transfer,10338.97
+2025-05-17,Dining,Zomato,485.79
+2025-05-17,Transport,Petrol Pump,199.42
+2025-05-17,Rent,Landlord Transfer,14183.09
+2025-05-17,Utilities,Water Dept,2647.18
+2025-05-17,Medical,1mg,810.87
+2025-05-17,School Fees,Delhi Public School,5702.74
+2025-05-17,Medical,Family Clinic,995.31
+2025-05-18,Utilities,Water Dept,934.02
+2025-05-18,Groceries,BigBasket,752.93
+2025-05-18,Dining,Zomato,628.41
+2025-05-18,Medical,Family Clinic,900.46
+2025-05-18,Childcare,Little Stars Daycare,3048.22
+2025-05-18,Utilities,Airtel Broadband,2254.47
+2025-05-18,Transport,Petrol Pump,238.65
+2025-05-18,Dining,Swiggy,574.12
+2025-05-18,Dining,Zomato,570.27
+2025-05-18,Medical,Apollo Pharmacy,766.66
+2025-05-19,Utilities,Airtel Broadband,2082.41
+2025-05-19,Groceries,Reliance Fresh,973.51
+2025-05-19,Rent,Landlord Transfer,20216.61
+2025-05-19,Dining,Pizza Hut,605.08
+2025-05-19,Groceries,BigBasket,6718.9820919605345
+2025-05-19,Rent,Landlord Transfer,27032.52
+2025-05-20,Utilities,Water Dept,1833.36
+2025-05-20,Transport,Ola,353.66
+2025-05-20,Transport,Petrol Pump,285.01
+2025-05-20,Utilities,Water Dept,2559.63
+2025-05-20,Transport,Uber,319.96
+2025-05-20,Childcare,Nanny Payment,2294.96
+2025-05-21,Medical,Family Clinic,960.82
+2025-05-21,Utilities,Airtel Broadband,1416.13
+2025-05-21,Groceries,Reliance Fresh,559.07
+2025-05-21,Medical,Family Clinic,708.02
+2025-05-21,Utilities,Water Dept,1990.6
+2025-05-22,Medical,Family Clinic,626.13
+2025-05-22,Transport,Petrol Pump,245.08
+2025-05-22,Dining,Swiggy,589.63
+2025-05-22,Medical,Family Clinic,931.44
+2025-05-22,School Fees,Kids Academy,3849.25
+2025-05-22,Dining,Swiggy,552.09
+2025-05-22,Utilities,Water Dept,1501.84
+2025-05-22,School Fees,Delhi Public School,3610.4
+2025-05-22,Utilities,Airtel Broadband,960.8
+2025-05-23,Groceries,DMart,1148.54
+2025-05-23,Medical,1mg,628.15
+2025-05-23,Transport,Petrol Pump,376.07
+2025-05-23,Dining,Pizza Hut,507.87
+2025-05-23,Medical,Apollo Pharmacy,589.02
+2025-05-23,Dining,Pizza Hut,367.27
+2025-05-23,Childcare,Little Stars Daycare,3237.15
+2025-05-23,Transport,Uber,209.29
+2025-05-23,Medical,Family Clinic,864.02
+2025-05-24,Groceries,DMart,933.35
+2025-05-24,Rent,Landlord Transfer,16657.75
+2025-05-24,Rent,Landlord Transfer,15728.45
+2025-05-24,Dining,Swiggy,375.19
+2025-05-24,Groceries,Reliance Fresh,1053.64
+2025-05-24,Rent,Landlord Transfer,22748.6
+2025-05-24,Transport,Uber,289.55
+2025-05-25,Rent,Landlord Transfer,15529.6
+2025-05-25,Medical,1mg,576.5
+2025-05-25,Dining,Zomato,527.34
+2025-05-25,Dining,Zomato,563.29
+2025-05-25,Dining,Pizza Hut,441.79
+2025-05-25,Transport,Petrol Pump,279.71
+2025-05-26,Groceries,BigBasket,669.17
+2025-05-26,Dining,Pizza Hut,634.1
+2025-05-26,Rent,Landlord Transfer,23230.28
+2025-05-26,School Fees,Delhi Public School,4288.96
+2025-05-27,Dining,Swiggy,673.04
+2025-05-27,Rent,Landlord Transfer,24120.12
+2025-05-27,Transport,Petrol Pump,274.4
+2025-05-27,Groceries,DMart,712.43
+2025-05-27,School Fees,Kids Academy,6570.29
+2025-05-27,Groceries,BigBasket,961.15
+2025-05-27,Groceries,BigBasket,886.51
+2025-05-27,Utilities,Electricity Board,2084.58
+2025-05-27,Utilities,Water Dept,2657.9
+2025-05-28,Groceries,DMart,725.78
+2025-05-28,Dining,Swiggy,459.07
+2025-05-28,Transport,Uber,211.44
+2025-05-28,Dining,Pizza Hut,473.06
+2025-05-28,Rent,Landlord Transfer,18840.58
+2025-05-29,Utilities,Water Dept,1647.52
+2025-05-29,Utilities,Electricity Board,2060.89
+2025-05-29,Medical,1mg,869.45
+2025-05-29,Medical,1mg,470.63
+2025-05-29,School Fees,Delhi Public School,4858.98
+2025-05-29,Transport,Uber,413.65
+2025-05-29,Utilities,Water Dept,1157.1
+2025-05-29,Childcare,Little Stars Daycare,3042.13
+2025-05-29,Transport,Ola,287.33
+2025-05-30,Transport,Petrol Pump,261.52
+2025-05-30,Dining,Zomato,661.15
+2025-05-30,Dining,Zomato,613.99
+2025-05-30,School Fees,Kids Academy,4669.23
+2025-05-30,Dining,Pizza Hut,427.49
+2025-05-30,Groceries,Reliance Fresh,1027.96
+2025-05-30,School Fees,Kids Academy,8482.42
+2025-05-30,Transport,Uber,939.3955770502473
+2025-05-30,School Fees,Kids Academy,5063.53
+2025-05-30,Medical,Family Clinic,684.94
+2025-05-31,Childcare,Little Stars Daycare,1825.81
+2025-05-31,School Fees,Delhi Public School,7059.09
+2025-05-31,Transport,Ola,108.79
+2025-05-31,Dining,Pizza Hut,418.42
+2025-05-31,Childcare,Little Stars Daycare,2504.79
+2025-05-31,Medical,1mg,635.27
+2025-05-31,Dining,Zomato,302.19
+2025-05-31,Transport,Ola,252.65
+2025-05-31,Rent,Landlord Transfer,21124.34
+2025-05-31,Rent,Landlord Transfer,10908.08
+2025-05-31,Childcare,Nanny Payment,4047.81
+2025-05-31,Rent,Landlord Transfer,18555.02
+2025-06-01,School Fees,Delhi Public School,2749.4
+2025-06-01,Groceries,BigBasket,1259.18
+2025-06-01,Transport,Uber,160.22
+2025-06-01,Medical,1mg,480.87
+2025-06-01,Childcare,Nanny Payment,3002.38
+2025-06-01,Utilities,Water Dept,1997.44
+2025-06-01,Childcare,Nanny Payment,3630.67
+2025-06-01,Medical,Family Clinic,603.06
+2025-06-02,Utilities,Airtel Broadband,1412.49
+2025-06-02,Dining,Zomato,797.18
+2025-06-02,Transport,Ola,315.67
+2025-06-02,Medical,Apollo Pharmacy,1086.9
+2025-06-02,Dining,Swiggy,479.23
+2025-06-02,Childcare,Nanny Payment,2599.32
+2025-06-02,Utilities,Electricity Board,1990.12
+2025-06-02,Groceries,DMart,953.02
+2025-06-02,Utilities,Electricity Board,2202.17
+2025-06-02,Transport,Uber,326.62
+2025-06-02,School Fees,Delhi Public School,1237.06
+2025-06-03,School Fees,Kids Academy,5270.45
+2025-06-03,School Fees,Delhi Public School,5099.91
+2025-06-03,Dining,Swiggy,636.48
+2025-06-03,Utilities,Water Dept,2014.39
+2025-06-03,Childcare,Little Stars Daycare,3576.53
+2025-06-03,Childcare,Little Stars Daycare,4494.89
+2025-06-03,Groceries,DMart,1114.96
+2025-06-03,Medical,Apollo Pharmacy,614.94
+2025-06-03,Utilities,Water Dept,1517.02
+2025-06-03,Medical,Apollo Pharmacy,570.16
+2025-06-04,Transport,Uber,226.77
+2025-06-04,School Fees,Kids Academy,4228.93
+2025-06-04,Transport,Petrol Pump,260.72
+2025-06-04,School Fees,Delhi Public School,5294.25
+2025-06-04,School Fees,Delhi Public School,6440.09
+2025-06-04,Medical,1mg,686.46
+2025-06-04,School Fees,Kids Academy,6911.62
+2025-06-04,Groceries,BigBasket,772.4
+2025-06-05,Dining,Pizza Hut,656.18
+2025-06-05,Medical,Family Clinic,922.46
+2025-06-05,School Fees,Delhi Public School,3831.0
+2025-06-05,Childcare,Nanny Payment,2674.8
+2025-06-05,School Fees,Kids Academy,4961.48
+2025-06-05,Utilities,Electricity Board,1112.69
+2025-06-05,School Fees,Kids Academy,3110.45
+2025-06-06,Medical,Family Clinic,706.44
+2025-06-06,Dining,Swiggy,309.24
+2025-06-06,Transport,Ola,284.43
+2025-06-06,Rent,Landlord Transfer,21883.8
+2025-06-06,Rent,Landlord Transfer,15135.04
+2025-06-06,Dining,Swiggy,581.21
+2025-06-06,Transport,Petrol Pump,255.11
+2025-06-06,Childcare,Nanny Payment,2918.63
+2025-06-06,Transport,Petrol Pump,321.84
+2025-06-06,School Fees,Delhi Public School,4323.65
+2025-06-06,Rent,Landlord Transfer,7837.39
+2025-06-07,Rent,Landlord Transfer,22533.39
+2025-06-07,Childcare,Nanny Payment,3532.4
+2025-06-07,Rent,Landlord Transfer,25796.66
+2025-06-07,School Fees,Kids Academy,5629.18
+2025-06-07,School Fees,Kids Academy,5474.37
+2025-06-07,School Fees,Kids Academy,6037.67
+2025-06-07,School Fees,Kids Academy,6190.04
+2025-06-07,Utilities,Airtel Broadband,1652.74
+2025-06-07,Rent,Landlord Transfer,22803.49
+2025-06-07,Rent,Landlord Transfer,4770.23
+2025-06-07,Transport,Petrol Pump,232.2
+2025-06-07,Groceries,Reliance Fresh,1041.22
+2025-06-07,Groceries,Reliance Fresh,550.13
+2025-06-07,Utilities,Electricity Board,1832.97
+2025-06-07,Rent,Landlord Transfer,19423.11
+2025-06-08,Transport,Uber,189.36
+2025-06-08,Dining,Zomato,785.37
+2025-06-08,Medical,Apollo Pharmacy,732.42
+2025-06-08,Utilities,Electricity Board,1654.37
+2025-06-09,Childcare,Nanny Payment,3801.54
+2025-06-09,Dining,Swiggy,363.74
+2025-06-09,Utilities,Electricity Board,816.41
+2025-06-09,Rent,Landlord Transfer,14693.53
+2025-06-09,School Fees,Kids Academy,3519.34
+2025-06-10,Childcare,Nanny Payment,2657.28
+2025-06-10,Rent,Landlord Transfer,13360.02
+2025-06-10,Childcare,Little Stars Daycare,2728.91
+2025-06-10,School Fees,Delhi Public School,4901.5
+2025-06-10,Utilities,Electricity Board,1182.17
+2025-06-10,Childcare,Nanny Payment,3009.18
+2025-06-10,Medical,Apollo Pharmacy,504.93
+2025-06-10,Groceries,DMart,991.41
+2025-06-10,Utilities,Airtel Broadband,2284.66
+2025-06-11,Transport,Ola,321.05
+2025-06-11,Transport,Uber,140.67
+2025-06-11,Childcare,Little Stars Daycare,2470.06
+2025-06-11,Utilities,Water Dept,1607.76
+2025-06-11,Transport,Ola,131.66
+2025-06-11,Rent,Landlord Transfer,17602.45
+2025-06-11,Transport,Uber,245.82
+2025-06-11,Medical,Family Clinic,359.91
+2025-06-12,Groceries,BigBasket,673.79
+2025-06-12,Dining,Swiggy,337.51
+2025-06-12,Groceries,BigBasket,715.18
+2025-06-12,School Fees,Delhi Public School,5620.8
+2025-06-12,Transport,Ola,216.02
+2025-06-12,Rent,Landlord Transfer,22992.28
+2025-06-12,Transport,Uber,191.16
+2025-06-12,Transport,Petrol Pump,303.96
+2025-06-13,Childcare,Little Stars Daycare,3221.23
+2025-06-13,School Fees,Delhi Public School,4605.75
+2025-06-13,Transport,Ola,266.74
+2025-06-13,School Fees,Kids Academy,3080.21
+2025-06-13,Utilities,Airtel Broadband,1664.83
+2025-06-13,Groceries,Reliance Fresh,407.84
+2025-06-14,Utilities,Electricity Board,2448.73
+2025-06-14,School Fees,Kids Academy,2848.09
+2025-06-14,Medical,1mg,710.48
+2025-06-14,School Fees,Kids Academy,6641.83
+2025-06-14,Groceries,Reliance Fresh,1261.45
+2025-06-14,Utilities,Water Dept,2114.63
+2025-06-15,School Fees,Kids Academy,4927.78
+2025-06-15,Groceries,BigBasket,480.45
+2025-06-15,Rent,Landlord Transfer,24108.5
+2025-06-15,Utilities,Water Dept,1906.38
+2025-06-15,Medical,1mg,651.64
+2025-06-15,Dining,Pizza Hut,644.26
+2025-06-15,Groceries,Reliance Fresh,1096.46
+2025-06-15,Childcare,Nanny Payment,2130.47
+2025-06-15,Transport,Ola,197.28
+2025-06-15,Childcare,Little Stars Daycare,3724.5
+2025-06-16,Rent,Landlord Transfer,9238.86
+2025-06-16,Rent,Landlord Transfer,22683.95
+2025-06-16,Utilities,Airtel Broadband,1749.65
+2025-06-16,Dining,Pizza Hut,523.65
+2025-06-16,Rent,Landlord Transfer,13742.62
+2025-06-16,Dining,Pizza Hut,533.27
+2025-06-16,Rent,Landlord Transfer,14386.89
+2025-06-16,Transport,Uber,221.34
+2025-06-16,School Fees,Delhi Public School,4551.52
+2025-06-16,Transport,Petrol Pump,264.32
+2025-06-17,School Fees,Kids Academy,6408.52
+2025-06-17,Utilities,Electricity Board,1510.79
+2025-06-17,Groceries,BigBasket,634.62
+2025-06-17,School Fees,Delhi Public School,3522.52
+2025-06-17,Transport,Petrol Pump,170.24
+2025-06-17,Childcare,Nanny Payment,2394.75
+2025-06-18,Groceries,DMart,1089.99
+2025-06-18,Transport,Uber,260.42
+2025-06-18,Groceries,BigBasket,661.82
+2025-06-18,School Fees,Delhi Public School,4255.87
+2025-06-18,Utilities,Electricity Board,2412.49
+2025-06-18,Utilities,Airtel Broadband,2096.52
+2025-06-18,Childcare,Little Stars Daycare,3521.25
+2025-06-19,School Fees,Kids Academy,3005.7
+2025-06-19,School Fees,Kids Academy,5697.15
+2025-06-19,Childcare,Nanny Payment,3610.53
+2025-06-19,Utilities,Water Dept,2118.73
+2025-06-19,Groceries,BigBasket,954.87
+2025-06-19,Medical,Family Clinic,843.22
+2025-06-20,Childcare,Little Stars Daycare,4563.91
+2025-06-20,Utilities,Electricity Board,1392.76
+2025-06-20,Transport,Petrol Pump,243.62
+2025-06-20,Groceries,BigBasket,921.94
+2025-06-20,Groceries,BigBasket,1098.07
+2025-06-20,Medical,1mg,1096.87
+2025-06-20,Rent,Landlord Transfer,26239.39
+2025-06-21,Groceries,DMart,949.65
+2025-06-21,School Fees,Delhi Public School,5967.39
+2025-06-21,Transport,Uber,294.83
+2025-06-21,Utilities,Water Dept,1359.34
+2025-06-21,Medical,Apollo Pharmacy,664.15
+2025-06-21,Childcare,Nanny Payment,3738.36
+2025-06-21,Groceries,Reliance Fresh,898.69
+2025-06-22,Utilities,Electricity Board,1480.61
+2025-06-22,Groceries,Reliance Fresh,310.47
+2025-06-22,Dining,Swiggy,711.49
+2025-06-22,Groceries,BigBasket,948.75
+2025-06-23,Transport,Ola,234.23
+2025-06-23,Medical,1mg,686.16
+2025-06-23,Utilities,Airtel Broadband,2141.83
+2025-06-23,Groceries,Reliance Fresh,653.76
+2025-06-23,School Fees,Kids Academy,4892.59
+2025-06-23,Rent,Landlord Transfer,22559.23
+2025-06-24,Childcare,Little Stars Daycare,3071.39
+2025-06-24,Childcare,Nanny Payment,3602.48
+2025-06-24,School Fees,Delhi Public School,4424.12
+2025-06-24,Groceries,Reliance Fresh,779.8
+2025-06-25,Transport,Ola,1213.5236688821194
+2025-06-25,Groceries,Reliance Fresh,822.42
+2025-06-25,Medical,Family Clinic,801.57
+2025-06-25,Medical,Apollo Pharmacy,890.57
+2025-06-25,Dining,Pizza Hut,451.44
+2025-06-25,Transport,Petrol Pump,174.8
+2025-06-25,Groceries,DMart,1241.0
+2025-06-25,Groceries,BigBasket,999.64
+2025-06-25,Utilities,Electricity Board,2038.96
+2025-06-25,Dining,Pizza Hut,522.52
+2025-06-25,Rent,Landlord Transfer,18790.71
+2025-06-26,Dining,Swiggy,365.95
+2025-06-26,Rent,Landlord Transfer,15987.7
+2025-06-26,Transport,Petrol Pump,175.72
+2025-06-26,Rent,Landlord Transfer,18484.41
+2025-06-26,Groceries,BigBasket,917.97
+2025-06-26,School Fees,Delhi Public School,4335.31
+2025-06-26,Childcare,Nanny Payment,3012.52
+2025-06-26,School Fees,Kids Academy,3593.2
+2025-06-27,Childcare,Nanny Payment,2738.28
+2025-06-27,Dining,Zomato,539.52
+2025-06-27,Rent,Landlord Transfer,13757.08
+2025-06-27,Groceries,DMart,807.31
+2025-06-27,Rent,Landlord Transfer,12385.78
+2025-06-27,School Fees,Delhi Public School,4558.22
+2025-06-27,Groceries,BigBasket,1076.21
+2025-06-28,Dining,Zomato,429.2
+2025-06-28,Rent,Landlord Transfer,13384.62
+2025-06-28,School Fees,Delhi Public School,4716.73
+2025-06-28,Utilities,Water Dept,939.25
+2025-06-29,Medical,Family Clinic,380.38
+2025-06-29,Groceries,Reliance Fresh,1010.27
+2025-06-29,Dining,Zomato,350.92
+2025-06-29,Transport,Ola,265.58
+2025-06-29,Utilities,Airtel Broadband,1910.96
+2025-06-29,Dining,Pizza Hut,558.98
+2025-06-29,Utilities,Airtel Broadband,1535.17
+2025-06-29,Rent,Landlord Transfer,11260.33
+2025-06-29,Transport,Uber,286.55
+2025-06-30,School Fees,Kids Academy,5895.95
+2025-06-30,Rent,Landlord Transfer,14948.69
+2025-06-30,Medical,Apollo Pharmacy,661.1
+2025-06-30,Childcare,Little Stars Daycare,3722.67
+2025-06-30,Dining,Swiggy,527.26
+2025-06-30,School Fees,Delhi Public School,4881.95
+2025-06-30,Medical,Apollo Pharmacy,1161.36
+2025-06-30,Rent,Landlord Transfer,23550.84
+2025-06-30,Dining,Swiggy,485.52
+2025-06-30,Medical,Apollo Pharmacy,388.12
+2025-06-30,School Fees,Delhi Public School,4102.38
+2025-06-30,Childcare,Little Stars Daycare,3962.69
+2025-07-01,Groceries,Reliance Fresh,897.95
+2025-07-01,Rent,Landlord Transfer,18413.56
+2025-07-01,Medical,Family Clinic,249.48
+2025-07-01,School Fees,Kids Academy,3651.73
+2025-07-01,Rent,Landlord Transfer,13866.56
+2025-07-01,Dining,Pizza Hut,514.8
+2025-07-01,Medical,Apollo Pharmacy,379.65
+2025-07-01,Dining,Swiggy,330.6
+2025-07-02,Dining,Zomato,379.7
+2025-07-02,Transport,Uber,295.84
+2025-07-02,Rent,Landlord Transfer,89790.17206245368
+2025-07-02,Medical,Family Clinic,739.15
+2025-07-02,Dining,Zomato,530.56
+2025-07-02,Medical,1mg,594.74
+2025-07-02,Medical,Family Clinic,563.9
+2025-07-02,Groceries,BigBasket,716.02
+2025-07-03,Medical,Apollo Pharmacy,504.21
+2025-07-03,Rent,Landlord Transfer,20120.17
+2025-07-03,Medical,1mg,702.32
+2025-07-04,Dining,Zomato,433.67
+2025-07-04,Childcare,Little Stars Daycare,3023.66
+2025-07-04,Transport,Uber,193.94
+2025-07-04,Childcare,Nanny Payment,3733.28
+2025-07-04,Childcare,Nanny Payment,3962.81
+2025-07-04,Childcare,Nanny Payment,3141.09
+2025-07-04,Groceries,DMart,537.07
+2025-07-04,Groceries,DMart,1101.39
+2025-07-04,Rent,Landlord Transfer,14437.85
+2025-07-04,Groceries,Reliance Fresh,940.66
+2025-07-05,Childcare,Little Stars Daycare,3983.75
+2025-07-05,Utilities,Water Dept,2341.12
+2025-07-05,Dining,Zomato,442.03
+2025-07-05,Dining,Swiggy,452.33
+2025-07-05,Groceries,BigBasket,823.37
+2025-07-05,Dining,Zomato,561.11
+2025-07-05,School Fees,Delhi Public School,4008.1
+2025-07-05,Transport,Petrol Pump,258.14
+2025-07-05,Rent,Landlord Transfer,14823.25
+2025-07-05,Dining,Pizza Hut,551.93
+2025-07-06,Rent,Landlord Transfer,23208.49
+2025-07-06,Groceries,Reliance Fresh,798.09
+2025-07-06,Groceries,BigBasket,1047.74
+2025-07-06,Groceries,Reliance Fresh,897.35
+2025-07-06,Utilities,Airtel Broadband,834.18
+2025-07-06,Medical,Family Clinic,869.59
+2025-07-06,School Fees,Kids Academy,6539.98
+2025-07-07,Groceries,Reliance Fresh,720.08
+2025-07-07,Transport,Ola,331.75
+2025-07-07,Childcare,Nanny Payment,3413.44
+2025-07-07,Groceries,BigBasket,1075.68
+2025-07-07,Utilities,Electricity Board,2063.65
+2025-07-07,Transport,Ola,371.55
+2025-07-07,School Fees,Delhi Public School,6658.86
+2025-07-07,Utilities,Water Dept,1683.88
+2025-07-08,Transport,Uber,322.77
+2025-07-08,Medical,Family Clinic,932.95
+2025-07-08,Medical,Family Clinic,789.64
+2025-07-08,Groceries,BigBasket,890.78
+2025-07-08,Medical,Apollo Pharmacy,835.73
+2025-07-08,Medical,Family Clinic,602.65
+2025-07-08,Rent,Landlord Transfer,22330.65
+2025-07-09,Childcare,Little Stars Daycare,2985.77
+2025-07-09,Rent,Landlord Transfer,10647.68
+2025-07-09,Transport,Petrol Pump,345.36
+2025-07-09,School Fees,Kids Academy,6896.72
+2025-07-09,Rent,Landlord Transfer,19345.63
+2025-07-09,School Fees,Delhi Public School,6627.38
+2025-07-09,Medical,Apollo Pharmacy,595.61
+2025-07-09,Medical,Family Clinic,834.15
+2025-07-10,Utilities,Airtel Broadband,2272.1
+2025-07-10,Transport,Petrol Pump,113.45
+2025-07-10,Rent,Landlord Transfer,28257.27
+2025-07-10,Transport,Petrol Pump,222.06
+2025-07-10,School Fees,Delhi Public School,7164.14
+2025-07-10,Childcare,Little Stars Daycare,2196.51
+2025-07-10,Childcare,Nanny Payment,3273.13
+2025-07-11,Transport,Uber,250.1
+2025-07-11,Medical,Apollo Pharmacy,517.91
+2025-07-11,Dining,Zomato,361.47
+2025-07-11,Utilities,Electricity Board,1303.25
+2025-07-12,Transport,Uber,268.79
+2025-07-12,Transport,Uber,235.75
+2025-07-12,Transport,Uber,155.53
+2025-07-12,Rent,Landlord Transfer,22738.97
+2025-07-12,Medical,Apollo Pharmacy,904.09
+2025-07-12,School Fees,Kids Academy,5316.48
+2025-07-12,Medical,Apollo Pharmacy,881.81
+2025-07-12,Childcare,Nanny Payment,932.38
+2025-07-12,Groceries,Reliance Fresh,794.69
+2025-07-13,Childcare,Little Stars Daycare,3913.32
+2025-07-13,School Fees,Kids Academy,4390.58
+2025-07-13,Rent,Landlord Transfer,20857.48
+2025-07-13,Rent,Landlord Transfer,15951.4
+2025-07-13,Medical,1mg,719.06
+2025-07-13,Childcare,Little Stars Daycare,2888.78
+2025-07-13,Rent,Landlord Transfer,16914.56
+2025-07-13,Childcare,Little Stars Daycare,3446.01
+2025-07-13,Childcare,Nanny Payment,2897.01
+2025-07-13,Childcare,Little Stars Daycare,3653.37
+2025-07-14,School Fees,Delhi Public School,5758.27
+2025-07-14,Medical,Apollo Pharmacy,814.28
+2025-07-14,Transport,Ola,280.98
+2025-07-14,Childcare,Little Stars Daycare,2740.8
+2025-07-14,Utilities,Electricity Board,1285.81
+2025-07-14,School Fees,Delhi Public School,3636.43
+2025-07-14,Dining,Pizza Hut,640.31
+2025-07-14,Utilities,Electricity Board,1948.97
+2025-07-14,Childcare,Little Stars Daycare,3803.89
+2025-07-14,Medical,1mg,598.62
+2025-07-15,Rent,Landlord Transfer,17623.71
+2025-07-15,Rent,Landlord Transfer,19488.52
+2025-07-15,Medical,Apollo Pharmacy,922.27
+2025-07-15,Childcare,Nanny Payment,1298.28
+2025-07-15,Rent,Landlord Transfer,20879.59
+2025-07-15,Dining,Pizza Hut,659.85
+2025-07-15,Transport,Petrol Pump,203.63
+2025-07-16,Groceries,DMart,1486.06
+2025-07-16,Medical,Apollo Pharmacy,820.44
+2025-07-16,Rent,Landlord Transfer,17075.03
+2025-07-16,Medical,Apollo Pharmacy,785.11
+2025-07-16,Groceries,DMart,955.17
+2025-07-16,Medical,Family Clinic,638.18
+2025-07-16,Childcare,Nanny Payment,2852.43
+2025-07-16,Rent,Landlord Transfer,11077.02
+2025-07-16,Transport,Uber,285.63
+2025-07-16,Dining,Zomato,567.2
+2025-07-17,Utilities,Airtel Broadband,2203.78
+2025-07-17,Childcare,Little Stars Daycare,2336.33
+2025-07-17,Dining,Zomato,401.65
+2025-07-17,Utilities,Electricity Board,1713.26
+2025-07-17,Dining,Pizza Hut,362.3
+2025-07-17,Rent,Landlord Transfer,9120.95
+2025-07-17,Medical,1mg,675.46
+2025-07-18,Dining,Zomato,402.2
+2025-07-18,School Fees,Delhi Public School,4584.82
+2025-07-18,Rent,Landlord Transfer,13927.06
+2025-07-18,Childcare,Nanny Payment,3258.59
+2025-07-18,Medical,Apollo Pharmacy,660.76
+2025-07-18,Transport,Ola,288.07
+2025-07-18,Childcare,Little Stars Daycare,3868.66
+2025-07-19,Dining,Zomato,492.96
+2025-07-19,Utilities,Electricity Board,2738.36
+2025-07-19,Dining,Swiggy,687.17
+2025-07-19,Utilities,Airtel Broadband,1920.23
+2025-07-19,Utilities,Water Dept,2090.97
+2025-07-19,Groceries,Reliance Fresh,911.8
+2025-07-19,Groceries,Reliance Fresh,1156.17
+2025-07-19,Groceries,BigBasket,855.17
+2025-07-19,School Fees,Kids Academy,3475.75
+2025-07-19,Medical,1mg,905.01
+2025-07-19,Childcare,Nanny Payment,3092.34
+2025-07-20,Dining,Pizza Hut,450.73
+2025-07-20,Rent,Landlord Transfer,24875.29
+2025-07-20,Groceries,BigBasket,1119.27
+2025-07-20,Groceries,BigBasket,407.17
+2025-07-20,Groceries,BigBasket,1204.32
+2025-07-21,Utilities,Water Dept,1526.3
+2025-07-21,Rent,Landlord Transfer,19023.82
+2025-07-21,Transport,Ola,256.03
+2025-07-21,Transport,Ola,261.69
+2025-07-22,Transport,Petrol Pump,266.97
+2025-07-22,Dining,Zomato,742.53
+2025-07-22,Childcare,Little Stars Daycare,3861.7
+2025-07-22,Medical,Apollo Pharmacy,570.5
+2025-07-22,Groceries,Reliance Fresh,551.66
+2025-07-22,Groceries,BigBasket,955.52
+2025-07-23,Medical,Family Clinic,1047.91
+2025-07-23,School Fees,Delhi Public School,4430.11
+2025-07-23,Transport,Petrol Pump,239.77
+2025-07-23,Rent,Landlord Transfer,16828.56
+2025-07-24,Groceries,DMart,1132.56
+2025-07-24,School Fees,Delhi Public School,7038.95
+2025-07-24,School Fees,Kids Academy,6936.0
+2025-07-24,School Fees,Kids Academy,4981.36
+2025-07-24,Transport,Petrol Pump,407.38
+2025-07-24,Groceries,Reliance Fresh,1196.62
+2025-07-24,Dining,Pizza Hut,409.45
+2025-07-24,Rent,Landlord Transfer,15455.57
+2025-07-24,Transport,Uber,268.55
+2025-07-24,Dining,Pizza Hut,343.94
+2025-07-24,Dining,Swiggy,614.04
+2025-07-24,Transport,Petrol Pump,347.33
+2025-07-24,Medical,Apollo Pharmacy,733.27
+2025-07-24,School Fees,Kids Academy,3390.59
+2025-07-25,Transport,Ola,295.16
+2025-07-25,Utilities,Airtel Broadband,2024.06
+2025-07-25,Medical,Family Clinic,635.99
+2025-07-25,Childcare,Nanny Payment,3436.42
+2025-07-25,School Fees,Kids Academy,5899.58
+2025-07-25,Utilities,Airtel Broadband,1766.16
+2025-07-25,Rent,Landlord Transfer,19092.33
+2025-07-25,Transport,Petrol Pump,198.97
+2025-07-25,Transport,Petrol Pump,120.36
+2025-07-25,School Fees,Delhi Public School,3360.76
+2025-07-25,Rent,Landlord Transfer,15100.05
+2025-07-26,Childcare,Nanny Payment,3222.04
+2025-07-26,School Fees,Delhi Public School,3301.47
+2025-07-26,School Fees,Kids Academy,3844.68
+2025-07-26,Childcare,Nanny Payment,1406.98
+2025-07-26,Utilities,Electricity Board,1361.47
+2025-07-26,Dining,Swiggy,585.75
+2025-07-26,Rent,Landlord Transfer,16201.93
+2025-07-27,Rent,Landlord Transfer,23772.99
+2025-07-27,Medical,1mg,714.48
+2025-07-27,Rent,Landlord Transfer,16885.64
+2025-07-27,Transport,Petrol Pump,310.65
+2025-07-27,Childcare,Nanny Payment,4255.04
+2025-07-27,Medical,Apollo Pharmacy,860.74
+2025-07-27,Childcare,Nanny Payment,3045.03
+2025-07-27,Dining,Zomato,642.48
+2025-07-27,School Fees,Delhi Public School,4458.72
+2025-07-27,Dining,Swiggy,658.22
+2025-07-28,Groceries,Reliance Fresh,883.04
+2025-07-28,Dining,Pizza Hut,717.91
+2025-07-28,Groceries,Reliance Fresh,868.57
+2025-07-28,Groceries,DMart,775.38
+2025-07-28,Medical,1mg,820.75
+2025-07-28,Dining,Swiggy,555.75
+2025-07-29,Dining,Pizza Hut,354.89
+2025-07-29,Groceries,DMart,793.79
+2025-07-29,Transport,Uber,330.04
+2025-07-29,Childcare,Nanny Payment,3997.5
+2025-07-29,Childcare,Little Stars Daycare,1876.59
+2025-07-29,Childcare,Little Stars Daycare,4032.33
+2025-07-29,Childcare,Nanny Payment,3002.42
+2025-07-29,Medical,1mg,672.15
+2025-07-30,Medical,Apollo Pharmacy,929.04
+2025-07-30,Medical,Family Clinic,727.97
+2025-07-30,Utilities,Airtel Broadband,2159.78
+2025-07-30,Childcare,Nanny Payment,1952.54
+2025-07-30,Medical,1mg,734.63
+2025-07-31,Transport,Petrol Pump,271.88
+2025-07-31,Childcare,Nanny Payment,4152.65
+2025-07-31,School Fees,Kids Academy,5244.78
+2025-07-31,Medical,Family Clinic,912.49
+2025-07-31,Groceries,Reliance Fresh,522.45
+2025-07-31,Dining,Zomato,544.19
+2025-07-31,Rent,Landlord Transfer,16016.5
+2025-07-31,Dining,Pizza Hut,60.51
+2025-07-31,Dining,Zomato,511.72
+2025-08-01,Transport,Ola,214.29
+2025-08-01,Utilities,Airtel Broadband,1915.19
+2025-08-01,Dining,Zomato,430.16
+2025-08-01,Medical,Apollo Pharmacy,841.86
+2025-08-01,Childcare,Nanny Payment,3747.11
+2025-08-01,Transport,Petrol Pump,236.03
+2025-08-01,Transport,Petrol Pump,236.4
+2025-08-01,School Fees,Kids Academy,4422.56
+2025-08-01,Childcare,Nanny Payment,3179.02
+2025-08-01,Groceries,Reliance Fresh,932.04
+2025-08-01,Groceries,Reliance Fresh,1178.19
+2025-08-02,Medical,Apollo Pharmacy,545.22
+2025-08-02,Utilities,Electricity Board,1918.33
+2025-08-02,Dining,Swiggy,371.96
+2025-08-02,Rent,Landlord Transfer,9607.47
+2025-08-02,Medical,Family Clinic,832.55
+2025-08-02,School Fees,Delhi Public School,2303.82
+2025-08-02,School Fees,Kids Academy,3655.49
+2025-08-02,Groceries,Reliance Fresh,821.64
+2025-08-02,Groceries,Reliance Fresh,948.88
+2025-08-02,Medical,1mg,801.13
+2025-08-03,Medical,Family Clinic,716.39
+2025-08-03,School Fees,Delhi Public School,5278.51
+2025-08-03,Dining,Pizza Hut,388.85
+2025-08-03,Childcare,Nanny Payment,3084.4
+2025-08-04,Rent,Landlord Transfer,15777.67
+2025-08-04,Medical,Apollo Pharmacy,1053.99
+2025-08-04,Dining,Pizza Hut,405.03
+2025-08-04,Dining,Pizza Hut,672.69
+2025-08-04,Medical,Apollo Pharmacy,1024.28
+2025-08-04,Groceries,Reliance Fresh,722.84
+2025-08-04,Dining,Zomato,665.23
+2025-08-04,Transport,Petrol Pump,283.72
+2025-08-04,Groceries,Reliance Fresh,1350.95
+2025-08-05,Childcare,Little Stars Daycare,3977.74
+2025-08-05,Dining,Swiggy,376.15
+2025-08-05,Groceries,DMart,933.21
+2025-08-05,Childcare,Little Stars Daycare,2789.29
+2025-08-05,Dining,Zomato,710.89
+2025-08-05,School Fees,Delhi Public School,5361.38
+2025-08-05,Groceries,BigBasket,1018.5
+2025-08-06,Childcare,Little Stars Daycare,3007.82
+2025-08-06,School Fees,Delhi Public School,3529.56
+2025-08-06,Medical,1mg,647.07
+2025-08-06,Transport,Petrol Pump,263.85
+2025-08-06,Utilities,Water Dept,2163.72
+2025-08-06,Childcare,Little Stars Daycare,3851.88
+2025-08-07,Dining,Pizza Hut,331.15
+2025-08-07,Dining,Swiggy,346.7
+2025-08-07,Utilities,Airtel Broadband,2376.66
+2025-08-07,Childcare,Nanny Payment,2482.5
+2025-08-07,Medical,Apollo Pharmacy,710.0
+2025-08-07,Dining,Swiggy,577.04
+2025-08-07,Transport,Petrol Pump,238.85
+2025-08-07,Utilities,Airtel Broadband,2661.69
+2025-08-07,Childcare,Little Stars Daycare,3097.09
+2025-08-07,Medical,Apollo Pharmacy,717.38
+2025-08-08,Utilities,Water Dept,2075.3
+2025-08-08,Utilities,Airtel Broadband,2096.73
+2025-08-08,Groceries,BigBasket,648.04
+2025-08-08,Groceries,Reliance Fresh,1097.87
+2025-08-08,Dining,Zomato,481.05
+2025-08-08,Medical,1mg,422.44
+2025-08-08,Childcare,Nanny Payment,723.09
+2025-08-08,Medical,1mg,1048.21
+2025-08-09,Medical,Family Clinic,597.03
+2025-08-09,Rent,Landlord Transfer,18190.62
+2025-08-09,Medical,Apollo Pharmacy,760.47
+2025-08-09,School Fees,Kids Academy,5485.7
+2025-08-09,Dining,Zomato,668.27
+2025-08-09,Groceries,BigBasket,874.14
+2025-08-09,Childcare,Nanny Payment,2644.59
+2025-08-09,Childcare,Little Stars Daycare,2011.6
+2025-08-09,Groceries,DMart,1150.15
+2025-08-10,Childcare,Nanny Payment,3995.48
+2025-08-10,Childcare,Nanny Payment,1865.31
+2025-08-10,Transport,Uber,194.14
+2025-08-10,Dining,Pizza Hut,392.25
+2025-08-10,School Fees,Kids Academy,4609.91
+2025-08-10,Dining,Zomato,367.87
+2025-08-10,Groceries,BigBasket,878.09
+2025-08-10,Childcare,Little Stars Daycare,3913.49
+2025-08-10,Groceries,BigBasket,970.39
+2025-08-10,Utilities,Water Dept,1795.48
+2025-08-10,Dining,Swiggy,323.01
+2025-08-11,Groceries,DMart,1072.01
+2025-08-12,Groceries,DMart,1008.54
+2025-08-12,Medical,Apollo Pharmacy,364.98
+2025-08-12,Rent,Landlord Transfer,16938.89
+2025-08-12,Transport,Ola,214.54
+2025-08-12,Utilities,Airtel Broadband,2074.78
+2025-08-12,School Fees,Delhi Public School,6056.26
+2025-08-12,Dining,Zomato,673.6
+2025-08-12,Utilities,Airtel Broadband,1339.52
+2025-08-12,Dining,Swiggy,400.15
+2025-08-13,Utilities,Airtel Broadband,1937.16
+2025-08-13,School Fees,Delhi Public School,6784.23
+2025-08-13,Groceries,DMart,873.03
+2025-08-14,Dining,Zomato,322.69
+2025-08-14,Rent,Landlord Transfer,16427.98
+2025-08-14,Utilities,Water Dept,1832.79
+2025-08-14,School Fees,Kids Academy,5095.35
+2025-08-14,Rent,Landlord Transfer,23166.29
+2025-08-14,Groceries,BigBasket,922.89
+2025-08-14,Childcare,Little Stars Daycare,3042.5
+2025-08-14,Rent,Landlord Transfer,13763.19
+2025-08-15,Medical,Family Clinic,387.24
+2025-08-15,Rent,Landlord Transfer,22242.06
+2025-08-15,Groceries,Reliance Fresh,524.88
+2025-08-15,School Fees,Delhi Public School,6002.57
+2025-08-15,Groceries,BigBasket,871.68
+2025-08-15,Rent,Landlord Transfer,15737.22
+2025-08-16,Childcare,Nanny Payment,3430.9
+2025-08-16,Childcare,Nanny Payment,3275.56
+2025-08-16,Medical,1mg,836.99
+2025-08-16,Medical,Apollo Pharmacy,606.84
+2025-08-16,Rent,Landlord Transfer,15689.2
+2025-08-16,Transport,Petrol Pump,245.56
+2025-08-16,Medical,Apollo Pharmacy,1038.52
+2025-08-16,Transport,Petrol Pump,298.65
+2025-08-17,Childcare,Little Stars Daycare,2976.43
+2025-08-17,Groceries,BigBasket,375.15
+2025-08-17,Dining,Zomato,333.08
+2025-08-17,Rent,Landlord Transfer,11822.13
+2025-08-17,Rent,Landlord Transfer,19433.49
+2025-08-18,Utilities,Water Dept,1776.55
+2025-08-18,Dining,Swiggy,383.59
+2025-08-18,Utilities,Airtel Broadband,1206.67
+2025-08-18,Childcare,Little Stars Daycare,3070.08
+2025-08-19,Transport,Uber,238.16
+2025-08-19,Childcare,Nanny Payment,3846.26
+2025-08-19,School Fees,Delhi Public School,4332.37
+2025-08-19,Childcare,Little Stars Daycare,3055.69
+2025-08-19,Childcare,Nanny Payment,3598.46
+2025-08-19,Transport,Uber,243.85
+2025-08-19,Utilities,Water Dept,1452.77
+2025-08-20,Rent,Landlord Transfer,19676.38
+2025-08-20,Medical,Family Clinic,528.18
+2025-08-20,Groceries,BigBasket,754.14
+2025-08-20,Medical,1mg,338.58
+2025-08-20,Transport,Petrol Pump,204.44
+2025-08-20,Childcare,Little Stars Daycare,2879.63
+2025-08-20,School Fees,Delhi Public School,6785.64
+2025-08-21,School Fees,Delhi Public School,4080.11
+2025-08-21,Dining,Zomato,380.22
+2025-08-21,Rent,Landlord Transfer,15513.17
+2025-08-21,Dining,Pizza Hut,701.28
+2025-08-22,Utilities,Electricity Board,1641.61
+2025-08-22,Utilities,Electricity Board,2703.23
+2025-08-22,School Fees,Delhi Public School,5471.42
+2025-08-22,Utilities,Airtel Broadband,2253.46
+2025-08-22,Childcare,Little Stars Daycare,3875.74
+2025-08-22,Rent,Landlord Transfer,12119.53
+2025-08-22,Groceries,DMart,1315.14
+2025-08-22,Rent,Landlord Transfer,24529.51
+2025-08-23,Childcare,Little Stars Daycare,4512.37
+2025-08-23,Transport,Uber,260.61
+2025-08-23,Utilities,Airtel Broadband,2452.67
+2025-08-23,Childcare,Little Stars Daycare,3820.42
+2025-08-23,Childcare,Little Stars Daycare,3304.3
+2025-08-23,Rent,Landlord Transfer,25365.43
+2025-08-23,Utilities,Water Dept,1861.4
+2025-08-23,Dining,Zomato,444.11
+2025-08-23,Dining,Pizza Hut,423.04
+2025-08-23,Childcare,Little Stars Daycare,2600.36
+2025-08-23,Rent,Landlord Transfer,11997.0
+2025-08-23,Groceries,Reliance Fresh,751.3
+2025-08-23,School Fees,Delhi Public School,4630.63
+2025-08-24,Childcare,Nanny Payment,1002.29
+2025-08-24,School Fees,Delhi Public School,8563.42
+2025-08-24,School Fees,Kids Academy,5539.87
+2025-08-24,Transport,Ola,250.67
+2025-08-24,Transport,Ola,243.92
+2025-08-24,Groceries,BigBasket,878.18
+2025-08-25,Utilities,Electricity Board,2130.83
+2025-08-25,Childcare,Nanny Payment,3830.83
+2025-08-25,School Fees,Kids Academy,6437.54
+2025-08-25,Medical,Family Clinic,411.56
+2025-08-25,Groceries,BigBasket,1027.35
+2025-08-25,Utilities,Airtel Broadband,1698.48
+2025-08-25,Transport,Petrol Pump,281.17
+2025-08-25,Medical,1mg,1219.88
+2025-08-25,Groceries,Reliance Fresh,1119.62
+2025-08-25,School Fees,Kids Academy,3249.33
+2025-08-26,Medical,1mg,631.72
+2025-08-26,Rent,Landlord Transfer,22663.12
+2025-08-26,Rent,Landlord Transfer,16284.44
+2025-08-26,Utilities,Airtel Broadband,1833.69
+2025-08-26,Dining,Zomato,668.03
+2025-08-26,Transport,Uber,260.65
+2025-08-27,Transport,Petrol Pump,165.73
+2025-08-27,Rent,Landlord Transfer,21381.39
+2025-08-27,School Fees,Kids Academy,6281.03
+2025-08-27,Groceries,BigBasket,987.68
+2025-08-27,Groceries,DMart,994.3
+2025-08-28,Medical,Apollo Pharmacy,408.01
+2025-08-28,School Fees,Delhi Public School,6688.72
+2025-08-28,Dining,Zomato,616.33
+2025-08-28,School Fees,Delhi Public School,5314.6
+2025-08-28,Groceries,DMart,659.91
+2025-08-29,Groceries,Reliance Fresh,1168.65
+2025-08-29,Utilities,Water Dept,1382.79
+2025-08-29,Medical,Apollo Pharmacy,806.28
+2025-08-29,Rent,Landlord Transfer,23621.98
+2025-08-30,Groceries,DMart,932.21
+2025-08-30,School Fees,Delhi Public School,4038.95
+2025-08-30,Transport,Petrol Pump,225.12
+2025-08-30,Dining,Swiggy,541.27
+2025-08-30,Groceries,BigBasket,957.25
+2025-08-30,Dining,Swiggy,621.29
+2025-08-30,Utilities,Airtel Broadband,1540.06
+2025-08-30,Transport,Uber,204.42
+2025-08-30,Transport,Petrol Pump,281.45
+2025-08-30,Transport,Uber,292.03
+2025-08-30,Utilities,Airtel Broadband,1957.36
+2025-08-30,Rent,Landlord Transfer,10551.42
+2025-08-31,School Fees,Delhi Public School,4219.14
+2025-08-31,Rent,Landlord Transfer,14023.1
+2025-08-31,Medical,1mg,584.04
+2025-08-31,Utilities,Water Dept,1050.59
+2025-08-31,Childcare,Nanny Payment,3240.75
+2025-08-31,Rent,Landlord Transfer,24960.57
+2025-08-31,Childcare,Nanny Payment,4046.77
+2025-08-31,Utilities,Water Dept,1979.57
+2025-08-31,Transport,Ola,274.6
+2025-09-01,Childcare,Little Stars Daycare,2222.8
+2025-09-01,Groceries,Reliance Fresh,352.39
+2025-09-01,Groceries,BigBasket,711.05
+2025-09-01,Medical,Family Clinic,444.02
+2025-09-01,School Fees,Kids Academy,6990.59
+2025-09-01,Medical,Family Clinic,960.13
+2025-09-02,School Fees,Kids Academy,5253.89
+2025-09-02,Medical,Family Clinic,730.32
+2025-09-02,School Fees,Delhi Public School,2310.66
+2025-09-02,Utilities,Water Dept,2250.01
+2025-09-02,Childcare,Little Stars Daycare,3588.1
+2025-09-02,Rent,Landlord Transfer,14423.11
+2025-09-02,Rent,Landlord Transfer,17229.11
+2025-09-02,Utilities,Airtel Broadband,1769.41
+2025-09-02,Transport,Ola,353.52
+2025-09-02,Dining,Zomato,653.0
+2025-09-02,Utilities,Electricity Board,1915.88
+2025-09-02,Dining,Zomato,452.23
+2025-09-02,Transport,Petrol Pump,362.83
+2025-09-02,Rent,Landlord Transfer,23337.68
+2025-09-02,Childcare,Nanny Payment,3197.03
+2025-09-03,Dining,Zomato,626.82
+2025-09-03,Transport,Uber,331.43
+2025-09-03,Medical,Family Clinic,981.27
+2025-09-03,Transport,Uber,194.74
+2025-09-03,Medical,Family Clinic,462.27
+2025-09-03,Transport,Ola,185.35
+2025-09-04,Dining,Pizza Hut,567.12
+2025-09-04,Transport,Uber,321.11
+2025-09-04,Dining,Swiggy,724.8
+2025-09-04,Dining,Swiggy,279.52
+2025-09-04,Dining,Swiggy,636.14
+2025-09-04,School Fees,Kids Academy,4268.31
+2025-09-04,School Fees,Delhi Public School,4869.36
+2025-09-04,Groceries,DMart,259.46
+2025-09-05,School Fees,Delhi Public School,3607.19
+2025-09-05,Transport,Ola,225.71
+2025-09-05,Dining,Pizza Hut,470.34
+2025-09-05,Groceries,Reliance Fresh,1203.28
+2025-09-05,Rent,Landlord Transfer,21189.77
+2025-09-05,Groceries,Reliance Fresh,728.11
+2025-09-05,Rent,Landlord Transfer,26732.48
+2025-09-05,Rent,Landlord Transfer,18198.93
+2025-09-06,Medical,1mg,801.56
+2025-09-06,Groceries,Reliance Fresh,1038.8
+2025-09-06,Childcare,Nanny Payment,3643.51
+2025-09-07,Rent,Landlord Transfer,18072.16
+2025-09-07,Transport,Uber,204.37
+2025-09-07,Dining,Zomato,409.27
+2025-09-07,Transport,Ola,174.51
+2025-09-07,Dining,Swiggy,439.61
+2025-09-07,Dining,Pizza Hut,472.0
+2025-09-08,Medical,1mg,644.27
+2025-09-08,Medical,Family Clinic,684.0
+2025-09-08,Childcare,Nanny Payment,3360.38
+2025-09-08,Medical,Apollo Pharmacy,839.11
+2025-09-08,Groceries,DMart,698.27
+2025-09-08,Transport,Ola,209.97
+2025-09-09,Rent,Landlord Transfer,18753.15
+2025-09-09,Rent,Landlord Transfer,23043.53
+2025-09-09,School Fees,Kids Academy,6016.11
+2025-09-09,Rent,Landlord Transfer,15285.52
+2025-09-09,Dining,Swiggy,420.6
+2025-09-09,Transport,Uber,223.5
+2025-09-09,Childcare,Nanny Payment,2692.27
+2025-09-09,Dining,Swiggy,555.95
+2025-09-09,Rent,Landlord Transfer,10216.78
+2025-09-09,Medical,Family Clinic,687.27
+2025-09-10,Childcare,Nanny Payment,3122.54
+2025-09-10,Rent,Landlord Transfer,19875.19
+2025-09-10,Transport,Petrol Pump,256.31
+2025-09-10,School Fees,Delhi Public School,4514.52
+2025-09-10,Rent,Landlord Transfer,16330.68
+2025-09-10,Childcare,Little Stars Daycare,3799.1
+2025-09-11,Groceries,BigBasket,222.26
+2025-09-11,Medical,Family Clinic,587.09
+2025-09-11,Childcare,Nanny Payment,3300.08
+2025-09-11,Medical,Family Clinic,1068.68
+2025-09-11,Medical,1mg,793.43
+2025-09-11,Dining,Swiggy,525.43
+2025-09-12,Utilities,Water Dept,929.78
+2025-09-12,Transport,Ola,207.65
+2025-09-12,Rent,Landlord Transfer,18693.01
+2025-09-12,Childcare,Little Stars Daycare,2930.4
+2025-09-12,Dining,Pizza Hut,304.6
+2025-09-12,School Fees,Delhi Public School,4940.01
+2025-09-12,Groceries,BigBasket,809.99
+2025-09-12,Dining,Zomato,602.85
+2025-09-13,Childcare,Nanny Payment,2079.65
+2025-09-13,Groceries,BigBasket,1026.16
+2025-09-13,Utilities,Electricity Board,1800.49
+2025-09-13,Groceries,DMart,708.06
+2025-09-13,Dining,Swiggy,538.39
+2025-09-13,Medical,Apollo Pharmacy,724.06
+2025-09-14,Dining,Swiggy,775.66
+2025-09-14,Utilities,Water Dept,1825.59
+2025-09-14,Medical,1mg,640.19
+2025-09-14,Utilities,Water Dept,2115.13
+2025-09-14,Childcare,Nanny Payment,3468.89
+2025-09-14,Medical,Apollo Pharmacy,335.92
+2025-09-14,Dining,Zomato,582.22
+2025-09-14,Childcare,Nanny Payment,11947.323801727374
+2025-09-14,School Fees,Delhi Public School,3779.06
+2025-09-15,Rent,Landlord Transfer,21337.32
+2025-09-15,Dining,Zomato,424.35
+2025-09-15,Dining,Pizza Hut,456.11
+2025-09-15,Utilities,Airtel Broadband,1858.48
+2025-09-15,Dining,Pizza Hut,512.81
+2025-09-15,Medical,1mg,518.06
+2025-09-15,Medical,Apollo Pharmacy,664.31
+2025-09-15,Transport,Uber,288.19
+2025-09-15,Groceries,DMart,1324.54
+2025-09-15,Transport,Uber,348.9
+2025-09-16,Groceries,BigBasket,751.71
+2025-09-16,Childcare,Nanny Payment,3092.6
+2025-09-16,Rent,Landlord Transfer,14128.0
+2025-09-16,Medical,1mg,655.42
+2025-09-16,Medical,Apollo Pharmacy,945.19
+2025-09-16,Rent,Landlord Transfer,16367.82
+2025-09-16,Dining,Swiggy,446.41
+2025-09-16,Transport,Ola,288.34
+2025-09-16,Transport,Ola,126.19
+2025-09-16,Childcare,Nanny Payment,3123.26
+2025-09-16,Utilities,Electricity Board,2208.22
+2025-09-16,Groceries,BigBasket,1246.36
+2025-09-16,Dining,Pizza Hut,629.65
+2025-09-16,Transport,Petrol Pump,198.26
+2025-09-16,Transport,Petrol Pump,163.43
+2025-09-16,Transport,Uber,250.09
+2025-09-17,Medical,Family Clinic,730.24
+2025-09-17,School Fees,Kids Academy,4248.28
+2025-09-17,School Fees,Kids Academy,5350.59
+2025-09-17,Rent,Landlord Transfer,11881.11
+2025-09-17,Dining,Zomato,500.25
+2025-09-18,School Fees,Kids Academy,4972.54
+2025-09-18,Transport,Ola,195.8
+2025-09-18,School Fees,Delhi Public School,6049.38
+2025-09-18,Utilities,Water Dept,2574.08
+2025-09-18,Rent,Landlord Transfer,17667.16
+2025-09-18,Groceries,BigBasket,863.28
+2025-09-18,Transport,Petrol Pump,213.21
+2025-09-18,Utilities,Water Dept,1659.79
+2025-09-18,Rent,Landlord Transfer,12366.67
+2025-09-18,Dining,Swiggy,557.21
+2025-09-18,Medical,Family Clinic,876.99
+2025-09-18,Transport,Petrol Pump,217.91
+2025-09-19,Transport,Uber,329.28
+2025-09-19,Childcare,Nanny Payment,3908.78
+2025-09-19,Transport,Ola,243.19
+2025-09-19,Rent,Landlord Transfer,21890.47
+2025-09-19,Rent,Landlord Transfer,18226.99
+2025-09-19,Dining,Pizza Hut,466.44
+2025-09-19,Groceries,DMart,1110.18
+2025-09-20,Dining,Zomato,518.55
+2025-09-20,Childcare,Nanny Payment,2540.55
+2025-09-20,Groceries,DMart,962.13
+2025-09-20,Groceries,Reliance Fresh,755.65
+2025-09-20,Utilities,Electricity Board,1589.88
+2025-09-20,Childcare,Little Stars Daycare,2942.1
+2025-09-20,Rent,Landlord Transfer,19420.26
+2025-09-20,Transport,Ola,363.86
+2025-09-21,Rent,Landlord Transfer,12776.14
+2025-09-21,School Fees,Delhi Public School,5190.9
+2025-09-21,Dining,Zomato,429.13
+2025-09-21,Childcare,Little Stars Daycare,1156.13
+2025-09-21,Groceries,BigBasket,1145.94
+2025-09-21,Transport,Uber,282.84
+2025-09-21,Rent,Landlord Transfer,17936.74
+2025-09-21,Medical,1mg,964.71
+2025-09-21,Utilities,Electricity Board,1483.04
+2025-09-21,Transport,Ola,284.06
+2025-09-21,Utilities,Electricity Board,1347.18
+2025-09-22,Medical,Apollo Pharmacy,724.81
+2025-09-22,Medical,1mg,729.1
+2025-09-22,Medical,Apollo Pharmacy,458.22
+2025-09-22,Rent,Landlord Transfer,25317.14
+2025-09-22,Rent,Landlord Transfer,16501.82
+2025-09-22,School Fees,Kids Academy,3818.35
+2025-09-22,Groceries,Reliance Fresh,770.59
+2025-09-22,Medical,1mg,595.61
+2025-09-22,Medical,1mg,811.58
+2025-09-22,Groceries,BigBasket,777.22
+2025-09-23,Dining,Zomato,550.92
+2025-09-23,Rent,Landlord Transfer,23310.38
+2025-09-23,Utilities,Electricity Board,903.45
+2025-09-23,Medical,Apollo Pharmacy,577.1
+2025-09-23,Rent,Landlord Transfer,10472.73
+2025-09-23,Rent,Landlord Transfer,21698.26
+2025-09-23,Childcare,Little Stars Daycare,1613.23
+2025-09-23,Childcare,Little Stars Daycare,3410.07
+2025-09-23,Groceries,DMart,1247.98
+2025-09-23,School Fees,Delhi Public School,5961.25
+2025-09-23,Groceries,Reliance Fresh,676.04
+2025-09-24,Transport,Petrol Pump,196.83
+2025-09-24,Dining,Zomato,580.0
+2025-09-24,School Fees,Kids Academy,5747.12
+2025-09-24,Childcare,Little Stars Daycare,3744.97
+2025-09-24,Groceries,Reliance Fresh,452.99
+2025-09-24,Transport,Uber,279.68
+2025-09-24,Transport,Ola,256.17
+2025-09-24,Childcare,Little Stars Daycare,2868.4
+2025-09-24,Transport,Petrol Pump,296.53
+2025-09-24,School Fees,Kids Academy,6719.9
+2025-09-24,Transport,Petrol Pump,296.75
+2025-09-25,School Fees,Delhi Public School,3630.09
+2025-09-25,Transport,Uber,286.4
+2025-09-25,Groceries,BigBasket,957.44
+2025-09-25,Childcare,Nanny Payment,2522.92
+2025-09-25,Dining,Zomato,523.62
+2025-09-25,Childcare,Little Stars Daycare,4464.65
+2025-09-25,Groceries,Reliance Fresh,549.17
+2025-09-26,Transport,Uber,296.15
+2025-09-26,Childcare,Nanny Payment,3221.72
+2025-09-26,Transport,Uber,253.76
+2025-09-26,Transport,Ola,197.49
+2025-09-26,Dining,Pizza Hut,412.47
+2025-09-26,School Fees,Delhi Public School,5395.86
+2025-09-26,Childcare,Nanny Payment,2204.95
+2025-09-26,Utilities,Electricity Board,2243.48
+2025-09-26,School Fees,Delhi Public School,2314.64
+2025-09-26,Dining,Zomato,551.47
+2025-09-26,Medical,Family Clinic,829.04
+2025-09-26,Medical,Family Clinic,788.41
+2025-09-27,Rent,Landlord Transfer,18805.97
+2025-09-27,Utilities,Water Dept,1252.87
+2025-09-27,Rent,Landlord Transfer,21761.79
+2025-09-27,Transport,Uber,213.19
+2025-09-27,Medical,Family Clinic,671.16
+2025-09-27,Transport,Ola,305.45
+2025-09-27,School Fees,Kids Academy,7914.02
+2025-09-27,Utilities,Water Dept,1548.09
+2025-09-27,Childcare,Little Stars Daycare,4549.28
+2025-09-28,Utilities,Water Dept,1762.64
+2025-09-28,Medical,Apollo Pharmacy,745.64
+2025-09-28,Rent,Landlord Transfer,20734.63
+2025-09-28,Medical,1mg,802.28
+2025-09-28,Medical,1mg,349.89
+2025-09-28,Groceries,Reliance Fresh,668.26
+2025-09-28,Childcare,Little Stars Daycare,2986.78
+2025-09-28,Medical,Family Clinic,543.13
+2025-09-28,Dining,Swiggy,495.76
+2025-09-28,Dining,Swiggy,359.93
+2025-09-28,Rent,Landlord Transfer,30595.53
+2025-09-28,Rent,Landlord Transfer,18611.68
+2025-09-29,Dining,Swiggy,519.86
+2025-09-29,Medical,Family Clinic,619.65
+2025-09-29,Transport,Petrol Pump,180.66
+2025-09-29,Dining,Swiggy,485.23
+2025-09-29,Transport,Ola,109.34
+2025-09-29,Childcare,Little Stars Daycare,3326.46
+2025-09-29,Transport,Uber,225.19
+2025-09-29,Utilities,Electricity Board,1922.44
+2025-09-29,Utilities,Water Dept,1525.74
+2025-09-29,Medical,1mg,415.6
+2025-09-30,Rent,Landlord Transfer,23331.01
+2025-09-30,School Fees,Kids Academy,9182.24
+2025-09-30,Medical,Family Clinic,485.76
+2025-09-30,Groceries,BigBasket,483.76
+2025-09-30,Dining,Pizza Hut,435.2
+2025-09-30,Groceries,Reliance Fresh,687.95
+2025-09-30,Utilities,Water Dept,1894.57
+2025-09-30,Transport,Uber,195.21
+2025-10-01,Childcare,Little Stars Daycare,2895.5
+2025-10-01,Medical,1mg,807.17
+2025-10-01,Dining,Zomato,513.66
+2025-10-01,Groceries,DMart,5307.4295017088325
+2025-10-01,Childcare,Nanny Payment,3492.31
+2025-10-01,Groceries,BigBasket,935.46
+2025-10-01,School Fees,Delhi Public School,3918.46
+2025-10-01,School Fees,Delhi Public School,4015.45
+2025-10-01,Dining,Swiggy,583.19
+2025-10-02,Medical,Apollo Pharmacy,381.32
+2025-10-02,Medical,1mg,725.3
+2025-10-02,Utilities,Electricity Board,1622.31
+2025-10-02,Childcare,Little Stars Daycare,4050.08
+2025-10-02,Transport,Uber,299.66
+2025-10-02,Utilities,Water Dept,2047.88
+2025-10-02,Utilities,Airtel Broadband,1758.13
+2025-10-02,School Fees,Kids Academy,4838.51
+2025-10-02,School Fees,Kids Academy,3981.87
+2025-10-02,Rent,Landlord Transfer,16557.63
+2025-10-02,Groceries,DMart,946.87
+2025-10-02,Rent,Landlord Transfer,16923.95
+2025-10-03,Transport,Uber,233.06
+2025-10-03,Dining,Swiggy,516.53
+2025-10-03,Transport,Ola,258.77
+2025-10-03,School Fees,Delhi Public School,5334.64
+2025-10-03,Utilities,Water Dept,1704.29
+2025-10-03,Groceries,DMart,1110.94
+2025-10-03,Dining,Pizza Hut,394.91
+2025-10-03,Medical,1mg,735.57
+2025-10-04,Childcare,Little Stars Daycare,4397.54
+2025-10-04,Childcare,Nanny Payment,4402.82
+2025-10-04,Utilities,Airtel Broadband,1562.3
+2025-10-04,Rent,Landlord Transfer,20742.41
+2025-10-04,School Fees,Kids Academy,6561.8
+2025-10-04,Childcare,Nanny Payment,2998.69
+2025-10-04,School Fees,Delhi Public School,3615.15
+2025-10-04,Utilities,Airtel Broadband,1811.33
+2025-10-04,Childcare,Little Stars Daycare,3028.31
+2025-10-04,Groceries,DMart,950.75
+2025-10-04,Groceries,DMart,771.2
+2025-10-04,Medical,Family Clinic,742.31
+2025-10-04,Transport,Uber,240.66
+2025-10-04,Dining,Swiggy,224.91
+2025-10-04,Childcare,Little Stars Daycare,2872.23
+2025-10-05,Groceries,Reliance Fresh,1109.66
+2025-10-05,Medical,Apollo Pharmacy,463.27
+2025-10-05,Groceries,DMart,871.64
+2025-10-05,Medical,Apollo Pharmacy,650.45
+2025-10-05,Groceries,BigBasket,797.34
+2025-10-05,Childcare,Nanny Payment,3529.69
+2025-10-05,Medical,Family Clinic,574.42
+2025-10-06,Dining,Zomato,528.91
+2025-10-06,Groceries,DMart,1068.49
+2025-10-06,Medical,Family Clinic,336.0
+2025-10-06,Childcare,Nanny Payment,3272.24
+2025-10-06,School Fees,Delhi Public School,3721.56
+2025-10-06,Utilities,Water Dept,1214.8
+2025-10-06,Utilities,Electricity Board,1717.82
+2025-10-06,School Fees,Kids Academy,6443.11
+2025-10-06,Childcare,Nanny Payment,3325.7
+2025-10-06,Transport,Uber,250.33
+2025-10-06,Dining,Pizza Hut,599.46
+2025-10-07,Childcare,Little Stars Daycare,2376.09
+2025-10-07,Groceries,BigBasket,1000.1
+2025-10-07,Dining,Pizza Hut,620.58
+2025-10-07,Dining,Pizza Hut,335.42
+2025-10-07,Dining,Pizza Hut,415.21
+2025-10-07,Utilities,Water Dept,2358.24
+2025-10-07,Medical,Apollo Pharmacy,895.16
+2025-10-07,Rent,Landlord Transfer,13292.89
+2025-10-07,Dining,Pizza Hut,585.08
+2025-10-07,School Fees,Kids Academy,5051.97
+2025-10-07,School Fees,Delhi Public School,3584.28
+2025-10-07,Medical,Family Clinic,613.35
+2025-10-08,Medical,Apollo Pharmacy,572.73
+2025-10-08,Utilities,Water Dept,2074.3
+2025-10-08,School Fees,Delhi Public School,4357.83
+2025-10-08,Medical,Family Clinic,844.21
+2025-10-08,Dining,Zomato,372.82
+2025-10-08,Rent,Landlord Transfer,17702.42
+2025-10-08,Dining,Zomato,620.99
+2025-10-08,Utilities,Water Dept,1629.81
+2025-10-09,Medical,Family Clinic,696.68
+2025-10-09,Transport,Ola,314.56
+2025-10-09,Rent,Landlord Transfer,16765.3
+2025-10-09,Utilities,Electricity Board,2565.0
+2025-10-09,Childcare,Nanny Payment,2691.12
+2025-10-09,Medical,Apollo Pharmacy,701.87
+2025-10-09,Groceries,DMart,1156.0
+2025-10-09,Dining,Zomato,691.78
+2025-10-10,Groceries,DMart,526.56
+2025-10-10,Dining,Pizza Hut,489.01
+2025-10-10,Childcare,Little Stars Daycare,2432.9
+2025-10-10,School Fees,Kids Academy,5170.06
+2025-10-10,Medical,1mg,567.5
+2025-10-10,School Fees,Delhi Public School,5771.44
+2025-10-10,Childcare,Little Stars Daycare,3390.69
+2025-10-10,Transport,Ola,331.72
+2025-10-10,Childcare,Nanny Payment,3055.93
+2025-10-10,Transport,Ola,287.05
+2025-10-10,Groceries,DMart,1269.76
+2025-10-10,School Fees,Kids Academy,2988.91
+2025-10-11,Dining,Zomato,272.0
+2025-10-11,Groceries,Reliance Fresh,977.73
+2025-10-11,Childcare,Little Stars Daycare,3952.51
+2025-10-11,Medical,Apollo Pharmacy,701.98
+2025-10-11,Medical,1mg,548.42
+2025-10-11,School Fees,Delhi Public School,5406.14
+2025-10-11,Rent,Landlord Transfer,16048.73
+2025-10-12,Transport,Uber,294.15
+2025-10-12,School Fees,Kids Academy,5639.05
+2025-10-12,Medical,1mg,737.58
+2025-10-12,Medical,1mg,920.96
+2025-10-12,Transport,Ola,287.76
+2025-10-12,School Fees,Kids Academy,5303.95
+2025-10-12,Dining,Pizza Hut,367.51
+2025-10-12,Groceries,Reliance Fresh,809.56
+2025-10-12,Medical,Family Clinic,783.99
+2025-10-12,Groceries,DMart,984.26
+2025-10-12,Rent,Landlord Transfer,20003.74
+2025-10-13,Groceries,Reliance Fresh,1114.12
+2025-10-13,Groceries,BigBasket,638.29
+2025-10-13,Transport,Petrol Pump,261.51
+2025-10-13,Dining,Pizza Hut,541.66
+2025-10-13,Groceries,DMart,1074.18
+2025-10-13,Dining,Swiggy,559.09
+2025-10-13,Childcare,Little Stars Daycare,3036.03
+2025-10-13,Rent,Landlord Transfer,18646.15
+2025-10-13,Groceries,DMart,1036.16
+2025-10-13,Medical,Apollo Pharmacy,781.6
+2025-10-13,School Fees,Kids Academy,4752.91
+2025-10-13,Groceries,Reliance Fresh,671.06
+2025-10-14,Medical,Apollo Pharmacy,674.9
+2025-10-14,Childcare,Little Stars Daycare,2373.68
+2025-10-14,Rent,Landlord Transfer,16657.41
+2025-10-14,Medical,Apollo Pharmacy,775.4
+2025-10-14,School Fees,Delhi Public School,29971.84107401349
+2025-10-14,Childcare,Little Stars Daycare,2819.13
+2025-10-14,Medical,Family Clinic,738.56
+2025-10-14,Utilities,Water Dept,1914.41
+2025-10-14,Transport,Petrol Pump,251.47
+2025-10-14,Medical,Family Clinic,732.85
+2025-10-15,Dining,Pizza Hut,440.79
+2025-10-15,Dining,Zomato,610.25
+2025-10-15,Dining,Swiggy,542.47
+2025-10-15,School Fees,Kids Academy,6236.26
+2025-10-15,Medical,Family Clinic,4052.8555613082426
+2025-10-15,Childcare,Little Stars Daycare,2300.33
+2025-10-16,Groceries,DMart,1050.3
+2025-10-16,Transport,Ola,261.28
+2025-10-16,Utilities,Electricity Board,2173.76
+2025-10-16,Utilities,Water Dept,2459.86
+2025-10-16,Transport,Uber,245.48
+2025-10-16,School Fees,Delhi Public School,4348.22
+2025-10-16,Rent,Landlord Transfer,18347.93
+2025-10-17,Childcare,Little Stars Daycare,2149.85
+2025-10-17,Medical,1mg,616.68
+2025-10-17,Childcare,Little Stars Daycare,2987.44
+2025-10-17,School Fees,Kids Academy,2600.39
+2025-10-17,Childcare,Little Stars Daycare,3028.14
+2025-10-17,Rent,Landlord Transfer,15755.2
+2025-10-17,Utilities,Water Dept,1796.22
+2025-10-17,Childcare,Nanny Payment,3775.97
+2025-10-17,Dining,Pizza Hut,396.68
+2025-10-17,Medical,Apollo Pharmacy,748.17
+2025-10-17,Dining,Zomato,424.72
+2025-10-17,Groceries,Reliance Fresh,818.22
+2025-10-18,Transport,Ola,160.49
+2025-10-18,Medical,Apollo Pharmacy,607.63
+2025-10-18,Rent,Landlord Transfer,16913.0
+2025-10-18,Childcare,Little Stars Daycare,4368.9
+2025-10-18,Medical,1mg,727.51
+2025-10-18,Childcare,Little Stars Daycare,20527.297230259872
+2025-10-18,Rent,Landlord Transfer,15860.24
+2025-10-18,Rent,Landlord Transfer,17413.06
+2025-10-19,Utilities,Airtel Broadband,1693.75
+2025-10-19,School Fees,Kids Academy,4467.71
+2025-10-19,Rent,Landlord Transfer,23611.17
+2025-10-20,Childcare,Little Stars Daycare,4350.37
+2025-10-20,Medical,Family Clinic,868.38
+2025-10-20,Medical,1mg,776.66
+2025-10-20,Utilities,Electricity Board,1976.44
+2025-10-20,Transport,Ola,169.22
+2025-10-20,Medical,Family Clinic,882.55
+2025-10-20,Rent,Landlord Transfer,22618.11
+2025-10-20,Dining,Pizza Hut,356.15
+2025-10-20,Transport,Ola,208.24
+2025-10-20,Transport,Uber,368.55
+2025-10-20,Dining,Swiggy,412.97
+2025-10-20,Transport,Uber,261.39
+2025-10-21,Utilities,Electricity Board,850.84
+2025-10-21,Groceries,Reliance Fresh,641.21
+2025-10-21,School Fees,Delhi Public School,4946.71
+2025-10-21,Dining,Zomato,384.51
+2025-10-21,Childcare,Little Stars Daycare,2371.13
+2025-10-21,Childcare,Nanny Payment,3046.4
+2025-10-22,Medical,Family Clinic,715.4
+2025-10-22,Medical,Family Clinic,659.37
+2025-10-22,Utilities,Water Dept,1530.75
+2025-10-22,Transport,Petrol Pump,269.49
+2025-10-22,Medical,Family Clinic,1056.83
+2025-10-22,Transport,Petrol Pump,352.63
+2025-10-22,School Fees,Delhi Public School,4784.36
+2025-10-23,Childcare,Nanny Payment,2792.63
+2025-10-23,Dining,Pizza Hut,537.53
+2025-10-23,Transport,Uber,313.07
+2025-10-23,School Fees,Delhi Public School,6051.57
+2025-10-23,Groceries,DMart,1246.37
+2025-10-23,Medical,Family Clinic,836.59
+2025-10-23,Childcare,Nanny Payment,2252.96
+2025-10-24,Dining,Zomato,453.88
+2025-10-24,Dining,Pizza Hut,475.48
+2025-10-24,Groceries,Reliance Fresh,847.55
+2025-10-24,Utilities,Airtel Broadband,1607.14
+2025-10-24,Rent,Landlord Transfer,22498.98
+2025-10-24,Groceries,Reliance Fresh,1016.11
+2025-10-24,Transport,Ola,281.82
+2025-10-24,Childcare,Little Stars Daycare,2547.74
+2025-10-24,School Fees,Kids Academy,3583.57
+2025-10-25,Dining,Swiggy,416.34
+2025-10-25,School Fees,Kids Academy,3774.82
+2025-10-25,Rent,Landlord Transfer,24862.35
+2025-10-25,Rent,Landlord Transfer,17434.32
+2025-10-25,Groceries,DMart,1162.94
+2025-10-25,Childcare,Nanny Payment,2786.23
+2025-10-25,Utilities,Airtel Broadband,2257.83
+2025-10-25,Groceries,Reliance Fresh,765.54
+2025-10-25,Groceries,Reliance Fresh,1322.94
+2025-10-25,Transport,Petrol Pump,299.11
+2025-10-25,Groceries,DMart,1024.06
+2025-10-26,Transport,Uber,230.25
+2025-10-26,Childcare,Little Stars Daycare,1441.24
+2025-10-26,Transport,Petrol Pump,278.15
+2025-10-26,Utilities,Airtel Broadband,1401.26
+2025-10-26,Utilities,Electricity Board,1296.33
+2025-10-26,Transport,Ola,136.34
+2025-10-27,Medical,Family Clinic,743.94
+2025-10-27,Groceries,DMart,521.37
+2025-10-27,Dining,Swiggy,456.74
+2025-10-27,Dining,Zomato,534.22
+2025-10-27,Medical,Family Clinic,1058.32
+2025-10-28,Utilities,Water Dept,2462.39
+2025-10-28,Rent,Landlord Transfer,13493.57
+2025-10-28,Childcare,Nanny Payment,2372.43
+2025-10-28,Dining,Pizza Hut,631.03
+2025-10-28,Dining,Pizza Hut,451.45
+2025-10-28,Dining,Zomato,639.54
+2025-10-28,Medical,Apollo Pharmacy,5461.456038752981
+2025-10-28,Utilities,Electricity Board,2554.8
+2025-10-28,Utilities,Electricity Board,1950.85
+2025-10-28,Utilities,Electricity Board,1717.68
+2025-10-28,Groceries,DMart,1340.51
+2025-10-28,Groceries,BigBasket,843.61
+2025-10-28,Medical,Apollo Pharmacy,909.94
+2025-10-29,Medical,Apollo Pharmacy,749.72
+2025-10-29,Rent,Landlord Transfer,21507.16
+2025-10-29,Groceries,Reliance Fresh,811.31
+2025-10-29,Childcare,Little Stars Daycare,3276.59
+2025-10-30,Rent,Landlord Transfer,18955.0
+2025-10-30,Utilities,Airtel Broadband,1302.22
+2025-10-30,Transport,Uber,310.45
+2025-10-30,Rent,Landlord Transfer,15401.83
+2025-10-30,Transport,Ola,276.31
+2025-10-30,Childcare,Little Stars Daycare,3464.88
+2025-10-30,Medical,1mg,542.81
+2025-10-30,Utilities,Water Dept,1042.16
+2025-10-30,Groceries,DMart,770.47
+2025-10-30,Utilities,Water Dept,1734.75
+2025-10-30,Medical,1mg,807.84
+2025-10-31,Transport,Ola,297.68
+2025-10-31,School Fees,Kids Academy,5328.09
+2025-10-31,Transport,Petrol Pump,221.55
+2025-10-31,Medical,Family Clinic,626.67
+2025-10-31,Groceries,Reliance Fresh,935.53
+2025-10-31,Childcare,Little Stars Daycare,3189.37
+2025-11-01,School Fees,Delhi Public School,7539.68
+2025-11-01,Transport,Ola,247.56
+2025-11-01,Groceries,BigBasket,953.1
+2025-11-01,Groceries,Reliance Fresh,6276.8609619830695
+2025-11-01,Groceries,DMart,1287.52
+2025-11-01,Childcare,Nanny Payment,3609.46
+2025-11-02,Groceries,Reliance Fresh,423.07
+2025-11-02,Medical,Apollo Pharmacy,876.51
+2025-11-02,Utilities,Airtel Broadband,2654.36
+2025-11-03,Groceries,Reliance Fresh,897.36
+2025-11-03,Medical,Apollo Pharmacy,631.26
+2025-11-03,School Fees,Delhi Public School,7067.09
+2025-11-03,Rent,Landlord Transfer,7432.68
+2025-11-03,Transport,Uber,315.8
+2025-11-03,Groceries,Reliance Fresh,891.21
+2025-11-03,School Fees,Kids Academy,4103.51
+2025-11-03,Medical,Family Clinic,542.41
+2025-11-03,Childcare,Nanny Payment,3589.61
+2025-11-03,School Fees,Kids Academy,5934.3
+2025-11-04,Transport,Uber,2508.12855482601
+2025-11-04,Groceries,Reliance Fresh,507.14
+2025-11-04,Transport,Uber,250.01
+2025-11-04,Rent,Landlord Transfer,18439.97
+2025-11-04,Groceries,Reliance Fresh,837.42
+2025-11-04,School Fees,Kids Academy,4549.33
+2025-11-04,Medical,Apollo Pharmacy,937.17
+2025-11-04,Medical,Apollo Pharmacy,600.15
+2025-11-04,Groceries,Reliance Fresh,690.19
+2025-11-04,Rent,Landlord Transfer,13397.56
+2025-11-04,Childcare,Little Stars Daycare,2174.41
+2025-11-04,Medical,Apollo Pharmacy,505.85
+2025-11-04,Rent,Landlord Transfer,17077.98
+2025-11-05,Utilities,Water Dept,2366.08
+2025-11-05,Rent,Landlord Transfer,16482.74
+2025-11-05,Utilities,Electricity Board,1661.12
+2025-11-05,Utilities,Water Dept,2209.92
+2025-11-05,Childcare,Little Stars Daycare,3024.69
+2025-11-05,Utilities,Electricity Board,833.04
+2025-11-05,Transport,Ola,274.45
+2025-11-05,Groceries,DMart,753.83
+2025-11-05,Groceries,BigBasket,969.74
+2025-11-06,School Fees,Kids Academy,7981.43
+2025-11-06,Childcare,Nanny Payment,2984.5
+2025-11-06,Medical,1mg,717.51
+2025-11-06,Childcare,Nanny Payment,2186.05
+2025-11-06,Childcare,Little Stars Daycare,2188.5
+2025-11-06,Childcare,Little Stars Daycare,3199.43
+2025-11-06,Utilities,Airtel Broadband,2326.19
+2025-11-06,Utilities,Electricity Board,2760.51
+2025-11-06,Transport,Petrol Pump,237.47
+2025-11-07,Groceries,Reliance Fresh,1058.5
+2025-11-07,Utilities,Water Dept,2877.55
+2025-11-07,Transport,Uber,268.09
+2025-11-07,Childcare,Nanny Payment,2294.63
+2025-11-07,Utilities,Electricity Board,1555.72
+2025-11-08,Dining,Zomato,478.12
+2025-11-08,Childcare,Nanny Payment,3387.45
+2025-11-08,Utilities,Water Dept,2346.0
+2025-11-08,Dining,Pizza Hut,521.83
+2025-11-08,Utilities,Airtel Broadband,1723.82
+2025-11-08,Utilities,Airtel Broadband,2116.8
+2025-11-08,School Fees,Delhi Public School,5030.85
+2025-11-08,School Fees,Delhi Public School,5232.43
+2025-11-08,School Fees,Delhi Public School,3121.16
+2025-11-08,Transport,Petrol Pump,252.3
+2025-11-08,Transport,Petrol Pump,170.65
+2025-11-08,Childcare,Little Stars Daycare,4348.31
+2025-11-09,Rent,Landlord Transfer,20810.77
+2025-11-09,Rent,Landlord Transfer,8836.18
+2025-11-09,School Fees,Delhi Public School,4948.8
+2025-11-09,Dining,Pizza Hut,145.68
+2025-11-09,Dining,Zomato,525.02
+2025-11-10,Transport,Uber,211.92
+2025-11-10,Utilities,Airtel Broadband,1919.05
+2025-11-10,Medical,Apollo Pharmacy,416.45
+2025-11-10,School Fees,Delhi Public School,5767.72
+2025-11-10,Rent,Landlord Transfer,21293.52
+2025-11-10,Groceries,DMart,875.17
+2025-11-10,Childcare,Nanny Payment,3363.73
+2025-11-10,Dining,Zomato,660.31
+2025-11-10,School Fees,Delhi Public School,4534.85
+2025-11-11,Groceries,BigBasket,1250.86
+2025-11-11,Medical,Apollo Pharmacy,759.79
+2025-11-11,Dining,Zomato,429.3
+2025-11-11,Rent,Landlord Transfer,19719.2
+2025-11-12,Childcare,Nanny Payment,2157.56
+2025-11-12,Rent,Landlord Transfer,15937.78
+2025-11-12,School Fees,Delhi Public School,4786.78
+2025-11-12,Dining,Pizza Hut,616.37
+2025-11-12,Rent,Landlord Transfer,20399.73
+2025-11-12,School Fees,Delhi Public School,4540.52
+2025-11-12,Dining,Swiggy,529.67
+2025-11-12,Medical,Family Clinic,670.78
+2025-11-13,Medical,1mg,586.1
+2025-11-13,Transport,Petrol Pump,333.61
+2025-11-13,Utilities,Water Dept,1246.48
+2025-11-13,School Fees,Delhi Public School,3830.95
+2025-11-13,Groceries,BigBasket,1048.65
+2025-11-13,Childcare,Little Stars Daycare,798.69
+2025-11-13,Dining,Pizza Hut,366.96
+2025-11-14,Dining,Zomato,489.93
+2025-11-14,Utilities,Water Dept,2248.36
+2025-11-14,Groceries,BigBasket,891.71
+2025-11-14,Groceries,DMart,651.26
+2025-11-14,Groceries,Reliance Fresh,1126.95
+2025-11-14,Rent,Landlord Transfer,20435.63
+2025-11-14,Transport,Ola,284.61
+2025-11-14,Medical,Apollo Pharmacy,650.39
+2025-11-14,Transport,Uber,235.68
+2025-11-14,Utilities,Airtel Broadband,1716.66
+2025-11-15,Childcare,Nanny Payment,2336.87
+2025-11-15,Utilities,Electricity Board,1318.14
+2025-11-15,Childcare,Nanny Payment,2321.46
+2025-11-15,Utilities,Water Dept,1948.38
+2025-11-15,Childcare,Nanny Payment,1709.73
+2025-11-15,Transport,Ola,192.95
+2025-11-15,School Fees,Kids Academy,5068.42
+2025-11-15,Medical,Family Clinic,845.47
+2025-11-15,Dining,Pizza Hut,395.5
+2025-11-15,Utilities,Water Dept,1388.11
+2025-11-15,Utilities,Electricity Board,1720.76
+2025-11-15,Rent,Landlord Transfer,14798.16
+2025-11-16,Childcare,Little Stars Daycare,2992.59
+2025-11-16,School Fees,Delhi Public School,3783.15
+2025-11-16,School Fees,Delhi Public School,3466.23
+2025-11-16,School Fees,Delhi Public School,5368.69
+2025-11-17,Childcare,Little Stars Daycare,2011.85
+2025-11-17,Rent,Landlord Transfer,16526.56
+2025-11-17,Transport,Uber,271.49
+2025-11-17,Dining,Zomato,203.78
+2025-11-17,Dining,Pizza Hut,598.18
+2025-11-17,Groceries,BigBasket,745.34
+2025-11-17,Childcare,Little Stars Daycare,3229.67
+2025-11-17,Groceries,DMart,1126.98
+2025-11-17,Rent,Landlord Transfer,19242.91
+2025-11-17,Utilities,Water Dept,1160.96
+2025-11-18,Childcare,Little Stars Daycare,3568.0
+2025-11-18,Transport,Petrol Pump,285.6
+2025-11-18,Transport,Ola,322.99
+2025-11-18,Medical,Family Clinic,617.78
+2025-11-18,Transport,Ola,312.97
+2025-11-18,Childcare,Nanny Payment,3238.99
+2025-11-18,Utilities,Water Dept,1026.21
+2025-11-18,Dining,Zomato,709.07
+2025-11-19,Medical,1mg,877.7
+2025-11-19,Rent,Landlord Transfer,20313.29
+2025-11-19,Rent,Landlord Transfer,19547.79
+2025-11-19,Transport,Petrol Pump,201.34
+2025-11-19,Medical,Apollo Pharmacy,796.64
+2025-11-19,School Fees,Delhi Public School,5616.21
+2025-11-19,Groceries,BigBasket,1002.73
+2025-11-19,Transport,Uber,242.75
+2025-11-19,Medical,Family Clinic,691.54
+2025-11-20,Transport,Ola,335.66
+2025-11-20,Transport,Uber,160.77
+2025-11-20,Medical,Apollo Pharmacy,529.19
+2025-11-20,School Fees,Delhi Public School,5821.25
+2025-11-20,Groceries,DMart,854.58
+2025-11-20,Medical,Family Clinic,998.06
+2025-11-20,Rent,Landlord Transfer,20535.51
+2025-11-20,Utilities,Airtel Broadband,2801.46
+2025-11-20,Rent,Landlord Transfer,21350.76
+2025-11-20,Childcare,Nanny Payment,2906.6
+2025-11-20,Transport,Ola,214.42
+2025-11-20,Medical,Family Clinic,495.76
+2025-11-21,Rent,Landlord Transfer,12734.99
+2025-11-21,Medical,Apollo Pharmacy,851.89
+2025-11-21,School Fees,Delhi Public School,5566.71
+2025-11-21,Groceries,BigBasket,851.7
+2025-11-21,Medical,1mg,802.33
+2025-11-21,Groceries,DMart,1073.49
+2025-11-22,Rent,Landlord Transfer,19486.91
+2025-11-22,Dining,Swiggy,359.91
+2025-11-22,Transport,Petrol Pump,305.13
+2025-11-22,Medical,1mg,456.37
+2025-11-22,School Fees,Kids Academy,5735.99
+2025-11-22,School Fees,Delhi Public School,2571.5
+2025-11-22,School Fees,Delhi Public School,4873.6
+2025-11-23,Childcare,Nanny Payment,2156.28
+2025-11-23,Childcare,Nanny Payment,1080.56
+2025-11-23,Rent,Landlord Transfer,21734.7
+2025-11-23,School Fees,Delhi Public School,4909.92
+2025-11-23,Childcare,Little Stars Daycare,1762.04
+2025-11-23,Groceries,DMart,1024.32
+2025-11-23,Transport,Petrol Pump,241.45
+2025-11-24,Utilities,Electricity Board,2050.92
+2025-11-24,Childcare,Nanny Payment,2728.63
+2025-11-24,School Fees,Kids Academy,3050.85
+2025-11-24,Dining,Zomato,356.3
+2025-11-24,Childcare,Little Stars Daycare,3920.16
+2025-11-24,Utilities,Electricity Board,1808.45
+2025-11-24,School Fees,Delhi Public School,5533.17
+2025-11-24,Transport,Petrol Pump,196.36
+2025-11-24,Dining,Swiggy,307.97
+2025-11-25,Dining,Swiggy,2674.428893265893
+2025-11-25,Transport,Petrol Pump,286.95
+2025-11-25,Childcare,Nanny Payment,2160.0
+2025-11-25,Transport,Uber,280.13
+2025-11-26,Medical,Apollo Pharmacy,796.02
+2025-11-26,Transport,Ola,223.74
+2025-11-26,Dining,Zomato,712.21
+2025-11-26,Transport,Petrol Pump,288.09
+2025-11-26,Dining,Pizza Hut,323.68
+2025-11-26,Medical,Apollo Pharmacy,394.9
+2025-11-26,Groceries,DMart,955.89
+2025-11-26,School Fees,Delhi Public School,3363.39
+2025-11-26,Childcare,Little Stars Daycare,2348.77
+2025-11-26,Medical,Apollo Pharmacy,652.57
+2025-11-26,Rent,Landlord Transfer,16817.12
+2025-11-26,Groceries,DMart,693.87
+2025-11-26,Medical,Family Clinic,434.9
+2025-11-27,Transport,Ola,309.06
+2025-11-27,Childcare,Nanny Payment,3021.07
+2025-11-27,Transport,Uber,182.83
+2025-11-27,Medical,Family Clinic,514.89
+2025-11-27,Childcare,Nanny Payment,2627.14
+2025-11-27,Dining,Zomato,704.81
+2025-11-27,Groceries,Reliance Fresh,984.03
+2025-11-27,Rent,Landlord Transfer,16364.77
+2025-11-28,Childcare,Nanny Payment,3694.24
+2025-11-28,Transport,Uber,243.58
+2025-11-28,Dining,Swiggy,583.1
+2025-11-28,Transport,Ola,297.68
+2025-11-28,Rent,Landlord Transfer,22796.46
+2025-11-28,Groceries,Reliance Fresh,1064.6
+2025-11-28,Childcare,Little Stars Daycare,1002.97
+2025-11-28,Rent,Landlord Transfer,22498.83
+2025-11-28,Childcare,Nanny Payment,1777.94
+2025-11-28,School Fees,Kids Academy,6932.63
+2025-11-28,Childcare,Nanny Payment,3006.36
+2025-11-28,Rent,Landlord Transfer,18600.15
+2025-11-28,Childcare,Little Stars Daycare,3186.78
+2025-11-29,Childcare,Little Stars Daycare,3119.65
+2025-11-29,Groceries,DMart,1057.76
+2025-11-29,Dining,Swiggy,547.83
+2025-11-29,Groceries,Reliance Fresh,1005.73
+2025-11-29,Rent,Landlord Transfer,18317.73
+2025-11-29,School Fees,Delhi Public School,5494.59
+2025-11-30,Transport,Uber,239.84
+2025-11-30,Transport,Ola,293.04
+2025-11-30,Rent,Landlord Transfer,18407.08
+2025-11-30,Groceries,DMart,763.66
+2025-11-30,School Fees,Kids Academy,5188.61
+2025-11-30,Rent,Landlord Transfer,27812.37
+2025-11-30,Transport,Petrol Pump,365.85
+2025-12-01,Childcare,Little Stars Daycare,3284.81
+2025-12-01,Medical,1mg,570.87
+2025-12-01,School Fees,Kids Academy,5732.95
+2025-12-01,Rent,Landlord Transfer,20790.18
+2025-12-01,Utilities,Airtel Broadband,2065.96
+2025-12-01,Transport,Uber,293.39
+2025-12-02,Childcare,Nanny Payment,3043.94
+2025-12-02,School Fees,Delhi Public School,4250.95
+2025-12-03,Childcare,Nanny Payment,3034.56
+2025-12-03,School Fees,Kids Academy,3895.66
+2025-12-03,Transport,Petrol Pump,291.88
+2025-12-03,Groceries,DMart,845.27
+2025-12-03,Dining,Pizza Hut,469.39
+2025-12-03,Groceries,BigBasket,968.75
+2025-12-04,Groceries,Reliance Fresh,851.7
+2025-12-04,Medical,Apollo Pharmacy,632.93
+2025-12-04,Transport,Petrol Pump,314.82
+2025-12-04,Dining,Swiggy,304.08
+2025-12-04,School Fees,Delhi Public School,5072.26
+2025-12-04,Groceries,DMart,1175.94
+2025-12-04,Dining,Zomato,448.84
+2025-12-04,School Fees,Kids Academy,7448.0
+2025-12-04,Utilities,Airtel Broadband,1787.2
+2025-12-04,Rent,Landlord Transfer,16305.86
+2025-12-05,Rent,Landlord Transfer,23606.68
+2025-12-05,Rent,Landlord Transfer,26245.56
+2025-12-05,Dining,Pizza Hut,330.57
+2025-12-05,Medical,1mg,812.64
+2025-12-05,Dining,Zomato,539.48
+2025-12-05,Childcare,Nanny Payment,3456.59
+2025-12-05,Rent,Landlord Transfer,14636.38
+2025-12-05,Transport,Ola,204.19
+2025-12-05,Groceries,DMart,924.44
+2025-12-05,School Fees,Delhi Public School,4313.13
+2025-12-05,Transport,Ola,145.92
+2025-12-05,Dining,Pizza Hut,474.15
+2025-12-05,School Fees,Delhi Public School,3255.28
+2025-12-05,Rent,Landlord Transfer,18644.2
+2025-12-05,Dining,Zomato,297.94
+2025-12-05,Rent,Landlord Transfer,15060.72
+2025-12-05,Dining,Pizza Hut,661.55
+2025-12-06,Dining,Zomato,651.9
+2025-12-06,Utilities,Airtel Broadband,1414.74
+2025-12-06,Utilities,Airtel Broadband,1582.84
+2025-12-06,School Fees,Kids Academy,5491.79
+2025-12-06,Transport,Petrol Pump,289.4
+2025-12-06,Medical,Family Clinic,357.05
+2025-12-06,School Fees,Kids Academy,4880.22
+2025-12-06,Medical,1mg,744.65
+2025-12-07,Utilities,Airtel Broadband,2296.09
+2025-12-07,Rent,Landlord Transfer,23664.7
+2025-12-07,Medical,1mg,594.25
+2025-12-07,Childcare,Nanny Payment,2275.34
+2025-12-07,School Fees,Delhi Public School,6104.09
+2025-12-07,Medical,Apollo Pharmacy,871.0
+2025-12-07,Childcare,Little Stars Daycare,3152.53
+2025-12-07,Rent,Landlord Transfer,21360.67
+2025-12-07,Childcare,Nanny Payment,3414.09
+2025-12-08,Utilities,Water Dept,2395.75
+2025-12-08,School Fees,Delhi Public School,5057.08
+2025-12-08,Groceries,Reliance Fresh,994.06
+2025-12-08,Rent,Landlord Transfer,24114.82
+2025-12-08,Childcare,Nanny Payment,3546.26
+2025-12-08,Transport,Petrol Pump,239.65
+2025-12-08,Medical,Apollo Pharmacy,505.28
+2025-12-09,Rent,Landlord Transfer,19157.95
+2025-12-09,Groceries,DMart,810.73
+2025-12-09,Utilities,Electricity Board,1368.74
+2025-12-09,Transport,Uber,293.54
+2025-12-10,Utilities,Electricity Board,1005.76
+2025-12-10,Childcare,Nanny Payment,2290.6
+2025-12-10,School Fees,Kids Academy,3744.04
+2025-12-10,Dining,Zomato,361.46
+2025-12-10,Transport,Petrol Pump,243.52
+2025-12-10,Childcare,Nanny Payment,2534.24
+2025-12-10,Dining,Zomato,630.4
+2025-12-11,Rent,Landlord Transfer,15978.35
+2025-12-11,Utilities,Water Dept,1342.91
+2025-12-11,Childcare,Nanny Payment,3350.6
+2025-12-11,Childcare,Little Stars Daycare,3167.72
+2025-12-11,School Fees,Kids Academy,5216.53
+2025-12-11,Transport,Ola,154.64
+2025-12-11,Medical,Apollo Pharmacy,815.71
+2025-12-11,School Fees,Delhi Public School,6086.94
+2025-12-12,Utilities,Electricity Board,2071.04
+2025-12-12,Dining,Swiggy,461.12
+2025-12-12,Utilities,Airtel Broadband,1736.89
+2025-12-12,School Fees,Kids Academy,7325.57
+2025-12-12,Medical,1mg,611.77
+2025-12-12,Medical,1mg,431.7
+2025-12-12,Dining,Swiggy,638.39
+2025-12-12,Transport,Petrol Pump,222.16
+2025-12-12,Groceries,BigBasket,992.62
+2025-12-12,Utilities,Electricity Board,1953.19
+2025-12-12,Childcare,Nanny Payment,2423.3
+2025-12-12,Dining,Pizza Hut,500.24
+2025-12-13,School Fees,Delhi Public School,5694.33
+2025-12-13,Childcare,Little Stars Daycare,2499.59
+2025-12-13,Childcare,Nanny Payment,2363.25
+2025-12-13,School Fees,Kids Academy,3768.76
+2025-12-13,Utilities,Airtel Broadband,1280.11
+2025-12-13,Utilities,Electricity Board,2102.44
+2025-12-13,Transport,Petrol Pump,373.25
+2025-12-14,School Fees,Delhi Public School,4203.57
+2025-12-14,Dining,Swiggy,482.86
+2025-12-14,Childcare,Little Stars Daycare,2166.06
+2025-12-14,Childcare,Little Stars Daycare,2979.08
+2025-12-14,Childcare,Little Stars Daycare,3385.42
+2025-12-15,Utilities,Electricity Board,1683.0
+2025-12-15,Utilities,Water Dept,2484.08
+2025-12-15,Medical,Family Clinic,743.36
+2025-12-15,Rent,Landlord Transfer,14415.26
+2025-12-15,Dining,Swiggy,384.95
+2025-12-15,Dining,Swiggy,502.34
+2025-12-15,Childcare,Little Stars Daycare,3161.4
+2025-12-15,Rent,Landlord Transfer,17609.65
+2025-12-16,Childcare,Little Stars Daycare,3357.51
+2025-12-16,Dining,Swiggy,252.23
+2025-12-16,Groceries,BigBasket,924.06
+2025-12-16,School Fees,Delhi Public School,5342.34
+2025-12-16,Groceries,BigBasket,856.84
+2025-12-16,Rent,Landlord Transfer,17943.64
+2025-12-16,Groceries,BigBasket,723.94
+2025-12-16,Dining,Pizza Hut,619.13
+2025-12-16,Dining,Zomato,415.69
+2025-12-17,Groceries,DMart,941.38
+2025-12-17,Childcare,Nanny Payment,4476.49
+2025-12-17,Utilities,Airtel Broadband,2042.97
+2025-12-17,Childcare,Little Stars Daycare,3234.18
+2025-12-17,School Fees,Delhi Public School,4189.31
+2025-12-17,Childcare,Little Stars Daycare,3001.88
+2025-12-17,Transport,Uber,228.06
+2025-12-17,Transport,Ola,265.31
+2025-12-17,School Fees,Delhi Public School,4256.72
+2025-12-17,Rent,Landlord Transfer,16666.32
+2025-12-18,Medical,Apollo Pharmacy,688.22
+2025-12-18,Transport,Ola,316.15
+2025-12-18,Childcare,Little Stars Daycare,2262.25
+2025-12-18,School Fees,Kids Academy,6223.66
+2025-12-18,Medical,Apollo Pharmacy,689.8
+2025-12-18,Rent,Landlord Transfer,17969.12
+2025-12-19,Childcare,Little Stars Daycare,4365.01
+2025-12-19,Dining,Pizza Hut,567.62
+2025-12-19,Transport,Petrol Pump,169.12
+2025-12-19,Medical,1mg,892.62
+2025-12-19,Dining,Pizza Hut,516.52
+2025-12-19,Utilities,Airtel Broadband,1837.97
+2025-12-19,Dining,Swiggy,512.56
+2025-12-19,Groceries,Reliance Fresh,817.3
+2025-12-19,Groceries,DMart,1012.09
+2025-12-19,Utilities,Airtel Broadband,1701.39
+2025-12-20,Rent,Landlord Transfer,16863.76
+2025-12-20,Rent,Landlord Transfer,26541.74
+2025-12-20,Dining,Swiggy,685.52
+2025-12-20,Childcare,Nanny Payment,1944.48
+2025-12-20,Rent,Landlord Transfer,11803.37
+2025-12-20,Dining,Zomato,326.89
+2025-12-20,Dining,Pizza Hut,396.1
+2025-12-21,Medical,Apollo Pharmacy,691.33
+2025-12-21,Medical,Apollo Pharmacy,642.75
+2025-12-21,Rent,Landlord Transfer,19337.04
+2025-12-21,Utilities,Airtel Broadband,1460.67
+2025-12-21,Medical,1mg,481.74
+2025-12-21,Groceries,BigBasket,1195.96
+2025-12-21,Dining,Pizza Hut,502.22
+2025-12-22,Medical,Family Clinic,976.07
+2025-12-22,Transport,Ola,224.95
+2025-12-22,School Fees,Delhi Public School,5406.71
+2025-12-22,Utilities,Electricity Board,1320.07
+2025-12-22,Childcare,Nanny Payment,2243.88
+2025-12-22,Rent,Landlord Transfer,18559.59
+2025-12-23,Rent,Landlord Transfer,13431.19
+2025-12-23,Groceries,DMart,912.48
+2025-12-23,Dining,Zomato,631.4
+2025-12-23,Childcare,Nanny Payment,2756.63
+2025-12-23,Rent,Landlord Transfer,18656.88
+2025-12-23,School Fees,Delhi Public School,5659.39
+2025-12-23,Rent,Landlord Transfer,18102.82
+2025-12-23,Medical,1mg,385.44
+2025-12-23,Dining,Pizza Hut,4329.353856653872
+2025-12-23,Dining,Zomato,655.3
+2025-12-23,Rent,Landlord Transfer,7636.52
+2025-12-24,School Fees,Delhi Public School,8106.58
+2025-12-24,Childcare,Nanny Payment,3470.56
+2025-12-24,Groceries,Reliance Fresh,1157.11
+2025-12-24,School Fees,Kids Academy,3225.89
+2025-12-24,Groceries,BigBasket,969.39
+2025-12-24,Childcare,Nanny Payment,3809.18
+2025-12-24,School Fees,Delhi Public School,5045.87
+2025-12-24,Medical,Apollo Pharmacy,739.59
+2025-12-25,Groceries,BigBasket,844.4
+2025-12-25,Childcare,Little Stars Daycare,1866.56
+2025-12-25,Transport,Ola,257.67
+2025-12-25,Dining,Zomato,512.46
+2025-12-25,Dining,Swiggy,345.97
+2025-12-25,Dining,Pizza Hut,367.86
+2025-12-25,Medical,Apollo Pharmacy,429.86
+2025-12-25,Childcare,Nanny Payment,1792.27
+2025-12-25,Transport,Uber,156.02
+2025-12-25,Groceries,DMart,794.02
+2025-12-26,Rent,Landlord Transfer,10259.95
+2025-12-26,School Fees,Delhi Public School,4669.47
+2025-12-26,Childcare,Nanny Payment,2799.0
+2025-12-26,Medical,Apollo Pharmacy,529.68
+2025-12-26,Dining,Zomato,611.66
+2025-12-26,Dining,Swiggy,605.59
+2025-12-26,Dining,Swiggy,609.64
+2025-12-26,Medical,Apollo Pharmacy,508.07
+2025-12-26,Groceries,BigBasket,657.85
+2025-12-26,Childcare,Little Stars Daycare,3374.62
+2025-12-26,School Fees,Delhi Public School,3983.33
+2025-12-27,Childcare,Nanny Payment,2410.82
+2025-12-27,Groceries,BigBasket,547.78
+2025-12-27,Childcare,Little Stars Daycare,4147.21
+2025-12-27,School Fees,Kids Academy,4560.5
+2025-12-27,Dining,Swiggy,681.49
+2025-12-27,Medical,Family Clinic,1256.79
+2025-12-27,Utilities,Electricity Board,1412.18
+2025-12-27,Dining,Zomato,553.22
+2025-12-27,Transport,Petrol Pump,221.82
+2025-12-28,Rent,Landlord Transfer,18085.04
+2025-12-28,School Fees,Kids Academy,3786.42
+2025-12-28,School Fees,Delhi Public School,6999.62
+2025-12-28,Medical,1mg,335.8
+2025-12-28,Transport,Petrol Pump,245.35
+2025-12-28,Transport,Ola,231.17
+2025-12-28,Dining,Zomato,502.47
+2025-12-28,Utilities,Electricity Board,1019.3
+2025-12-28,Dining,Pizza Hut,473.72
+2025-12-28,Rent,Landlord Transfer,11124.36
+2025-12-29,Medical,Apollo Pharmacy,376.17
+2025-12-29,Utilities,Airtel Broadband,1380.84
+2025-12-29,Utilities,Electricity Board,1760.62
+2025-12-29,Medical,Family Clinic,599.59
+2025-12-29,School Fees,Delhi Public School,4913.93
+2025-12-29,Groceries,DMart,1154.53
+2025-12-29,Childcare,Little Stars Daycare,3430.17
+2025-12-29,Rent,Landlord Transfer,17194.75
+2025-12-30,Transport,Ola,211.17
+2025-12-30,Rent,Landlord Transfer,19784.28
+2025-12-30,Dining,Pizza Hut,588.56
+2025-12-30,Dining,Swiggy,592.76
+2025-12-30,Rent,Landlord Transfer,19903.8
+2025-12-30,School Fees,Delhi Public School,5122.56
+2025-12-30,Childcare,Little Stars Daycare,2904.67
+2025-12-31,School Fees,Delhi Public School,5044.56
+2025-12-31,Childcare,Nanny Payment,2496.62
+2025-12-31,Utilities,Water Dept,1650.08
+2025-12-31,Dining,Swiggy,348.1
+2025-12-31,Childcare,Little Stars Daycare,3463.36
+2025-12-31,Groceries,BigBasket,723.63

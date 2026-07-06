@@ -1,0 +1,1201 @@
+date,category,merchant,amount
+2025-01-01,Coworking,WeWork,282.63
+2025-01-01,Health,Practo,472.37
+2025-01-01,Equipment,Amazon,398.97
+2025-01-01,Travel,MakeMyTrip,370.67
+2025-01-01,Coworking,WeWork,229.15
+2025-01-01,Software,Google Workspace,43.28
+2025-01-02,Marketing,Canva Pro,151.03
+2025-01-02,Client Meals,The Fern Hotel,85.99
+2025-01-02,Marketing,Canva Pro,203.59
+2025-01-02,Health,Cult.fit,455.85
+2025-01-03,Equipment,Croma,461.62
+2025-01-03,Travel,IndiGo,295.93
+2025-01-03,Taxes,Income Tax Dept,1022.6
+2025-01-04,Coworking,91springboard,231.56
+2025-01-04,Travel,IndiGo,343.34
+2025-01-04,Client Meals,Starbucks,73.49
+2025-01-04,Coworking,WeWork,300.71
+2025-01-04,Equipment,Apple Store,323.92
+2025-01-04,Health,Apollo Pharmacy,588.43
+2025-01-05,Equipment,Croma,457.2
+2025-01-05,Coworking,Awfis,279.3
+2025-01-05,Software,Notion,48.27
+2025-01-05,Coworking,WeWork,99.1
+2025-01-05,Marketing,Canva Pro,176.44
+2025-01-05,Travel,IndiGo,333.9
+2025-01-06,Client Meals,Cafe Coffee Day,62.94
+2025-01-06,Travel,MakeMyTrip,312.27
+2025-01-06,Equipment,Croma,367.71
+2025-01-07,Coworking,Awfis,181.98
+2025-01-07,Client Meals,The Fern Hotel,69.79
+2025-01-07,Taxes,Income Tax Dept,739.71
+2025-01-07,Marketing,Google Ads,210.45
+2025-01-07,Software,Google Workspace,53.72
+2025-01-08,Equipment,Apple Store,384.37
+2025-01-08,Health,Apollo Pharmacy,517.18
+2025-01-09,Coworking,91springboard,249.45
+2025-01-09,Health,Apollo Pharmacy,513.29
+2025-01-09,Software,Notion,33.15
+2025-01-10,Travel,MakeMyTrip,296.81
+2025-01-11,Taxes,GST Portal,571.18
+2025-01-11,Taxes,Income Tax Dept,933.26
+2025-01-11,Client Meals,Cafe Coffee Day,70.77
+2025-01-11,Travel,IndiGo,342.83
+2025-01-12,Health,Apollo Pharmacy,615.53
+2025-01-12,Marketing,Canva Pro,185.99
+2025-01-12,Equipment,Amazon,477.2
+2025-01-12,Taxes,GST Portal,478.8
+2025-01-12,Travel,MakeMyTrip,238.73
+2025-01-12,Taxes,Income Tax Dept,824.46
+2025-01-12,Client Meals,Cafe Coffee Day,49.93
+2025-01-13,Software,Google Workspace,52.11
+2025-01-13,Equipment,Apple Store,476.69
+2025-01-13,Equipment,Apple Store,703.74
+2025-01-13,Software,Adobe,38.05
+2025-01-13,Client Meals,The Fern Hotel,77.11
+2025-01-14,Equipment,Apple Store,357.68
+2025-01-14,Coworking,91springboard,312.51
+2025-01-14,Marketing,Canva Pro,166.6
+2025-01-14,Travel,MakeMyTrip,399.24
+2025-01-15,Travel,IndiGo,217.19
+2025-01-15,Marketing,Google Ads,115.42
+2025-01-16,Coworking,Awfis,292.8
+2025-01-17,Equipment,Amazon,374.88
+2025-01-17,Taxes,GST Portal,914.17
+2025-01-18,Software,Figma,50.86
+2025-01-18,Taxes,Income Tax Dept,836.39
+2025-01-18,Software,Notion,35.76
+2025-01-18,Coworking,WeWork,377.88
+2025-01-19,Marketing,Canva Pro,167.38
+2025-01-19,Coworking,Awfis,381.92
+2025-01-19,Marketing,Canva Pro,204.26
+2025-01-19,Marketing,Canva Pro,207.93
+2025-01-20,Marketing,Google Ads,174.76
+2025-01-21,Taxes,Income Tax Dept,470.21
+2025-01-21,Marketing,Meta Ads,130.54
+2025-01-21,Client Meals,The Fern Hotel,60.99
+2025-01-21,Taxes,Income Tax Dept,1173.57
+2025-01-22,Software,Notion,40.17
+2025-01-22,Coworking,Awfis,209.26
+2025-01-22,Coworking,Awfis,286.27
+2025-01-22,Travel,IndiGo,314.77
+2025-01-23,Travel,MakeMyTrip,254.25
+2025-01-23,Client Meals,The Fern Hotel,73.4
+2025-01-24,Coworking,91springboard,152.81
+2025-01-24,Travel,MakeMyTrip,329.28
+2025-01-24,Coworking,WeWork,252.75
+2025-01-24,Equipment,Amazon,515.0
+2025-01-24,Client Meals,Starbucks,76.43
+2025-01-24,Travel,MakeMyTrip,325.2
+2025-01-25,Taxes,Income Tax Dept,994.16
+2025-01-25,Software,Google Workspace,30.03
+2025-01-25,Coworking,Awfis,200.82
+2025-01-25,Taxes,GST Portal,495.46
+2025-01-25,Travel,MakeMyTrip,438.74
+2025-01-25,Marketing,Meta Ads,184.38
+2025-01-25,Client Meals,Starbucks,64.59
+2025-01-26,Taxes,GST Portal,943.14
+2025-01-26,Taxes,GST Portal,1012.02
+2025-01-26,Coworking,91springboard,159.97
+2025-01-27,Client Meals,Starbucks,38.42
+2025-01-27,Health,Cult.fit,559.99
+2025-01-27,Software,Figma,42.07
+2025-01-27,Health,Practo,389.2
+2025-01-28,Coworking,91springboard,319.4
+2025-01-28,Marketing,Canva Pro,145.81
+2025-01-28,Coworking,91springboard,115.85
+2025-01-28,Taxes,GST Portal,986.27
+2025-01-30,Travel,IndiGo,341.65
+2025-01-30,Coworking,Awfis,222.27
+2025-01-31,Marketing,Meta Ads,139.68
+2025-01-31,Coworking,91springboard,132.13
+2025-01-31,Equipment,Croma,352.38
+2025-01-31,Marketing,Google Ads,119.11
+2025-01-31,Equipment,Apple Store,240.64
+2025-02-01,Equipment,Apple Store,290.33
+2025-02-01,Equipment,Apple Store,396.36
+2025-02-01,Client Meals,The Fern Hotel,81.51
+2025-02-01,Marketing,Canva Pro,126.82
+2025-02-02,Software,Adobe,52.94
+2025-02-02,Health,Practo,518.64
+2025-02-02,Health,Practo,473.11
+2025-02-02,Travel,Uber,363.82
+2025-02-03,Taxes,Income Tax Dept,637.56
+2025-02-03,Travel,IndiGo,446.08
+2025-02-04,Client Meals,Cafe Coffee Day,38.32
+2025-02-04,Marketing,Canva Pro,138.25
+2025-02-04,Health,Cult.fit,490.87
+2025-02-04,Marketing,Meta Ads,158.4
+2025-02-05,Software,Adobe,54.58
+2025-02-05,Coworking,Awfis,241.88
+2025-02-06,Marketing,Canva Pro,140.64
+2025-02-06,Software,Figma,49.68
+2025-02-06,Marketing,Canva Pro,142.24
+2025-02-06,Equipment,Amazon,588.43
+2025-02-07,Software,Google Workspace,32.06
+2025-02-08,Client Meals,Starbucks,49.16
+2025-02-08,Software,Figma,30.0
+2025-02-09,Travel,Uber,291.36
+2025-02-09,Coworking,WeWork,292.56
+2025-02-10,Coworking,WeWork,226.99
+2025-02-10,Software,Adobe,39.48
+2025-02-10,Health,Cult.fit,443.49
+2025-02-10,Coworking,91springboard,131.09
+2025-02-10,Health,Practo,394.62
+2025-02-10,Health,Practo,500.31
+2025-02-10,Software,Figma,35.72
+2025-02-10,Travel,IndiGo,317.58
+2025-02-11,Marketing,Google Ads,182.16
+2025-02-11,Marketing,Google Ads,153.09
+2025-02-11,Coworking,WeWork,198.59
+2025-02-13,Coworking,Awfis,279.87
+2025-02-14,Health,Practo,328.26
+2025-02-14,Marketing,Canva Pro,183.21
+2025-02-14,Software,Adobe,46.27
+2025-02-15,Software,Google Workspace,34.99
+2025-02-15,Coworking,Awfis,301.18
+2025-02-16,Taxes,GST Portal,957.2
+2025-02-16,Software,Figma,63.99
+2025-02-16,Health,Apollo Pharmacy,547.04
+2025-02-16,Equipment,Apple Store,515.19
+2025-02-17,Health,Practo,507.91
+2025-02-17,Client Meals,Starbucks,36.57
+2025-02-17,Coworking,Awfis,181.56
+2025-02-17,Client Meals,Starbucks,87.44
+2025-02-18,Marketing,Canva Pro,179.18
+2025-02-18,Equipment,Apple Store,501.66
+2025-02-19,Health,Apollo Pharmacy,399.07
+2025-02-19,Health,Apollo Pharmacy,569.11
+2025-02-19,Taxes,GST Portal,1122.09
+2025-02-19,Taxes,Income Tax Dept,650.7
+2025-02-19,Software,Google Workspace,62.9
+2025-02-19,Taxes,GST Portal,807.8
+2025-02-19,Software,Google Workspace,48.6
+2025-02-19,Marketing,Canva Pro,99.8
+2025-02-19,Equipment,Amazon,495.54
+2025-02-20,Health,Practo,584.06
+2025-02-20,Marketing,Meta Ads,94.87
+2025-02-20,Travel,MakeMyTrip,405.32
+2025-02-20,Health,Practo,513.86
+2025-02-20,Software,Adobe,36.62
+2025-02-20,Client Meals,Cafe Coffee Day,82.04
+2025-02-20,Equipment,Croma,459.09
+2025-02-20,Taxes,Income Tax Dept,516.8
+2025-02-20,Health,Cult.fit,344.79
+2025-02-21,Coworking,WeWork,262.2
+2025-02-21,Equipment,Amazon,518.41
+2025-02-21,Taxes,GST Portal,707.32
+2025-02-21,Marketing,Google Ads,118.12
+2025-02-21,Equipment,Apple Store,463.67
+2025-02-21,Equipment,Amazon,501.25
+2025-02-21,Coworking,Awfis,244.22
+2025-02-23,Travel,IndiGo,247.99
+2025-02-23,Coworking,91springboard,231.32
+2025-02-23,Taxes,Income Tax Dept,727.02
+2025-02-23,Travel,IndiGo,254.06
+2025-02-23,Health,Apollo Pharmacy,489.97
+2025-02-24,Marketing,Canva Pro,155.5
+2025-02-24,Software,Google Workspace,47.38
+2025-02-24,Equipment,Amazon,374.51
+2025-02-24,Equipment,Amazon,314.98
+2025-02-25,Equipment,Croma,518.15
+2025-02-26,Travel,MakeMyTrip,275.61
+2025-02-26,Travel,IndiGo,310.53
+2025-02-27,Client Meals,Cafe Coffee Day,50.45
+2025-02-27,Taxes,GST Portal,724.14
+2025-02-27,Travel,IndiGo,434.98
+2025-02-27,Software,Notion,57.89
+2025-02-28,Coworking,WeWork,279.69
+2025-02-28,Taxes,GST Portal,601.35
+2025-02-28,Equipment,Amazon,312.77
+2025-02-28,Health,Practo,393.63
+2025-02-28,Client Meals,Cafe Coffee Day,77.45
+2025-02-28,Marketing,Google Ads,132.8
+2025-02-28,Client Meals,Cafe Coffee Day,88.27
+2025-03-01,Client Meals,The Fern Hotel,52.56
+2025-03-03,Client Meals,Starbucks,30.0
+2025-03-03,Travel,MakeMyTrip,215.49
+2025-03-03,Equipment,Apple Store,411.69
+2025-03-03,Coworking,Awfis,282.29
+2025-03-04,Marketing,Google Ads,158.94
+2025-03-04,Health,Practo,453.94
+2025-03-04,Coworking,WeWork,252.43
+2025-03-05,Software,Adobe,30.0
+2025-03-05,Marketing,Meta Ads,164.5
+2025-03-05,Marketing,Meta Ads,175.55
+2025-03-05,Coworking,91springboard,232.4
+2025-03-05,Equipment,Amazon,276.0
+2025-03-05,Taxes,GST Portal,1016.05
+2025-03-05,Travel,MakeMyTrip,415.25
+2025-03-06,Coworking,Awfis,138.26
+2025-03-06,Client Meals,Starbucks,73.78
+2025-03-07,Client Meals,Starbucks,49.79
+2025-03-08,Equipment,Croma,261.89
+2025-03-08,Marketing,Meta Ads,117.94
+2025-03-08,Client Meals,The Fern Hotel,41.53
+2025-03-08,Software,Google Workspace,35.07
+2025-03-09,Travel,MakeMyTrip,198.0
+2025-03-10,Equipment,Croma,309.8
+2025-03-10,Client Meals,The Fern Hotel,46.01
+2025-03-11,Software,Adobe,39.74
+2025-03-11,Travel,Uber,403.34
+2025-03-11,Client Meals,The Fern Hotel,47.38
+2025-03-11,Equipment,Apple Store,370.38
+2025-03-11,Health,Cult.fit,535.79
+2025-03-12,Travel,IndiGo,213.88
+2025-03-12,Client Meals,The Fern Hotel,37.7
+2025-03-12,Marketing,Meta Ads,140.39
+2025-03-12,Taxes,GST Portal,598.03
+2025-03-12,Marketing,Meta Ads,661.4453644956268
+2025-03-12,Software,Google Workspace,44.34
+2025-03-12,Travel,MakeMyTrip,143.35
+2025-03-13,Taxes,Income Tax Dept,693.59
+2025-03-13,Taxes,Income Tax Dept,582.7
+2025-03-13,Equipment,Croma,462.84
+2025-03-13,Health,Cult.fit,477.62
+2025-03-14,Health,Apollo Pharmacy,607.45
+2025-03-14,Marketing,Meta Ads,117.52
+2025-03-14,Software,Notion,41.87
+2025-03-15,Marketing,Meta Ads,143.73
+2025-03-15,Client Meals,Starbucks,51.98
+2025-03-15,Taxes,Income Tax Dept,1058.53
+2025-03-16,Marketing,Canva Pro,201.09
+2025-03-16,Health,Practo,602.47
+2025-03-17,Software,Notion,51.03
+2025-03-18,Taxes,Income Tax Dept,1081.35
+2025-03-18,Client Meals,The Fern Hotel,66.35
+2025-03-18,Client Meals,The Fern Hotel,69.02
+2025-03-18,Marketing,Google Ads,170.89
+2025-03-19,Equipment,Amazon,426.96
+2025-03-20,Software,Adobe,69.25
+2025-03-20,Marketing,Meta Ads,315.70286543564237
+2025-03-20,Coworking,91springboard,199.77
+2025-03-20,Health,Practo,536.21
+2025-03-20,Marketing,Meta Ads,132.2
+2025-03-21,Marketing,Google Ads,158.81
+2025-03-21,Software,Google Workspace,53.39
+2025-03-21,Travel,MakeMyTrip,301.89
+2025-03-22,Marketing,Canva Pro,118.22
+2025-03-22,Client Meals,The Fern Hotel,51.85
+2025-03-22,Marketing,Google Ads,138.79
+2025-03-23,Travel,Uber,288.82
+2025-03-23,Health,Apollo Pharmacy,241.91
+2025-03-23,Coworking,Awfis,185.6
+2025-03-23,Client Meals,Starbucks,46.82
+2025-03-23,Client Meals,The Fern Hotel,91.1
+2025-03-23,Marketing,Meta Ads,222.71
+2025-03-24,Marketing,Meta Ads,93.06
+2025-03-25,Client Meals,The Fern Hotel,34.28
+2025-03-25,Marketing,Google Ads,140.94
+2025-03-26,Software,Adobe,51.94
+2025-03-26,Equipment,Amazon,298.07
+2025-03-26,Travel,Uber,161.27
+2025-03-26,Marketing,Meta Ads,135.31
+2025-03-26,Software,Adobe,30.0
+2025-03-27,Client Meals,The Fern Hotel,42.39
+2025-03-28,Marketing,Canva Pro,163.93
+2025-03-28,Client Meals,The Fern Hotel,65.31
+2025-03-29,Coworking,Awfis,277.56
+2025-03-29,Coworking,91springboard,243.85
+2025-03-29,Client Meals,The Fern Hotel,31.7
+2025-03-29,Equipment,Croma,510.26
+2025-03-29,Client Meals,Cafe Coffee Day,59.72
+2025-03-30,Equipment,Apple Store,301.73
+2025-03-30,Marketing,Canva Pro,210.11
+2025-03-30,Marketing,Google Ads,163.23
+2025-03-30,Client Meals,The Fern Hotel,91.72
+2025-03-31,Health,Apollo Pharmacy,512.11
+2025-03-31,Taxes,GST Portal,980.97
+2025-03-31,Client Meals,Starbucks,76.86
+2025-04-01,Client Meals,The Fern Hotel,89.93
+2025-04-01,Software,Google Workspace,34.65
+2025-04-01,Client Meals,The Fern Hotel,39.56
+2025-04-01,Equipment,Croma,359.32
+2025-04-02,Equipment,Apple Store,456.79
+2025-04-02,Taxes,GST Portal,1169.42
+2025-04-03,Equipment,Croma,345.66
+2025-04-05,Equipment,Croma,396.66
+2025-04-05,Coworking,91springboard,178.39
+2025-04-05,Health,Apollo Pharmacy,466.68
+2025-04-06,Coworking,91springboard,184.25
+2025-04-06,Health,Apollo Pharmacy,541.67
+2025-04-06,Travel,Uber,414.69
+2025-04-07,Taxes,Income Tax Dept,692.35
+2025-04-07,Equipment,Apple Store,369.74
+2025-04-07,Marketing,Canva Pro,122.22
+2025-04-07,Taxes,Income Tax Dept,386.78
+2025-04-08,Travel,MakeMyTrip,310.08
+2025-04-08,Travel,Uber,282.23
+2025-04-08,Client Meals,Cafe Coffee Day,50.92
+2025-04-08,Travel,Uber,189.94
+2025-04-08,Health,Apollo Pharmacy,383.34
+2025-04-08,Taxes,GST Portal,541.8
+2025-04-09,Health,Practo,507.85
+2025-04-09,Client Meals,Cafe Coffee Day,58.73
+2025-04-09,Equipment,Apple Store,389.73
+2025-04-09,Travel,IndiGo,361.05
+2025-04-10,Equipment,Amazon,554.9
+2025-04-10,Taxes,Income Tax Dept,765.91
+2025-04-10,Equipment,Croma,504.0
+2025-04-10,Client Meals,The Fern Hotel,60.75
+2025-04-11,Health,Practo,514.59
+2025-04-11,Travel,IndiGo,388.15
+2025-04-12,Taxes,GST Portal,981.08
+2025-04-12,Travel,Uber,311.17
+2025-04-12,Taxes,GST Portal,779.38
+2025-04-13,Taxes,Income Tax Dept,944.22
+2025-04-13,Equipment,Amazon,508.22
+2025-04-13,Software,Google Workspace,30.0
+2025-04-14,Marketing,Canva Pro,198.8
+2025-04-14,Marketing,Google Ads,151.13
+2025-04-14,Health,Cult.fit,659.25
+2025-04-14,Software,Google Workspace,41.37
+2025-04-14,Travel,MakeMyTrip,346.02
+2025-04-14,Client Meals,Cafe Coffee Day,67.96
+2025-04-14,Coworking,WeWork,314.77
+2025-04-15,Health,Cult.fit,534.85
+2025-04-15,Marketing,Google Ads,157.53
+2025-04-16,Coworking,91springboard,288.83
+2025-04-16,Travel,Uber,190.52
+2025-04-16,Marketing,Google Ads,183.05
+2025-04-16,Taxes,GST Portal,644.05
+2025-04-17,Taxes,GST Portal,928.17
+2025-04-17,Equipment,Apple Store,387.44
+2025-04-17,Health,Practo,380.63
+2025-04-17,Marketing,Canva Pro,120.33
+2025-04-17,Coworking,91springboard,293.08
+2025-04-18,Coworking,91springboard,225.47
+2025-04-18,Taxes,GST Portal,919.91
+2025-04-18,Software,Figma,72.91
+2025-04-19,Equipment,Apple Store,298.61
+2025-04-19,Travel,MakeMyTrip,297.65
+2025-04-19,Software,Figma,37.03
+2025-04-19,Software,Google Workspace,32.54
+2025-04-21,Health,Practo,594.73
+2025-04-21,Client Meals,The Fern Hotel,50.95
+2025-04-21,Travel,MakeMyTrip,244.81
+2025-04-21,Equipment,Amazon,349.21
+2025-04-21,Software,Google Workspace,37.86
+2025-04-21,Equipment,Apple Store,475.23
+2025-04-22,Marketing,Canva Pro,221.23
+2025-04-23,Health,Apollo Pharmacy,514.23
+2025-04-23,Marketing,Google Ads,151.89
+2025-04-23,Taxes,Income Tax Dept,925.26
+2025-04-24,Equipment,Croma,485.84
+2025-04-24,Equipment,Croma,336.36
+2025-04-24,Health,Apollo Pharmacy,434.07
+2025-04-24,Client Meals,Cafe Coffee Day,62.01
+2025-04-24,Health,Apollo Pharmacy,524.6
+2025-04-24,Health,Practo,657.86
+2025-04-25,Health,Cult.fit,378.31
+2025-04-25,Marketing,Google Ads,1299.2425454571628
+2025-04-25,Marketing,Google Ads,162.77
+2025-04-26,Software,Adobe,58.6
+2025-04-26,Marketing,Meta Ads,100.98
+2025-04-26,Taxes,GST Portal,808.56
+2025-04-26,Coworking,91springboard,255.69
+2025-04-27,Software,Google Workspace,40.93
+2025-04-27,Taxes,Income Tax Dept,961.91
+2025-04-27,Coworking,91springboard,213.32
+2025-04-27,Software,Figma,48.94
+2025-04-27,Coworking,Awfis,251.05
+2025-04-28,Coworking,91springboard,216.33
+2025-04-29,Health,Cult.fit,538.12
+2025-04-29,Coworking,WeWork,322.99
+2025-04-29,Travel,MakeMyTrip,289.91
+2025-04-30,Coworking,Awfis,277.25
+2025-04-30,Marketing,Google Ads,170.07
+2025-04-30,Marketing,Canva Pro,110.46
+2025-04-30,Travel,IndiGo,289.15
+2025-04-30,Coworking,91springboard,342.28
+2025-04-30,Coworking,WeWork,213.68
+2025-05-01,Taxes,Income Tax Dept,486.05
+2025-05-01,Software,Google Workspace,64.4
+2025-05-01,Travel,MakeMyTrip,378.53
+2025-05-01,Marketing,Canva Pro,143.63
+2025-05-03,Software,Notion,54.48
+2025-05-03,Software,Adobe,43.44
+2025-05-03,Client Meals,Starbucks,44.7
+2025-05-03,Health,Apollo Pharmacy,372.57
+2025-05-03,Taxes,Income Tax Dept,960.76
+2025-05-04,Equipment,Apple Store,478.01
+2025-05-05,Taxes,Income Tax Dept,602.31
+2025-05-05,Taxes,Income Tax Dept,959.28
+2025-05-05,Client Meals,Starbucks,47.17
+2025-05-05,Health,Practo,529.76
+2025-05-05,Taxes,Income Tax Dept,489.57
+2025-05-05,Coworking,WeWork,275.59
+2025-05-05,Equipment,Amazon,324.45
+2025-05-06,Equipment,Croma,365.19
+2025-05-06,Equipment,Croma,3418.2030431336366
+2025-05-07,Health,Cult.fit,674.0
+2025-05-07,Taxes,GST Portal,984.48
+2025-05-07,Client Meals,The Fern Hotel,53.48
+2025-05-08,Coworking,Awfis,352.24
+2025-05-08,Software,Google Workspace,44.73
+2025-05-09,Coworking,91springboard,1476.1868258405757
+2025-05-09,Travel,MakeMyTrip,383.74
+2025-05-09,Coworking,Awfis,211.99
+2025-05-09,Equipment,Croma,407.78
+2025-05-10,Health,Apollo Pharmacy,295.58
+2025-05-10,Client Meals,The Fern Hotel,49.57
+2025-05-10,Health,Cult.fit,382.15
+2025-05-11,Equipment,Apple Store,424.17
+2025-05-11,Marketing,Meta Ads,132.48
+2025-05-11,Travel,Uber,283.33
+2025-05-11,Marketing,Canva Pro,218.73
+2025-05-11,Taxes,Income Tax Dept,851.25
+2025-05-12,Taxes,GST Portal,848.34
+2025-05-12,Client Meals,The Fern Hotel,34.75
+2025-05-12,Client Meals,Starbucks,62.44
+2025-05-12,Marketing,Canva Pro,166.02
+2025-05-13,Travel,IndiGo,266.27
+2025-05-14,Taxes,GST Portal,782.22
+2025-05-14,Travel,MakeMyTrip,230.38
+2025-05-14,Travel,MakeMyTrip,245.99
+2025-05-14,Software,Adobe,48.3
+2025-05-15,Travel,IndiGo,224.73
+2025-05-15,Marketing,Canva Pro,126.46
+2025-05-15,Client Meals,The Fern Hotel,67.65
+2025-05-15,Equipment,Amazon,305.26
+2025-05-16,Health,Cult.fit,671.69
+2025-05-16,Health,Cult.fit,669.19
+2025-05-17,Coworking,Awfis,341.55
+2025-05-17,Travel,IndiGo,328.16
+2025-05-17,Client Meals,The Fern Hotel,39.9
+2025-05-17,Coworking,91springboard,271.17
+2025-05-18,Travel,Uber,380.26
+2025-05-19,Travel,IndiGo,251.67
+2025-05-19,Travel,IndiGo,400.04
+2025-05-19,Client Meals,Cafe Coffee Day,64.15
+2025-05-19,Software,Google Workspace,50.36
+2025-05-20,Marketing,Google Ads,146.28
+2025-05-20,Taxes,Income Tax Dept,612.02
+2025-05-20,Software,Notion,45.44
+2025-05-20,Marketing,Google Ads,140.6
+2025-05-21,Marketing,Canva Pro,143.33
+2025-05-21,Taxes,GST Portal,1070.0
+2025-05-21,Equipment,Croma,343.82
+2025-05-22,Taxes,Income Tax Dept,686.69
+2025-05-23,Software,Notion,50.18
+2025-05-23,Marketing,Meta Ads,88.94
+2025-05-24,Travel,Uber,249.57
+2025-05-24,Marketing,Canva Pro,106.48
+2025-05-24,Marketing,Canva Pro,122.95
+2025-05-25,Marketing,Google Ads,81.99
+2025-05-25,Marketing,Google Ads,157.68
+2025-05-25,Health,Practo,598.45
+2025-05-26,Taxes,GST Portal,627.38
+2025-05-26,Equipment,Amazon,372.87
+2025-05-27,Client Meals,Cafe Coffee Day,64.66
+2025-05-27,Software,Google Workspace,30.0
+2025-05-27,Marketing,Meta Ads,62.91
+2025-05-28,Coworking,Awfis,213.85
+2025-05-29,Client Meals,The Fern Hotel,45.42
+2025-05-29,Travel,Uber,264.38
+2025-05-29,Equipment,Amazon,287.13
+2025-05-30,Coworking,Awfis,272.48
+2025-05-30,Software,Figma,72.48
+2025-05-30,Marketing,Meta Ads,97.03
+2025-05-30,Travel,MakeMyTrip,323.27
+2025-05-30,Equipment,Apple Store,332.61
+2025-05-31,Software,Adobe,45.64
+2025-05-31,Travel,MakeMyTrip,395.49
+2025-06-01,Marketing,Canva Pro,195.16
+2025-06-01,Health,Cult.fit,585.56
+2025-06-02,Coworking,91springboard,187.31
+2025-06-03,Software,Adobe,39.96
+2025-06-04,Software,Adobe,35.54
+2025-06-04,Travel,Uber,318.21
+2025-06-04,Client Meals,Starbucks,52.08
+2025-06-04,Health,Cult.fit,567.12
+2025-06-04,Equipment,Apple Store,577.26
+2025-06-04,Software,Google Workspace,30.0
+2025-06-06,Marketing,Meta Ads,165.23
+2025-06-06,Equipment,Apple Store,322.36
+2025-06-07,Marketing,Canva Pro,169.2
+2025-06-07,Software,Figma,30.0
+2025-06-08,Travel,MakeMyTrip,349.63
+2025-06-08,Coworking,WeWork,290.12
+2025-06-08,Equipment,Croma,318.21
+2025-06-09,Travel,IndiGo,388.07
+2025-06-09,Coworking,Awfis,285.05
+2025-06-09,Health,Apollo Pharmacy,569.98
+2025-06-09,Travel,MakeMyTrip,282.31
+2025-06-09,Software,Notion,43.35
+2025-06-09,Equipment,Amazon,226.57
+2025-06-09,Health,Apollo Pharmacy,373.14
+2025-06-10,Marketing,Meta Ads,155.44
+2025-06-10,Client Meals,The Fern Hotel,57.15
+2025-06-10,Travel,Uber,184.77
+2025-06-10,Software,Figma,31.15
+2025-06-11,Equipment,Apple Store,485.22
+2025-06-11,Client Meals,The Fern Hotel,60.2
+2025-06-11,Equipment,Apple Store,327.74
+2025-06-11,Marketing,Meta Ads,130.4
+2025-06-11,Software,Figma,30.0
+2025-06-12,Client Meals,The Fern Hotel,57.82
+2025-06-13,Marketing,Canva Pro,166.62
+2025-06-13,Equipment,Croma,247.15
+2025-06-13,Marketing,Google Ads,111.1
+2025-06-13,Health,Cult.fit,646.84
+2025-06-14,Taxes,GST Portal,618.17
+2025-06-14,Client Meals,Starbucks,42.51
+2025-06-14,Equipment,Apple Store,225.03
+2025-06-15,Taxes,Income Tax Dept,1223.75
+2025-06-15,Marketing,Canva Pro,91.27
+2025-06-15,Equipment,Croma,507.77
+2025-06-15,Software,Notion,44.97
+2025-06-16,Client Meals,Starbucks,74.91
+2025-06-16,Travel,Uber,203.52
+2025-06-16,Marketing,Meta Ads,169.25
+2025-06-16,Software,Notion,39.44
+2025-06-17,Health,Practo,527.47
+2025-06-17,Equipment,Apple Store,399.55
+2025-06-18,Marketing,Canva Pro,113.92
+2025-06-18,Equipment,Apple Store,386.41
+2025-06-18,Software,Figma,30.0
+2025-06-19,Coworking,91springboard,355.72
+2025-06-19,Marketing,Canva Pro,128.24
+2025-06-19,Health,Apollo Pharmacy,418.97
+2025-06-19,Marketing,Google Ads,165.65
+2025-06-19,Travel,IndiGo,466.92
+2025-06-20,Taxes,GST Portal,1047.95
+2025-06-20,Taxes,Income Tax Dept,687.97
+2025-06-21,Software,Notion,49.35
+2025-06-21,Equipment,Croma,476.18
+2025-06-21,Equipment,Apple Store,462.09
+2025-06-22,Coworking,91springboard,237.74
+2025-06-23,Travel,Uber,397.79
+2025-06-23,Taxes,GST Portal,491.52
+2025-06-23,Travel,MakeMyTrip,395.5
+2025-06-23,Client Meals,Starbucks,47.51
+2025-06-24,Marketing,Google Ads,78.96
+2025-06-24,Coworking,Awfis,242.02
+2025-06-24,Equipment,Amazon,494.62
+2025-06-24,Marketing,Google Ads,159.73
+2025-06-25,Marketing,Google Ads,134.35
+2025-06-25,Taxes,GST Portal,1069.83
+2025-06-26,Travel,IndiGo,344.56
+2025-06-27,Client Meals,Starbucks,78.35
+2025-06-28,Taxes,Income Tax Dept,693.05
+2025-06-28,Travel,Uber,303.86
+2025-06-28,Travel,IndiGo,306.25
+2025-06-29,Travel,Uber,278.39
+2025-06-29,Marketing,Google Ads,161.58
+2025-06-29,Health,Apollo Pharmacy,410.97
+2025-06-30,Travel,MakeMyTrip,330.13
+2025-06-30,Travel,Uber,407.35
+2025-06-30,Coworking,WeWork,267.4
+2025-06-30,Software,Figma,34.57
+2025-07-01,Health,Cult.fit,496.54
+2025-07-01,Taxes,GST Portal,699.42
+2025-07-02,Software,Figma,55.49
+2025-07-02,Taxes,GST Portal,1081.6
+2025-07-02,Health,Apollo Pharmacy,464.76
+2025-07-03,Equipment,Croma,476.93
+2025-07-04,Travel,Uber,277.51
+2025-07-04,Health,Apollo Pharmacy,323.85
+2025-07-04,Coworking,Awfis,243.92
+2025-07-04,Marketing,Canva Pro,115.81
+2025-07-05,Health,Cult.fit,597.43
+2025-07-05,Taxes,Income Tax Dept,562.94
+2025-07-05,Client Meals,Cafe Coffee Day,69.55
+2025-07-05,Travel,MakeMyTrip,313.38
+2025-07-05,Travel,IndiGo,237.66
+2025-07-06,Travel,Uber,281.86
+2025-07-06,Client Meals,Cafe Coffee Day,90.49
+2025-07-07,Equipment,Amazon,306.37
+2025-07-07,Equipment,Apple Store,326.91
+2025-07-07,Client Meals,Cafe Coffee Day,45.89
+2025-07-08,Travel,IndiGo,313.18
+2025-07-08,Taxes,GST Portal,426.63
+2025-07-08,Software,Adobe,56.44
+2025-07-08,Health,Apollo Pharmacy,427.5
+2025-07-09,Taxes,GST Portal,601.26
+2025-07-09,Health,Apollo Pharmacy,337.24
+2025-07-09,Marketing,Google Ads,62.23
+2025-07-10,Software,Notion,43.0
+2025-07-10,Taxes,Income Tax Dept,542.18
+2025-07-10,Client Meals,The Fern Hotel,64.26
+2025-07-11,Coworking,WeWork,220.5
+2025-07-11,Coworking,WeWork,214.27
+2025-07-11,Coworking,Awfis,224.41
+2025-07-11,Software,Notion,49.74
+2025-07-11,Equipment,Amazon,476.96
+2025-07-12,Equipment,Croma,248.75
+2025-07-12,Marketing,Canva Pro,110.07
+2025-07-12,Equipment,Amazon,463.2
+2025-07-12,Client Meals,The Fern Hotel,68.29
+2025-07-13,Equipment,Croma,458.27
+2025-07-13,Client Meals,The Fern Hotel,83.17
+2025-07-14,Marketing,Canva Pro,153.99
+2025-07-14,Travel,IndiGo,225.4
+2025-07-14,Software,Notion,46.44
+2025-07-15,Client Meals,The Fern Hotel,61.6
+2025-07-15,Health,Cult.fit,446.74
+2025-07-15,Software,Notion,42.75
+2025-07-15,Marketing,Canva Pro,132.92
+2025-07-16,Software,Figma,41.56
+2025-07-16,Travel,MakeMyTrip,232.17
+2025-07-16,Software,Figma,48.73
+2025-07-16,Client Meals,Cafe Coffee Day,48.61
+2025-07-17,Taxes,Income Tax Dept,787.38
+2025-07-17,Equipment,Croma,310.25
+2025-07-17,Taxes,Income Tax Dept,838.2
+2025-07-17,Software,Notion,62.0
+2025-07-18,Health,Cult.fit,495.7
+2025-07-18,Software,Notion,45.34
+2025-07-18,Software,Notion,66.0
+2025-07-18,Software,Notion,44.8
+2025-07-18,Health,Cult.fit,679.57
+2025-07-19,Travel,Uber,233.43
+2025-07-19,Equipment,Amazon,374.2
+2025-07-20,Marketing,Google Ads,102.19
+2025-07-20,Client Meals,Starbucks,50.97
+2025-07-20,Travel,MakeMyTrip,281.04
+2025-07-20,Marketing,Canva Pro,126.12
+2025-07-21,Client Meals,The Fern Hotel,52.7
+2025-07-21,Software,Figma,57.5
+2025-07-22,Marketing,Meta Ads,157.99
+2025-07-22,Travel,MakeMyTrip,378.33
+2025-07-22,Equipment,Apple Store,403.28
+2025-07-22,Software,Notion,34.16
+2025-07-23,Equipment,Croma,383.76
+2025-07-23,Health,Apollo Pharmacy,669.32
+2025-07-23,Health,Cult.fit,371.48
+2025-07-23,Equipment,Amazon,385.49
+2025-07-23,Client Meals,The Fern Hotel,61.12
+2025-07-24,Client Meals,Cafe Coffee Day,76.62
+2025-07-24,Software,Adobe,59.04
+2025-07-25,Marketing,Canva Pro,201.5
+2025-07-25,Equipment,Amazon,1144.3090131195418
+2025-07-25,Equipment,Apple Store,523.69
+2025-07-26,Coworking,Awfis,237.26
+2025-07-26,Marketing,Canva Pro,84.9
+2025-07-26,Marketing,Google Ads,97.68
+2025-07-27,Marketing,Canva Pro,187.35
+2025-07-28,Health,Apollo Pharmacy,353.72
+2025-07-28,Coworking,91springboard,154.55
+2025-07-28,Software,Figma,43.67
+2025-07-28,Taxes,Income Tax Dept,718.11
+2025-07-28,Software,Google Workspace,56.8
+2025-07-28,Client Meals,Starbucks,66.74
+2025-07-29,Health,Apollo Pharmacy,498.37
+2025-07-30,Equipment,Amazon,489.69
+2025-07-30,Taxes,GST Portal,1113.38
+2025-07-30,Software,Notion,59.87
+2025-07-30,Taxes,Income Tax Dept,840.43
+2025-07-31,Equipment,Croma,555.41
+2025-07-31,Software,Adobe,67.05
+2025-08-01,Marketing,Meta Ads,149.06
+2025-08-02,Equipment,Apple Store,320.88
+2025-08-02,Taxes,GST Portal,703.63
+2025-08-03,Travel,Uber,219.38
+2025-08-03,Client Meals,The Fern Hotel,52.12
+2025-08-03,Coworking,91springboard,235.97
+2025-08-03,Client Meals,Starbucks,52.22
+2025-08-03,Coworking,WeWork,174.85
+2025-08-04,Equipment,Croma,327.05
+2025-08-04,Software,Google Workspace,62.44
+2025-08-04,Client Meals,Cafe Coffee Day,30.0
+2025-08-05,Equipment,Amazon,328.2
+2025-08-06,Taxes,GST Portal,608.0
+2025-08-06,Software,Notion,47.42
+2025-08-06,Marketing,Canva Pro,120.09
+2025-08-06,Software,Adobe,40.54
+2025-08-07,Client Meals,Starbucks,46.27
+2025-08-07,Taxes,GST Portal,729.73
+2025-08-08,Client Meals,The Fern Hotel,80.81
+2025-08-08,Taxes,GST Portal,890.6
+2025-08-08,Marketing,Canva Pro,165.89
+2025-08-08,Taxes,Income Tax Dept,895.53
+2025-08-08,Software,Adobe,37.21
+2025-08-10,Health,Practo,337.53
+2025-08-10,Coworking,91springboard,248.13
+2025-08-10,Client Meals,The Fern Hotel,50.37
+2025-08-10,Health,Apollo Pharmacy,449.14
+2025-08-11,Health,Cult.fit,326.16
+2025-08-11,Software,Notion,46.59
+2025-08-11,Travel,IndiGo,383.01
+2025-08-11,Client Meals,The Fern Hotel,80.09
+2025-08-11,Taxes,GST Portal,740.04
+2025-08-11,Taxes,GST Portal,1079.64
+2025-08-11,Health,Apollo Pharmacy,586.05
+2025-08-12,Software,Notion,48.63
+2025-08-13,Software,Adobe,50.38
+2025-08-13,Software,Adobe,42.5
+2025-08-13,Equipment,Croma,399.89
+2025-08-14,Marketing,Canva Pro,130.45
+2025-08-14,Taxes,Income Tax Dept,668.3
+2025-08-15,Equipment,Apple Store,588.48
+2025-08-15,Health,Cult.fit,275.92
+2025-08-15,Marketing,Meta Ads,126.45
+2025-08-15,Travel,Uber,292.92
+2025-08-17,Coworking,WeWork,222.82
+2025-08-17,Coworking,91springboard,289.43
+2025-08-17,Marketing,Canva Pro,166.0
+2025-08-18,Health,Practo,613.56
+2025-08-18,Coworking,91springboard,112.1
+2025-08-18,Taxes,GST Portal,590.63
+2025-08-19,Taxes,GST Portal,716.0
+2025-08-19,Marketing,Google Ads,123.05
+2025-08-19,Software,Google Workspace,30.0
+2025-08-20,Taxes,GST Portal,1026.86
+2025-08-20,Health,Cult.fit,578.65
+2025-08-20,Marketing,Meta Ads,50.83
+2025-08-20,Equipment,Amazon,273.35
+2025-08-20,Health,Practo,513.1
+2025-08-21,Taxes,Income Tax Dept,608.22
+2025-08-21,Software,Google Workspace,52.51
+2025-08-22,Taxes,Income Tax Dept,732.39
+2025-08-22,Travel,Uber,183.41
+2025-08-22,Taxes,GST Portal,774.13
+2025-08-22,Equipment,Croma,415.71
+2025-08-22,Marketing,Meta Ads,175.83
+2025-08-22,Client Meals,Starbucks,74.07
+2025-08-22,Health,Apollo Pharmacy,500.37
+2025-08-23,Taxes,Income Tax Dept,1162.83
+2025-08-23,Coworking,WeWork,206.63
+2025-08-23,Taxes,Income Tax Dept,966.05
+2025-08-24,Marketing,Meta Ads,136.88
+2025-08-24,Software,Figma,41.68
+2025-08-25,Coworking,Awfis,250.82
+2025-08-25,Marketing,Google Ads,144.32
+2025-08-26,Coworking,WeWork,342.08
+2025-08-26,Coworking,WeWork,261.75
+2025-08-26,Equipment,Apple Store,469.16
+2025-08-27,Client Meals,Starbucks,74.02
+2025-08-27,Marketing,Meta Ads,189.56
+2025-08-27,Travel,MakeMyTrip,364.3
+2025-08-27,Coworking,91springboard,227.93
+2025-08-28,Equipment,Apple Store,422.39
+2025-08-28,Travel,Uber,276.41
+2025-08-29,Health,Apollo Pharmacy,365.88
+2025-08-29,Health,Practo,528.21
+2025-08-29,Travel,MakeMyTrip,260.9
+2025-08-30,Marketing,Meta Ads,179.48
+2025-08-30,Software,Adobe,30.0
+2025-08-30,Coworking,WeWork,279.54
+2025-08-30,Client Meals,The Fern Hotel,47.06
+2025-08-30,Marketing,Meta Ads,132.46
+2025-08-30,Client Meals,Starbucks,43.93
+2025-08-31,Equipment,Croma,382.15
+2025-08-31,Travel,Uber,280.76
+2025-08-31,Client Meals,Cafe Coffee Day,67.66
+2025-08-31,Equipment,Croma,377.19
+2025-09-01,Health,Cult.fit,584.02
+2025-09-01,Travel,IndiGo,340.88
+2025-09-01,Health,Apollo Pharmacy,261.06
+2025-09-01,Marketing,Meta Ads,113.59
+2025-09-02,Marketing,Meta Ads,223.51
+2025-09-02,Taxes,GST Portal,766.35
+2025-09-02,Health,Practo,559.78
+2025-09-03,Software,Notion,34.73
+2025-09-03,Health,Practo,415.76
+2025-09-03,Software,Adobe,59.58
+2025-09-03,Marketing,Google Ads,120.93
+2025-09-03,Travel,IndiGo,297.28
+2025-09-04,Client Meals,The Fern Hotel,61.04
+2025-09-04,Health,Cult.fit,598.31
+2025-09-04,Software,Adobe,53.38
+2025-09-06,Client Meals,Cafe Coffee Day,64.98
+2025-09-06,Client Meals,Starbucks,78.2
+2025-09-06,Client Meals,Starbucks,55.07
+2025-09-07,Health,Apollo Pharmacy,529.88
+2025-09-07,Travel,MakeMyTrip,319.54
+2025-09-07,Client Meals,Starbucks,74.29
+2025-09-07,Client Meals,Cafe Coffee Day,82.55
+2025-09-07,Coworking,Awfis,359.61
+2025-09-07,Equipment,Amazon,216.12
+2025-09-08,Travel,MakeMyTrip,305.45
+2025-09-08,Client Meals,Starbucks,55.2
+2025-09-08,Taxes,Income Tax Dept,626.88
+2025-09-08,Marketing,Meta Ads,187.51
+2025-09-08,Software,Notion,55.36
+2025-09-08,Travel,IndiGo,332.65
+2025-09-09,Marketing,Meta Ads,162.4
+2025-09-09,Health,Apollo Pharmacy,624.07
+2025-09-09,Marketing,Canva Pro,112.05
+2025-09-09,Equipment,Amazon,577.78
+2025-09-09,Software,Google Workspace,44.64
+2025-09-09,Software,Figma,67.55
+2025-09-10,Coworking,Awfis,291.58
+2025-09-11,Marketing,Google Ads,157.31
+2025-09-11,Marketing,Canva Pro,178.86
+2025-09-11,Health,Apollo Pharmacy,664.95
+2025-09-12,Equipment,Apple Store,525.32
+2025-09-12,Health,Cult.fit,255.65
+2025-09-13,Software,Figma,45.11
+2025-09-13,Marketing,Meta Ads,157.0
+2025-09-13,Travel,Uber,241.92
+2025-09-13,Marketing,Google Ads,149.82
+2025-09-13,Software,Google Workspace,47.41
+2025-09-14,Health,Apollo Pharmacy,640.01
+2025-09-14,Software,Figma,53.35
+2025-09-15,Marketing,Meta Ads,223.03
+2025-09-15,Taxes,GST Portal,977.66
+2025-09-15,Health,Practo,620.54
+2025-09-16,Equipment,Apple Store,271.76
+2025-09-16,Coworking,91springboard,321.06
+2025-09-16,Taxes,GST Portal,746.7
+2025-09-17,Coworking,Awfis,163.25
+2025-09-17,Equipment,Apple Store,424.51
+2025-09-17,Equipment,Apple Store,431.8
+2025-09-18,Health,Practo,279.38
+2025-09-18,Taxes,Income Tax Dept,667.03
+2025-09-19,Coworking,WeWork,283.72
+2025-09-19,Client Meals,Cafe Coffee Day,34.08
+2025-09-20,Travel,IndiGo,275.19
+2025-09-20,Client Meals,The Fern Hotel,82.14
+2025-09-21,Marketing,Meta Ads,176.08
+2025-09-21,Equipment,Apple Store,280.28
+2025-09-21,Equipment,Croma,512.83
+2025-09-21,Travel,Uber,317.26
+2025-09-21,Marketing,Meta Ads,176.21
+2025-09-22,Coworking,91springboard,169.43
+2025-09-22,Client Meals,Starbucks,74.33
+2025-09-22,Health,Apollo Pharmacy,660.0
+2025-09-23,Coworking,Awfis,288.67
+2025-09-23,Taxes,Income Tax Dept,703.55
+2025-09-23,Taxes,Income Tax Dept,802.64
+2025-09-24,Coworking,Awfis,208.75
+2025-09-24,Software,Notion,73.76
+2025-09-24,Travel,IndiGo,238.01
+2025-09-25,Client Meals,Cafe Coffee Day,59.07
+2025-09-25,Software,Adobe,52.34
+2025-09-26,Taxes,Income Tax Dept,815.75
+2025-09-26,Client Meals,Cafe Coffee Day,42.84
+2025-09-26,Software,Notion,46.17
+2025-09-26,Client Meals,Starbucks,62.35
+2025-09-26,Travel,MakeMyTrip,277.07
+2025-09-26,Taxes,GST Portal,821.16
+2025-09-27,Coworking,WeWork,250.44
+2025-09-27,Software,Google Workspace,44.65
+2025-09-27,Marketing,Canva Pro,171.14
+2025-09-27,Coworking,Awfis,307.79
+2025-09-27,Client Meals,The Fern Hotel,68.74
+2025-09-28,Travel,MakeMyTrip,276.56
+2025-09-28,Equipment,Croma,558.08
+2025-09-28,Health,Cult.fit,452.24
+2025-09-29,Health,Apollo Pharmacy,445.37
+2025-09-29,Health,Apollo Pharmacy,605.32
+2025-09-30,Marketing,Meta Ads,142.88
+2025-09-30,Marketing,Meta Ads,136.68
+2025-09-30,Travel,IndiGo,162.14
+2025-09-30,Client Meals,Starbucks,57.94
+2025-09-30,Client Meals,Starbucks,82.51
+2025-10-01,Health,Apollo Pharmacy,305.01
+2025-10-01,Software,Figma,37.46
+2025-10-01,Health,Apollo Pharmacy,623.45
+2025-10-01,Travel,IndiGo,349.54
+2025-10-01,Marketing,Google Ads,153.32
+2025-10-01,Taxes,Income Tax Dept,801.37
+2025-10-02,Marketing,Meta Ads,201.07
+2025-10-03,Taxes,Income Tax Dept,873.89
+2025-10-03,Marketing,Canva Pro,153.88
+2025-10-03,Taxes,Income Tax Dept,588.02
+2025-10-03,Coworking,Awfis,238.99
+2025-10-03,Health,Cult.fit,582.98
+2025-10-04,Health,Apollo Pharmacy,406.29
+2025-10-04,Travel,Uber,329.58
+2025-10-04,Equipment,Apple Store,311.18
+2025-10-04,Software,Notion,57.74
+2025-10-05,Coworking,Awfis,254.81
+2025-10-05,Equipment,Amazon,434.29
+2025-10-05,Software,Figma,50.05
+2025-10-05,Client Meals,The Fern Hotel,59.36
+2025-10-06,Equipment,Apple Store,365.39
+2025-10-06,Taxes,GST Portal,825.55
+2025-10-07,Health,Practo,671.45
+2025-10-07,Marketing,Google Ads,124.63
+2025-10-07,Taxes,GST Portal,403.61
+2025-10-07,Equipment,Apple Store,826.06
+2025-10-08,Client Meals,The Fern Hotel,30.14
+2025-10-08,Software,Adobe,52.69
+2025-10-09,Client Meals,Starbucks,47.95
+2025-10-09,Marketing,Google Ads,136.39
+2025-10-10,Taxes,GST Portal,581.07
+2025-10-10,Coworking,91springboard,258.03
+2025-10-10,Client Meals,Starbucks,74.96
+2025-10-11,Equipment,Croma,382.55
+2025-10-12,Health,Apollo Pharmacy,614.45
+2025-10-12,Client Meals,Cafe Coffee Day,42.73
+2025-10-13,Taxes,Income Tax Dept,870.52
+2025-10-13,Health,Cult.fit,554.47
+2025-10-13,Travel,Uber,269.53
+2025-10-13,Software,Google Workspace,38.96
+2025-10-13,Equipment,Apple Store,258.71
+2025-10-13,Health,Cult.fit,445.24
+2025-10-14,Software,Notion,39.34
+2025-10-14,Equipment,Croma,625.71
+2025-10-15,Travel,MakeMyTrip,378.6
+2025-10-15,Travel,Uber,320.12
+2025-10-15,Taxes,Income Tax Dept,892.34
+2025-10-16,Client Meals,The Fern Hotel,45.15
+2025-10-18,Health,Practo,574.41
+2025-10-18,Client Meals,Starbucks,61.4
+2025-10-18,Travel,MakeMyTrip,288.59
+2025-10-18,Coworking,Awfis,342.67
+2025-10-18,Health,Cult.fit,329.29
+2025-10-19,Client Meals,Cafe Coffee Day,57.69
+2025-10-19,Coworking,Awfis,278.09
+2025-10-20,Health,Apollo Pharmacy,734.39
+2025-10-20,Marketing,Canva Pro,191.69
+2025-10-21,Software,Notion,33.91
+2025-10-21,Travel,MakeMyTrip,373.77
+2025-10-21,Marketing,Meta Ads,241.74
+2025-10-22,Health,Cult.fit,542.54
+2025-10-22,Client Meals,Starbucks,69.89
+2025-10-22,Coworking,WeWork,232.41
+2025-10-22,Travel,IndiGo,229.12
+2025-10-22,Health,Cult.fit,270.07
+2025-10-22,Equipment,Amazon,463.96
+2025-10-23,Coworking,WeWork,315.78
+2025-10-24,Travel,MakeMyTrip,288.1
+2025-10-24,Health,Cult.fit,231.01
+2025-10-25,Travel,Uber,289.55
+2025-10-25,Equipment,Apple Store,578.77
+2025-10-26,Marketing,Meta Ads,154.09
+2025-10-26,Travel,Uber,300.16
+2025-10-26,Taxes,GST Portal,570.26
+2025-10-26,Marketing,Google Ads,207.39
+2025-10-26,Taxes,GST Portal,1052.82
+2025-10-27,Travel,MakeMyTrip,343.82
+2025-10-27,Equipment,Amazon,334.12
+2025-10-27,Taxes,GST Portal,925.55
+2025-10-27,Software,Google Workspace,81.8
+2025-10-27,Client Meals,The Fern Hotel,69.07
+2025-10-28,Taxes,GST Portal,1113.62
+2025-10-28,Equipment,Amazon,494.65
+2025-10-29,Software,Adobe,56.57
+2025-10-29,Equipment,Apple Store,328.2
+2025-10-29,Client Meals,The Fern Hotel,51.68
+2025-10-30,Equipment,Amazon,522.24
+2025-10-30,Software,Google Workspace,51.23
+2025-10-31,Marketing,Canva Pro,85.12
+2025-10-31,Taxes,GST Portal,1048.29
+2025-10-31,Travel,Uber,253.51
+2025-10-31,Travel,MakeMyTrip,322.58
+2025-11-01,Equipment,Croma,556.99
+2025-11-01,Coworking,91springboard,291.75
+2025-11-01,Coworking,91springboard,306.83
+2025-11-02,Equipment,Apple Store,497.49
+2025-11-02,Marketing,Meta Ads,135.72
+2025-11-02,Client Meals,Cafe Coffee Day,66.58
+2025-11-02,Software,Figma,66.42
+2025-11-02,Taxes,GST Portal,611.78
+2025-11-02,Travel,MakeMyTrip,223.85
+2025-11-02,Equipment,Croma,185.83
+2025-11-02,Client Meals,Starbucks,61.87
+2025-11-02,Health,Cult.fit,541.58
+2025-11-03,Software,Adobe,30.0
+2025-11-03,Health,Cult.fit,595.0
+2025-11-03,Travel,IndiGo,282.53
+2025-11-04,Marketing,Meta Ads,220.79
+2025-11-04,Taxes,GST Portal,1261.93
+2025-11-05,Health,Apollo Pharmacy,535.93
+2025-11-05,Equipment,Apple Store,281.16
+2025-11-05,Travel,MakeMyTrip,242.4
+2025-11-06,Travel,Uber,237.43
+2025-11-06,Client Meals,The Fern Hotel,48.86
+2025-11-06,Health,Cult.fit,321.27
+2025-11-06,Software,Adobe,31.52
+2025-11-07,Client Meals,Cafe Coffee Day,71.23
+2025-11-07,Software,Notion,30.0
+2025-11-07,Software,Adobe,37.23
+2025-11-07,Client Meals,Cafe Coffee Day,51.54
+2025-11-07,Taxes,GST Portal,692.56
+2025-11-07,Software,Figma,63.95
+2025-11-08,Taxes,Income Tax Dept,649.62
+2025-11-08,Travel,Uber,154.88
+2025-11-08,Client Meals,The Fern Hotel,75.26
+2025-11-08,Software,Notion,35.21
+2025-11-08,Equipment,Croma,465.49
+2025-11-08,Client Meals,Starbucks,487.8880796958374
+2025-11-08,Software,Google Workspace,30.71
+2025-11-09,Marketing,Canva Pro,143.81
+2025-11-09,Software,Google Workspace,35.4
+2025-11-10,Marketing,Google Ads,174.17
+2025-11-10,Coworking,WeWork,181.56
+2025-11-10,Equipment,Amazon,458.8
+2025-11-11,Taxes,GST Portal,636.41
+2025-11-11,Taxes,GST Portal,1217.39
+2025-11-11,Coworking,91springboard,262.74
+2025-11-12,Coworking,91springboard,275.03
+2025-11-13,Marketing,Google Ads,216.59
+2025-11-13,Client Meals,Cafe Coffee Day,77.91
+2025-11-13,Marketing,Canva Pro,198.9
+2025-11-14,Software,Notion,49.88
+2025-11-14,Client Meals,Starbucks,59.4
+2025-11-14,Equipment,Amazon,688.82
+2025-11-14,Coworking,WeWork,297.04
+2025-11-15,Travel,IndiGo,265.72
+2025-11-15,Equipment,Amazon,267.15
+2025-11-15,Health,Practo,535.01
+2025-11-15,Marketing,Canva Pro,142.17
+2025-11-15,Health,Cult.fit,534.49
+2025-11-15,Taxes,Income Tax Dept,966.59
+2025-11-15,Coworking,Awfis,221.64
+2025-11-16,Software,Adobe,48.89
+2025-11-16,Coworking,Awfis,242.84
+2025-11-16,Equipment,Apple Store,518.45
+2025-11-17,Software,Figma,49.15
+2025-11-17,Coworking,91springboard,238.7
+2025-11-18,Software,Notion,49.67
+2025-11-18,Client Meals,Starbucks,49.9
+2025-11-19,Taxes,Income Tax Dept,827.24
+2025-11-20,Taxes,GST Portal,855.27
+2025-11-20,Software,Google Workspace,35.91
+2025-11-20,Coworking,Awfis,222.9
+2025-11-20,Health,Apollo Pharmacy,562.28
+2025-11-20,Coworking,WeWork,158.12
+2025-11-21,Taxes,GST Portal,571.33
+2025-11-21,Taxes,Income Tax Dept,1010.16
+2025-11-21,Client Meals,Cafe Coffee Day,52.06
+2025-11-22,Client Meals,Starbucks,50.77
+2025-11-22,Coworking,91springboard,280.51
+2025-11-23,Taxes,GST Portal,775.98
+2025-11-23,Coworking,WeWork,185.09
+2025-11-23,Coworking,WeWork,171.7
+2025-11-23,Client Meals,The Fern Hotel,57.73
+2025-11-23,Taxes,GST Portal,651.13
+2025-11-23,Taxes,GST Portal,802.32
+2025-11-24,Software,Notion,42.85
+2025-11-24,Taxes,Income Tax Dept,1061.62
+2025-11-24,Health,Apollo Pharmacy,297.7
+2025-11-24,Taxes,GST Portal,1148.7
+2025-11-24,Software,Google Workspace,425.42370194321535
+2025-11-24,Client Meals,Cafe Coffee Day,61.31
+2025-11-24,Health,Apollo Pharmacy,305.87
+2025-11-24,Health,Apollo Pharmacy,645.44
+2025-11-24,Coworking,91springboard,257.63
+2025-11-24,Taxes,Income Tax Dept,480.6
+2025-11-25,Equipment,Croma,543.13
+2025-11-25,Marketing,Meta Ads,210.85
+2025-11-25,Marketing,Google Ads,170.42
+2025-11-26,Coworking,Awfis,293.66
+2025-11-26,Travel,IndiGo,349.42
+2025-11-26,Travel,MakeMyTrip,286.95
+2025-11-26,Client Meals,Cafe Coffee Day,42.32
+2025-11-26,Equipment,Apple Store,380.9
+2025-11-26,Health,Practo,511.65
+2025-11-26,Taxes,GST Portal,515.1
+2025-11-27,Coworking,Awfis,182.15
+2025-11-27,Coworking,Awfis,245.06
+2025-11-28,Taxes,Income Tax Dept,681.39
+2025-11-28,Health,Cult.fit,411.23
+2025-11-28,Software,Figma,30.0
+2025-11-28,Client Meals,The Fern Hotel,51.58
+2025-11-28,Equipment,Amazon,298.97
+2025-11-29,Client Meals,The Fern Hotel,49.26
+2025-11-30,Taxes,GST Portal,642.41
+2025-11-30,Software,Notion,60.39
+2025-11-30,Taxes,Income Tax Dept,439.23
+2025-11-30,Software,Google Workspace,52.15
+2025-11-30,Equipment,Apple Store,316.64
+2025-11-30,Coworking,WeWork,227.39
+2025-11-30,Health,Cult.fit,455.77
+2025-12-01,Marketing,Canva Pro,135.23
+2025-12-02,Equipment,Amazon,542.34
+2025-12-03,Client Meals,Starbucks,37.25
+2025-12-03,Travel,IndiGo,343.93
+2025-12-03,Coworking,WeWork,270.16
+2025-12-04,Health,Cult.fit,708.26
+2025-12-04,Coworking,WeWork,126.82
+2025-12-05,Travel,Uber,2138.294895268932
+2025-12-05,Health,Apollo Pharmacy,282.47
+2025-12-06,Health,Cult.fit,348.16
+2025-12-07,Software,Figma,46.43
+2025-12-07,Coworking,Awfis,319.07
+2025-12-08,Health,Practo,325.85
+2025-12-09,Software,Google Workspace,53.34
+2025-12-09,Coworking,Awfis,134.22
+2025-12-09,Marketing,Google Ads,132.95
+2025-12-09,Coworking,91springboard,203.67
+2025-12-09,Taxes,GST Portal,1056.01
+2025-12-10,Marketing,Google Ads,188.32
+2025-12-10,Software,Adobe,33.49
+2025-12-10,Client Meals,The Fern Hotel,104.26
+2025-12-10,Software,Figma,48.42
+2025-12-10,Travel,IndiGo,454.56
+2025-12-11,Health,Practo,515.46
+2025-12-11,Coworking,WeWork,301.83
+2025-12-12,Software,Google Workspace,50.03
+2025-12-12,Health,Apollo Pharmacy,512.89
+2025-12-12,Health,Cult.fit,576.22
+2025-12-12,Equipment,Croma,395.29
+2025-12-12,Taxes,Income Tax Dept,737.48
+2025-12-12,Travel,Uber,231.95
+2025-12-13,Travel,Uber,266.18
+2025-12-14,Taxes,Income Tax Dept,560.61
+2025-12-14,Marketing,Meta Ads,187.02
+2025-12-14,Coworking,Awfis,209.86
+2025-12-14,Coworking,Awfis,157.32
+2025-12-14,Travel,MakeMyTrip,380.39
+2025-12-14,Coworking,Awfis,155.34
+2025-12-15,Marketing,Meta Ads,149.51
+2025-12-15,Software,Google Workspace,41.62
+2025-12-15,Coworking,WeWork,257.16
+2025-12-16,Client Meals,Starbucks,53.06
+2025-12-16,Software,Adobe,55.2
+2025-12-17,Taxes,GST Portal,719.65
+2025-12-17,Health,Practo,451.11
+2025-12-17,Marketing,Meta Ads,162.08
+2025-12-17,Travel,MakeMyTrip,314.21
+2025-12-17,Travel,MakeMyTrip,321.87
+2025-12-17,Software,Notion,30.0
+2025-12-18,Taxes,GST Portal,858.84
+2025-12-18,Software,Google Workspace,248.7671675047599
+2025-12-18,Client Meals,The Fern Hotel,64.71
+2025-12-18,Travel,MakeMyTrip,338.88
+2025-12-19,Software,Figma,40.22
+2025-12-20,Software,Figma,56.0
+2025-12-20,Health,Practo,512.19
+2025-12-20,Client Meals,The Fern Hotel,32.66
+2025-12-20,Software,Google Workspace,50.03
+2025-12-20,Taxes,Income Tax Dept,1075.95
+2025-12-20,Travel,Uber,335.07
+2025-12-20,Marketing,Canva Pro,146.06
+2025-12-20,Equipment,Apple Store,306.55
+2025-12-21,Health,Cult.fit,180.92
+2025-12-21,Marketing,Meta Ads,132.37
+2025-12-21,Marketing,Google Ads,195.48
+2025-12-21,Health,Practo,418.88
+2025-12-22,Marketing,Canva Pro,202.24
+2025-12-22,Coworking,91springboard,307.91
+2025-12-22,Coworking,91springboard,261.33
+2025-12-22,Marketing,Google Ads,191.27
+2025-12-23,Health,Apollo Pharmacy,544.03
+2025-12-24,Taxes,GST Portal,598.8
+2025-12-24,Taxes,Income Tax Dept,914.42
+2025-12-24,Equipment,Apple Store,362.56
+2025-12-25,Equipment,Apple Store,197.16
+2025-12-26,Health,Apollo Pharmacy,653.15
+2025-12-26,Equipment,Apple Store,364.33
+2025-12-26,Coworking,Awfis,294.62
+2025-12-26,Equipment,Croma,384.84
+2025-12-26,Taxes,GST Portal,945.8
+2025-12-27,Software,Adobe,31.94
+2025-12-27,Marketing,Canva Pro,220.3
+2025-12-27,Software,Google Workspace,59.65
+2025-12-27,Equipment,Amazon,544.15
+2025-12-27,Health,Practo,542.62
+2025-12-28,Health,Apollo Pharmacy,507.35
+2025-12-28,Software,Adobe,42.92
+2025-12-28,Client Meals,The Fern Hotel,74.99
+2025-12-28,Health,Cult.fit,594.16
+2025-12-29,Travel,MakeMyTrip,212.68
+2025-12-29,Equipment,Croma,289.59
+2025-12-29,Software,Figma,50.44
+2025-12-29,Coworking,WeWork,288.58
+2025-12-29,Travel,MakeMyTrip,369.04
+2025-12-29,Taxes,GST Portal,709.8
+2025-12-29,Travel,MakeMyTrip,314.88
+2025-12-30,Health,Practo,646.96
+2025-12-30,Health,Apollo Pharmacy,543.93
+2025-12-30,Travel,MakeMyTrip,373.14
+2025-12-30,Equipment,Amazon,535.0
+2025-12-31,Equipment,Apple Store,443.73
+2025-12-31,Equipment,Amazon,397.77
